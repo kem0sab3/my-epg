@@ -1722,3 +1722,75 @@ https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62d1a58e5206
 https://jmp2.uk/stvp-GBBD1100013BJ
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-62efba6588a16bb7d6b6fb58" tvg-name="Éxitos del Momento" tvg-logo="https://provider-static.plex.tv/epg/cms/production/db81c10a-93cb-4966-ae48-5e3f0f741110/Exitos_Del_momento.png" group-title="International",Éxitos del Momento
 https://epg.provider.plex.tv/library/parts/64305451fc3be5947773c339-62efba6588a16bb7d6b6fb58.m3u8?X-Plex-Token=PLEXTOKEN
+#EXTINF:-1 tvg-id="sky-4061" tvg-name="Sky One" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4061.png" group-title="Sky Test",Sky One
+http://127.0.0.1/sky-dummy-4061
+#EXTINF:-1 tvg-id="sky-4066" tvg-name="Sky Witness" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4066.png" group-title="Sky Test",Sky Witness
+http://127.0.0.1/sky-dummy-4066
+#EXTINF:-1 tvg-id="sky-4053" tvg-name="Sky Atlantic" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4053.png" group-title="Sky Test",Sky Atlantic
+http://127.0.0.1/sky-dummy-4053
+#EXTINF:-1 tvg-id="sky-1143" tvg-name="Sky Comedy" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1143.png" group-title="Sky Test",Sky Comedy
+http://127.0.0.1/sky-dummy-1143
+#EXTINF:-1 tvg-id="sky-1136" tvg-name="Sky Documentaries" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1136.png" group-title="Sky Test",Sky Documentaries
+http://127.0.0.1/sky-dummy-1136
+#EXTINF:-1 tvg-id="sky-1212" tvg-name="Sky Crime" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1212.png" group-title="Sky Test",Sky Crime
+http://127.0.0.1/sky-dummy-1212
+#EXTINF:-1 tvg-id="sky-4063" tvg-name="Sky Arts" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4063.png" group-title="Sky Test",Sky Arts
+http://127.0.0.1/sky-dummy-4063
+#EXTINF:-1 tvg-id="sky-4086" tvg-name="Sky History" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4086.png" group-title="Sky Test",Sky History
+http://127.0.0.1/sky-dummy-4086
+#EXTINF:-1 tvg-id="sky-1165" tvg-name="Sky Nature" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1165.png" group-title="Sky Test",Sky Nature
+http://127.0.0.1/sky-dummy-1165
+#EXTINF:-1 tvg-id="sky-4074" tvg-name="Sky Sci-Fi" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4074.png" group-title="Sky Test",Sky Sci-Fi
+http://127.0.0.1/sky-dummy-4074
+#EXTINF:-1 tvg-id="sky-1831" tvg-name="Sky Mix" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1831.png" group-title="Sky Test",Sky Mix
+http://127.0.0.1/sky-dummy-1831
+#EXTINF:-1 tvg-id="sky-1147" tvg-name="Sky Kids" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1147.png" group-title="Sky Test",Sky Kids
+http://127.0.0.1/sky-dummy-1147
+#EXTINF:-1 tvg-id="sky-4021" tvg-name="Sky Cinema Premiere" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4021.png" group-title="Sky Test",Sky Cinema Premiere
+http://127.0.0.1/sky-dummy-4021
+#EXTINF:-1 tvg-id="sky-4020" tvg-name="Sky Cinema Christmas" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4020.png" group-title="Sky Test",Sky Cinema Christmas
+http://127.0.0.1/sky-dummy-4020
+#EXTINF:-1 tvg-id="sky-4033" tvg-name="Sky Cinema Animation" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4033.png" group-title="Sky Test",Sky Cinema Animation
+http://127.0.0.1/sky-dummy-4033
+#EXTINF:-1 tvg-id="sky-4018" tvg-name="Sky Cinema Family" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4018.png" group-title="Sky Test",Sky Cinema Family
+http://127.0.0.1/sky-dummy-4018
+#EXTINF:-1 tvg-id="sky-4014" tvg-name="Sky Cinema Fast" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4014.png" group-title="Sky Test",Sky Cinema Fast
+http://127.0.0.1/sky-dummy-4014
+#EXTINF:-1 tvg-id="sky-4019" tvg-name="Sky Cinema Comedy" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4019.png" group-title="Sky Test",Sky Cinema Comedy
+http://127.0.0.1/sky-dummy-4019
+#EXTINF:-1 tvg-id="sky-4062" tvg-name="Sky Cinema Thriller" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4062.png" group-title="Sky Test",Sky Cinema Thriller
+http://127.0.0.1/sky-dummy-4062
+#EXTINF:-1 tvg-id="sky-4016" tvg-name="Sky Cinema Drama" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4016.png" group-title="Sky Test",Sky Cinema Drama
+http://127.0.0.1/sky-dummy-4016
+#EXTINF:-1 tvg-id="sky-4017" tvg-name="Sky Cinema Sci-Fi & Horror" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4017.png" group-title="Sky Test",Sky Cinema Sci-Fi & Horror
+http://127.0.0.1/sky-dummy-4017
+#EXTINF:-1 tvg-id="sky-4002" tvg-name="Sky Sports Main Event" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4002.png" group-title="Sky Test",Sky Sports Main Event
+http://127.0.0.1/sky-dummy-4002
+#EXTINF:-1 tvg-id="sky-4010" tvg-name="Sky Sports Premier League" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4010.png" group-title="Sky Test",Sky Sports Premier League
+http://127.0.0.1/sky-dummy-4010
+#EXTINF:-1 tvg-id="sky-3939" tvg-name="Sky Sports Football" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3939.png" group-title="Sky Test",Sky Sports Football
+http://127.0.0.1/sky-dummy-3939
+#EXTINF:-1 tvg-id="sky-3940" tvg-name="Sky Sports+" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3940.png" group-title="Sky Test",Sky Sports+
+http://127.0.0.1/sky-dummy-3940
+#EXTINF:-1 tvg-id="sky-4081" tvg-name="Sky Sports Cricket" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4081.png" group-title="Sky Test",Sky Sports Cricket
+http://127.0.0.1/sky-dummy-4081
+#EXTINF:-1 tvg-id="sky-4026" tvg-name="Sky Sports Golf" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4026.png" group-title="Sky Test",Sky Sports Golf
+http://127.0.0.1/sky-dummy-4026
+#EXTINF:-1 tvg-id="sky-3835" tvg-name="Sky Sports Darts" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3835.png" group-title="Sky Test",Sky Sports Darts
+http://127.0.0.1/sky-dummy-3835
+#EXTINF:-1 tvg-id="sky-1284" tvg-name="Sky Sports Tennis" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1284.png" group-title="Sky Test",Sky Sports Tennis
+http://127.0.0.1/sky-dummy-1284
+#EXTINF:-1 tvg-id="sky-4022" tvg-name="Sky Sports NFL" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4022.png" group-title="Sky Test",Sky Sports NFL
+http://127.0.0.1/sky-dummy-4022
+#EXTINF:-1 tvg-id="sky-4032" tvg-name="Sky Sports Racing" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4032.png" group-title="Sky Test",Sky Sports Racing
+http://127.0.0.1/sky-dummy-4032
+#EXTINF:-1 tvg-id="sky-4090" tvg-name="Sky Sports Mix" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4090.png" group-title="Sky Test",Sky Sports Mix
+http://127.0.0.1/sky-dummy-4090
+#EXTINF:-1 tvg-id="sky-4049" tvg-name="Sky Sports News" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4049.png" group-title="Sky Test",Sky Sports News
+http://127.0.0.1/sky-dummy-4049
+#EXTINF:-1 tvg-id="sky-1035" tvg-name="Sky Sports Box Office" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1035.png" group-title="Sky Test",Sky Sports Box Office
+http://127.0.0.1/sky-dummy-1035
+#EXTINF:-1 tvg-id="sky-4050" tvg-name="Sky News" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4050.png" group-title="Sky Test",Sky News
+http://127.0.0.1/sky-dummy-4050
+#EXTINF:-1 tvg-id="sky-4645" tvg-name="Sky News Arabia" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4645.png" group-title="Sky Test",Sky News Arabia
+http://127.0.0.1/sky-dummy-4645
