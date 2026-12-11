@@ -143,9 +143,10 @@ def grab_sky(services, days, out_path):
     tv = ET.Element("tv")
     total = 0
     today = datetime.datetime.now(datetime.timezone.utc).date()
-    for sid in services:
+    for entry in services:
+        sid, _, label = entry.partition("=")   # "4061=Sky One" gives the channel a proper name
         ch = ET.SubElement(tv, "channel", id=f"sky-{sid}")
-        ET.SubElement(ch, "display-name").text = sid
+        ET.SubElement(ch, "display-name").text = label or sid
         for d in range(int(days)):
             date = (today + datetime.timedelta(days=d)).strftime("%Y%m%d")
             try:

@@ -46,3 +46,6 @@ scottish-football:football.txt
 # Premier League: a guide channel per team with its fixtures (edit premier-league.txt)
 football:premier-league.txt
 sky:4050
+
+# Sky channels (Sky One, Cinema, Sports...), by Sky service number = name shown in the guide
+sky:4061=Sky One,4066=Sky Witness,4053=Sky Atlantic,1143=Sky Comedy,1136=Sky Documentaries,1212=Sky Crime,4063=Sky Arts,4086=Sky History,1165=Sky Nature,4074=Sky Sci-Fi,1831=Sky Mix,1147=Sky Kids,4021=Sky Cinema Premiere,4020=Sky Cinema Christmas,4033=Sky Cinema Animation,4018=Sky Cinema Family,4014=Sky Cinema Fast,4019=Sky Cinema Comedy,4062=Sky Cinema Thriller,4016=Sky Cinema Drama,4017=Sky Cinema Sci-Fi & Horror,4002=Sky Sports Main Event,4010=Sky Sports Premier League,3939=Sky Sports Football,3940=Sky Sports+,4081=Sky Sports Cricket,4026=Sky Sports Golf,3835=Sky Sports Darts,1284=Sky Sports Tennis,4022=Sky Sports NFL,4032=Sky Sports Racing,4090=Sky Sports Mix,4049=Sky Sports News,1035=Sky Sports Box Office,4645=Sky News Arabia
