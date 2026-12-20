@@ -1788,3 +1788,65 @@ http://127.0.0.1/sky-dummy-4049
 http://127.0.0.1/sky-dummy-1035
 #EXTINF:-1 tvg-id="sky-4645" tvg-name="Sky News Arabia" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4645.png" group-title="News",Sky News Arabia
 http://127.0.0.1/sky-dummy-4645
+#EXTINF:-1 tvg-id="sky-6504" tvg-name="ITV1" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb6504.png" group-title="Entertainment",ITV1
+http://127.0.0.1/dummy-sky-6504
+#EXTINF:-1 tvg-id="sky-6532" tvg-name="ITV2" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb6532.png" group-title="Entertainment",ITV2
+http://127.0.0.1/dummy-sky-6532
+#EXTINF:-1 tvg-id="sky-6533" tvg-name="ITV3" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb6533.png" group-title="Entertainment",ITV3
+http://127.0.0.1/dummy-sky-6533
+#EXTINF:-1 tvg-id="sky-6534" tvg-name="ITV4" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb6534.png" group-title="Entertainment",ITV4
+http://127.0.0.1/dummy-sky-6534
+#EXTINF:-1 tvg-id="sky-3026" tvg-name="ITV Quiz" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3026.png" group-title="Entertainment",ITV Quiz
+http://127.0.0.1/dummy-sky-3026
+#EXTINF:-1 tvg-id="sky-4075" tvg-name="Channel 4" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4075.png" group-title="Entertainment",Channel 4
+http://127.0.0.1/dummy-sky-4075
+#EXTINF:-1 tvg-id="sky-4076" tvg-name="E4" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4076.png" group-title="Entertainment",E4
+http://127.0.0.1/dummy-sky-4076
+#EXTINF:-1 tvg-id="sky-4043" tvg-name="More4" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4043.png" group-title="Entertainment",More4
+http://127.0.0.1/dummy-sky-4043
+#EXTINF:-1 tvg-id="sky-4044" tvg-name="Film4" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4044.png" group-title="Movies",Film4
+http://127.0.0.1/dummy-sky-4044
+#EXTINF:-1 tvg-id="sky-1190" tvg-name="Disney+ Cinema" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1190.png" group-title="Movies",Disney+ Cinema
+http://127.0.0.1/dummy-sky-1190
+#EXTINF:-1 tvg-id="sky-4058" tvg-name="Channel 5" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4058.png" group-title="Entertainment",Channel 5
+http://127.0.0.1/dummy-sky-4058
+#EXTINF:-1 tvg-id="sky-3023" tvg-name="5STAR" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3023.png" group-title="Entertainment",5STAR
+http://127.0.0.1/dummy-sky-3023
+#EXTINF:-1 tvg-id="sky-3022" tvg-name="5USA" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3022.png" group-title="Entertainment",5USA
+http://127.0.0.1/dummy-sky-3022
+#EXTINF:-1 tvg-id="sky-1036" tvg-name="5ACTION" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1036.png" group-title="Entertainment",5ACTION
+http://127.0.0.1/dummy-sky-1036
+#EXTINF:-1 tvg-id="sky-1128" tvg-name="Quest" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1128.png" group-title="Entertainment",Quest
+http://127.0.0.1/dummy-sky-1128
+#EXTINF:-1 tvg-id="sky-2325" tvg-name="Really" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2325.png" group-title="Reality",Really
+http://127.0.0.1/dummy-sky-2325
+#EXTINF:-1 tvg-id="sky-2202" tvg-name="Challenge" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2202.png" group-title="Entertainment",Challenge
+http://127.0.0.1/dummy-sky-2202
+#EXTINF:-1 tvg-id="sky-1065" tvg-name="Blaze" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1065.png" group-title="Entertainment",Blaze
+http://127.0.0.1/dummy-sky-1065
+#EXTINF:-1 tvg-id="sky-4003" tvg-name="Discovery" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4003.png" group-title="Documentaries",Discovery
+http://127.0.0.1/dummy-sky-4003
+#EXTINF:-1 tvg-id="sky-3831" tvg-name="MTV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3831.png" group-title="Music",MTV
+http://127.0.0.1/dummy-sky-3831
+#EXTINF:-1 tvg-id="sky-4077" tvg-name="Cartoon Network" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4077.png" group-title="Kids",Cartoon Network
+http://127.0.0.1/dummy-sky-4077
+#EXTINF:-1 tvg-id="sky-4069" tvg-name="Nickelodeon" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4069.png" group-title="Kids",Nickelodeon
+http://127.0.0.1/dummy-sky-4069
+#EXTINF:-1 tvg-id="sky-4039" tvg-name="Nick Jr" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4039.png" group-title="Kids",Nick Jr
+http://127.0.0.1/dummy-sky-4039
+#EXTINF:-1 tvg-id="sky-3625" tvg-name="TNT Sports 1" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3625.png" group-title="Sport",TNT Sports 1
+http://127.0.0.1/dummy-sky-3625
+#EXTINF:-1 tvg-id="sky-3627" tvg-name="TNT Sports 2" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3627.png" group-title="Sport",TNT Sports 2
+http://127.0.0.1/dummy-sky-3627
+#EXTINF:-1 tvg-id="sky-3629" tvg-name="TNT Sports 3" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3629.png" group-title="Sport",TNT Sports 3
+http://127.0.0.1/dummy-sky-3629
+#EXTINF:-1 tvg-id="sky-4040" tvg-name="TNT Sports 4" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4040.png" group-title="Sport",TNT Sports 4
+http://127.0.0.1/dummy-sky-4040
+#EXTINF:-1 tvg-id="sky-1003" tvg-name="MUTV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1003.png" group-title="Sport",MUTV
+http://127.0.0.1/dummy-sky-1003
+#EXTINF:-1 tvg-id="sky-3845" tvg-name="LFC TV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3845.png" group-title="Sport",LFC TV
+http://127.0.0.1/dummy-sky-3845
+#EXTINF:-1 tvg-id="sky-1289" tvg-name="Premier Sports 1" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1289.png" group-title="Sport",Premier Sports 1
+http://127.0.0.1/dummy-sky-1289
+#EXTINF:-1 tvg-id="sky-1290" tvg-name="Premier Sports 2" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1290.png" group-title="Sport",Premier Sports 2
+http://127.0.0.1/dummy-sky-1290
