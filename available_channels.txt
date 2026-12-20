@@ -17677,3 +17677,34 @@
 17 | sky-1284 | Sky Sports Tennis
 17 | sky-3940 | Sky Sports+
 17 | sky-4066 | Sky Witness
+18 | sky-1036 | 5ACTION
+18 | sky-3023 | 5STAR
+18 | sky-3022 | 5USA
+18 | sky-1065 | Blaze
+18 | sky-4077 | Cartoon Network
+18 | sky-2202 | Challenge
+18 | sky-4075 | Channel 4
+18 | sky-4058 | Channel 5
+18 | sky-4003 | Discovery
+18 | sky-1190 | Disney+ Cinema
+18 | sky-4076 | E4
+18 | sky-4044 | Film4
+18 | sky-3026 | ITV Quiz
+18 | sky-6504 | ITV1
+18 | sky-6532 | ITV2
+18 | sky-6533 | ITV3
+18 | sky-6534 | ITV4
+18 | sky-3845 | LFC TV
+18 | sky-4043 | More4
+18 | sky-3831 | MTV
+18 | sky-1003 | MUTV
+18 | sky-4039 | Nick Jr
+18 | sky-4069 | Nickelodeon
+18 | sky-1289 | Premier Sports 1
+18 | sky-1290 | Premier Sports 2
+18 | sky-1128 | Quest
+18 | sky-2325 | Really
+18 | sky-3625 | TNT Sports 1
+18 | sky-3627 | TNT Sports 2
+18 | sky-3629 | TNT Sports 3
+18 | sky-4040 | TNT Sports 4
