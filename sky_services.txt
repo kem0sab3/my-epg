@@ -1,0 +1,368 @@
+# Sky channel number | service id (use as sky:ID=Name in sources.txt) | name
+0101 | 2111 | BBC R1
+101 | 3000 | BBC One Lon HD
+102 | 2075 | BBC Two HD
+0102 | 2112 | BBC R2
+0103 | 2113 | BBC R3
+103 | 6504 | ITV1 HD
+0104 | 2114 | BBC R4
+104 | 4075 | Channel 4 HD
+0105 | 2026 | BBC R5L
+105 | 4058 | 5 HD
+0106 | 3470 | Classic FM
+106 | 4061 | Sky One HD
+0107 | 2902 | talkSPORT
+107 | 4066 | Sky Witness HD
+0108 | 2908 | Capital
+108 | 4053 | Sky Atlantic HD
+0109 | 2909 | Heart
+109 | 3825 | U&Alibi HD
+0110 | 2928 | Heart 80s
+110 | 6513 | U&Gold HD
+0111 | 2904 | Radio X
+111 | 3809 | U&Dave HD
+0112 | 2971 | Capital XTRA
+112 | 4056 | ComedyCentHD
+113 | 1143 | Sky Comedy HD
+0113 | 2122 | BBC World Sv
+114 | 1136 | SkyDocmntrsHD
+0114 | 2117 | BBC R Scot
+115 | 2080 | BBC Three HD
+0115 | 2118 | BBC R Wales
+116 | 2086 | BBC Four HD
+0116 | 2119 | BBC R Ulster
+0117 | 2120 | BBC Asian Net
+0118 | 2127 | BBC R6 Music
+118 | 6532 | ITV2 HD
+0119 | 2903 | Gold Radio
+119 | 6533 | ITV3 HD
+0120 | 4158 | WRN Europe
+120 | 6534 | ITV4 HD
+121 | 1212 | Sky Crime HD
+0121 | 2926 | LBC
+0122 | 2917 | Smooth
+122 | 4063 | Sky Arts HD
+0123 | 2128 | BBC R4 Extra
+123 | 4086 | Sky HistoryHD
+124 | 1165 | Sky Nature HD
+0124 | 2126 | BBC R1X
+0125 | 3363 | Panjab Radio
+125 | 4003 | Discovery HD
+0126 | 2129 | BBC RnGàid
+126 | 3831 | MTV HD
+127 | 1813 | ComedyXtra
+0127 | 2034 | BBC R5SX
+0128 | 2920 | Heart Dance
+128 | 3023 | 5STAR
+0129 | 2130 | BBC R London
+129 | 4031 | Nat Geo HD
+0130 | 2123 | BBC R Cymru
+130 | 2202 | Challenge
+0131 | 1261 | RTÉ Radio 1
+131 | 3026 | ITV Quiz HD
+0132 | 1262 | RTÉ 2FM
+132 | 2617 | U&W
+0133 | 1264 | RTÉ Lyric fm
+133 | 5450 | TLC
+0134 | 1263 | RTÉ R na G
+134 | 2296 | S4C HD
+135 | 4076 | E4 HD
+0135 | 4163 | EWTN Catholic
+0136 | 3371 | BFBS Radio
+136 | 4043 | More4 HD
+0137 | 1148 | Virgin Radio
+137 | 3150 | 4seven
+0138 | 1083 | Heart 90s
+138 | 1758 | E4 Extra
+0139 | 2021 | BBC R Cymru 2
+139 | 4088 | Crime+Inv HD
+140 | 1128 | QUEST HD
+0140 | 2124 | BBC R Foyle
+0141 | 1205 | LBC News
+141 | 3022 | 5 USA
+0142 | 1005 | Times Radio
+142 | 2325 | Really
+143 | 2612 | U&Drama
+144 | 3590 | Food Network
+145 | 4074 | Sky Sci-Fi HD
+146 | 3352 | TRUE CRIME
+147 | 3617 | TRUE CRIME X
+148 | 4610 | LEGEND
+149 | 2411 | Quest Red
+150 | 3028 | 5DRAMA
+151 | 1831 | Sky Mix HD
+153 | 1036 | 5ACTION
+154 | 2413 | ID
+155 | 2305 | U&Yesterday
+156 | 1065 | BLAZE
+157 | 4266 | Great! TV
+158 | 2409 | Disc.Turbo
+159 | 3618 | DMAX
+161 | 2407 | Disc.History
+162 | 2402 | Animal Planet
+163 | 1879 | MysteryX
+165 | 4025 | NatGeoWild HD
+166 | 2302 | U&Eden
+167 | 2406 | Disc.Science
+169 | 3021 | BBC ALBA HD
+170 | 1872 | Together
+173 | 5500 | PBS America
+178 | 1226 | Travelxp
+180 | 1138 | BBCScotlandHD
+182 | 1030 | Rewind TV
+203 | 6155 | ITV1+1
+204 | 1670 | Channel 4+1
+205 | 1839 | 5+1
+209 | 2630 | U&Alibi+1
+210 | 2703 | U&Gold+1
+211 | 2320 | U&DaveJaVu
+218 | 6241 | ITV2+1
+219 | 6261 | ITV3+1
+220 | 6274 | ITV4+1
+225 | 2404 | Discovery+1
+228 | 3024 | 5STAR+1
+232 | 2616 | U&W+1
+233 | 5451 | TLC+1
+235 | 3300 | E4+1
+236 | 3310 | More4+1
+240 | 3621 | QUEST+1
+241 | 3027 | 5USA+1
+242 | 1015 | Really+1
+243 | 1081 | U&Drama+1
+244 | 3592 | Food Netwrk+1
+246 | 3602 | TRUE CRIME+1
+249 | 4547 | Quest Red+1
+254 | 5452 | ID+1
+255 | 2615 | U&Yesterday+1
+257 | 5338 | Great! TV+1
+258 | 5245 | Disc.Turbo+1
+259 | 1865 | DMAX+1
+261 | 3760 | Disc.History+1
+262 | 1352 | Animal Plnt+1
+266 | 2307 | U&Eden+1
+267 | 1351 | Disc.Sci+1
+301 | 4021 | SkyPremiereHD
+302 | 4020 | Sky Christmas HD
+303 | 4033 | SkyAnimationHD
+304 | 4018 | Spider-Man HD
+305 | 1190 | Disney+CineHD
+306 | 4014 | Sky Action HD
+307 | 4015 | Favourites HD
+308 | 4019 | Sky Comedy HD
+309 | 4062 | Sky Bourne HD
+310 | 4016 | SkyHallmark+HD
+311 | 4017 | MockingjayHD
+312 | 4420 | Christmas24
+313 | 4044 | Film4 HD
+314 | 1629 | Film4+1
+315 | 4421 | Christmas24+
+316 | 3605 | LEGEND XTRA
+317 | 4502 | LEGEND XTRA+1
+318 | 3708 | Great! Action
+319 | 3721 | Great! Action+1
+320 | 3709 | Great! Mystery
+321 | 3771 | G! Mystery+1
+322 | 3643 | Great!Christmas
+323 | 3751 | Great! Xmas+1
+324 | 5252 | TalkingPictures
+354 | 4505 | NOW XMAS
+355 | 3403 | NOW 70s
+356 | 4541 | NOW 80s
+357 | 1103 | NOW 90s & 00s
+358 | 3682 | NOW ROCK
+401 | 4002 | SkySpMainEvHD
+402 | 4010 | SkySp PL HD
+403 | 3939 | SkySp F'ball HD
+404 | 3940 | SkySp+ HD
+405 | 4081 | SkySpCricket HD
+406 | 4026 | SkySp Golf HD
+407 | 3835 | SkySp DartsHD
+408 | 1284 | SkySp Tennis HD
+409 | 4049 | SkySp News HD
+410 | 3625 | TNTSports1 HD
+411 | 3627 | TNTSports2 HD
+412 | 4022 | SkySp NFL HD
+413 | 3629 | TNTSports3 HD
+414 | 4040 | TNTSports4 HD
+415 | 4032 | SkySp Racing HD
+416 | 4090 | SkySp Mix HD
+418 | 1003 | MUTV HD
+419 | 1289 | Premier 1 HD
+420 | 1290 | Premier 2 HD
+423 | 3845 | LFCTV HD
+424 | 5272 | Racing TV HD
+490 | 1210 | TNTSBoxOffHD
+491 | 1035 | SkySpBoxOffHD
+494 | 1099 | TNTSBoxOff2HD
+501 | 4050 | Sky News HD
+502 | 1074 | Bloomberg HD
+503 | 2085 | BBC NEWS HD
+504 | 3020 | BBC Parl HD
+505 | 1088 | CNBC HD
+506 | 1019 | CNN HD
+507 | 3147 | NHK World HD
+508 | 4604 | Euronews
+509 | 1821 | NDTV World
+510 | 1121 | FRANCE 24 HD
+511 | 1023 | Al Jazeera HD
+512 | 1196 | GB News HD
+513 | 5071 | TRT World
+515 | 5520 | Channels 24
+516 | 5040 | Arise News
+518 | 1066 | Arirang TV HD
+520 | 5882 | TVC News
+522 | 1189 | DM News English
+580 | 3105 | GOD Channel
+581 | 3116 | revelation
+582 | 3109 | TBN UK
+583 | 5541 | DAYSTAR HD
+585 | 1228 | LoveWorld HD
+586 | 3117 | EWTN Catholic
+588 | 4404 | Faith World TV
+593 | 3392 | SonLife
+601 | 4077 | Cartoon Net HD
+602 | 5610 | CN+1
+603 | 5609 | Boomerang
+604 | 4069 | NickelodeonHD
+605 | 1849 | Nicktoons
+606 | 4039 | Nick Jr. HD
+607 | 2078 | CBBC HD
+608 | 2088 | CBeebies HD
+609 | 1147 | Sky Kids HD
+610 | 1371 | Cartoonito
+611 | 5603 | Boomerang+1
+612 | 4340 | Nick Jr. Too
+613 | 1183 | Disney Jr HD
+623 | 3645 | BabyTV
+640 | 5601 | Cartoon Netwrk
+642 | 1846 | Nickelodeon
+645 | 1857 | Nick Jr.
+660 | 1076 | QVC HD
+661 | 1089 | MstHveIdeasHD
+662 | 1113 | TJC HD
+663 | 4105 | QVC Beauty
+664 | 1118 | QVC Style HD
+665 | 1042 | Gemporia HD
+666 | 3580 | High Street TV 1
+667 | 5706 | High Street TV 2
+668 | 1101 | Ideal World HD
+669 | 4100 | Best Direct
+670 | 1169 | HobbyMakerHD
+671 | 3359 | QVC Christmas
+672 | 3404 | High Street TV 3
+673 | 3632 | TV Warehouse
+674 | 3354 | JewelleryMaker
+675 | 1018 | Cruise1st.tv
+701 | 5703 | B4U Movies
+702 | 5708 | B4U Music
+703 | 4045 | SONY TV HD
+704 | 3608 | Star Bharat
+705 | 5300 | Star Plus HD
+706 | 1372 | COLORS HD
+707 | 1016 | Zee TV HD
+708 | 2608 | Zee Cinema
+709 | 3401 | APNA MA TV
+710 | 3255 | AAJ TAK
+712 | 3916 | ColorsRishtey
+713 | 1105 | ColorsCineplex
+714 | 4046 | SONY MAX HD
+715 | 4047 | Star Gold HD
+716 | 3631 | SONY SAB
+717 | 5431 | SONY MAX 2
+718 | 3594 | Aastha
+719 | 1100 | Sanskar
+731 | 3202 | MTA1 World HD
+732 | 1069 | HUM News
+734 | 4407 | GEO News
+735 | 1026 | ARY World
+736 | 3214 | Islam Channel
+737 | 4110 | GEO TV
+738 | 3715 | Noor TV
+739 | 6754 | IQRA TV
+741 | 4403 | Islam TV
+742 | 6765 | Ahlebait TV
+743 | 4408 | Takbeer TV
+744 | 5205 | HUM EUROPE
+745 | 5211 | Islam Ch Urdu
+746 | 4460 | Madani Chnl
+747 | 3111 | Eman Channel
+748 | 4265 | ARY Digital
+751 | 1009 | QTV Religious
+761 | 1041 | Panjab TV
+762 | 3650 | Sikh Channel
+763 | 3355 | Sangat
+764 | 5087 | Akaal Channel
+765 | 3753 | Kanshi TV
+766 | 1260 | Pitaara
+767 | 3421 | PoliticsPunjab
+769 | 1188 | Zee Punjabi
+770 | 1070 | GTC Punjabi
+777 | 3815 | CHSTV
+778 | 3914 | IQRA Bangla
+779 | 6753 | ATN
+780 | 4540 | NTV
+781 | 5426 | TV One
+782 | 4461 | iON TV
+783 | 1235 | Deen TV
+788 | 4645 | SkyNewsArabia
+789 | 1140 | PCNE Chinese HD
+790 | 1090 | ColorsGujarati
+806 | 1402 | Sky One
+807 | 2201 | Sky Witness
+808 | 1412 | Sky Atlantic
+809 | 2303 | U&Alibi
+810 | 2304 | U&Gold
+811 | 2306 | U&Dave
+812 | 2510 | ComedyCentral
+813 | 1177 | Sky Comedy
+814 | 1127 | SkyDocumntrs
+819 | 2207 | Sky Crime
+820 | 1752 | Sky Arts
+821 | 1875 | Sky History
+822 | 1194 | Sky Nature
+823 | 2401 | Discovery
+824 | 2501 | MTV
+825 | 1806 | Nat Geo
+828 | 3812 | TLC HD
+830 | 1628 | E4
+831 | 3340 | More4
+836 | 2505 | Sky Sci-Fi
+837 | 1448 | Crime+Inv
+841 | 1847 | Nat Geo Wild
+855 | 1627 | Film4
+867 | 1314 | SkySp News
+873 | 4091 | SkySp Mix
+881 | 1404 | Sky News
+886 | 5237 | TRT World HD
+892 | 2601 | SONY TV
+893 | 1771 | Star Plus
+894 | 3714 | COLORS
+895 | 2603 | SONY MAX
+896 | 3613 | Star Gold
+898 | 2607 | Zee TV
+900 | 4192 | Television X
+901 | 4195 | Adult Channel
+902 | 4191 | Xpanded TV
+903 | 4197 | babes&brazzers
+904 | 3400 | Babenation
+907 | 1031 | TVX 40+
+908 | 1029 | XXX Girl Girl
+952 | 3009 | BBC One NE HD
+953 | 3007 | BBC One NW HD
+954 | 3017 | BBC One Yks HD
+955 | 3004 | BBC One Y&L HD
+956 | 3003 | BBC One WM HD
+957 | 3005 | BBC One EMidHD
+958 | 3006 | BBC One EastHD
+959 | 3008 | BBC One SE HD
+960 | 3001 | BBC One Wst HD
+961 | 3011 | BBC One Sth HD
+962 | 3014 | BBC One SW HD
+963 | 3018 | BBC One CI HD
+964 | 2082 | BBC One ScotHD
+965 | 2083 | BBC One Wal HD
+966 | 2081 | BBC One NI HD
+968 | 3015 | BBC Two Wal HD
+969 | 3019 | BBC Two NI HD
+970 | 2053 | BBC RB 1 HD
+996 | 1850 | Chl Line-up
