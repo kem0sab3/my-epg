@@ -138,6 +138,15 @@ def grab_bauer(stations, days, out_path):
     print(f"   Bauer radio schedules: {total} programmes for {len(stations)} stations", flush=True)
     return out_path
 
+def _sky_category(name):
+    n = name.lower()
+    for words, cat in ((("sports", "sky sp"), "Sports"), (("cinema",), "Movie"), (("news",), "News"), (("kids",), "Kids"),
+                       (("documentar", "nature", "history"), "Documentary"), (("comedy",), "Comedy"),
+                       (("crime",), "Crime"), (("sci-fi",), "Sci-Fi")):
+        if any(w in n for w in words):
+            return cat
+    return "Entertainment" if n else ""
+
 def grab_sky(services, days, out_path):
     """Listings from Sky's TV guide, by Sky service number (e.g. 1005 = Times Radio)."""
     tv = ET.Element("tv")
@@ -147,6 +156,7 @@ def grab_sky(services, days, out_path):
         sid, _, label = entry.partition("=")   # "4061=Sky One" gives the channel a proper name
         ch = ET.SubElement(tv, "channel", id=f"sky-{sid}")
         ET.SubElement(ch, "display-name").text = label or sid
+        category = _sky_category(label)
         for d in range(int(days)):
             date = (today + datetime.timedelta(days=d)).strftime("%Y%m%d")
             try:
@@ -167,6 +177,14 @@ def grab_sky(services, days, out_path):
                 ET.SubElement(p, "title").text = ev.get("t") or sid
                 if ev.get("sy"):
                     ET.SubElement(p, "desc").text = ev["sy"]
+                if category:
+                    ET.SubElement(p, "category", lang="en").text = category
+                sn, en = ev.get("seasonnumber"), ev.get("episodenumber")   # only shown when Sky's listing has them
+                if sn and en:
+                    ET.SubElement(p, "episode-num", system="onscreen").text = f"S{sn} E{en}"
+                    ET.SubElement(p, "episode-num", system="xmltv_ns").text = f"{int(sn)-1}.{int(en)-1}."
+                elif en:
+                    ET.SubElement(p, "episode-num", system="onscreen").text = f"E{en}"
                 total += 1
     ET.ElementTree(tv).write(out_path, encoding="utf-8", xml_declaration=True)
     print(f"   Sky guide: {total} programmes for {len(services)} channels", flush=True)
@@ -701,6 +719,27 @@ def update_playlist_header():
         f.write("\n".join(lines) + "\n")
     print(f"playlist.m3u now points to {link}")
 
+def write_channel_lists(avail):
+    """available_channels.txt = every channel the guides offer (so you can see what could be added);
+    sky_services.txt = Sky's own channel list. Both are for reference only."""
+    try:
+        with open(os.path.join(HERE, "available_channels.txt"), "w", encoding="utf-8") as f:
+            f.write("# source number | channel id | name   (source numbers follow the order in sources.txt)\n")
+            for cid, (name, n) in sorted(avail.items(), key=lambda x: (x[1][1], x[1][0].lower(), x[0])):
+                f.write(f"{n} | {cid} | {name}\n")
+    except Exception as e:
+        print(f"   !! could not write available_channels.txt: {e}", flush=True)
+    try:
+        j = _get_json("https://awk.epgsky.com/hawk/linear/services/4101/1")
+        rows = sorted(((str(x.get("c") or ""), str(x.get("sid")), (x.get("t") or "").strip()) for x in j.get("services") or []),
+                      key=lambda r: (int(r[0]) if r[0].isdigit() else 99999, r[1]))
+        with open(os.path.join(HERE, "sky_services.txt"), "w", encoding="utf-8") as f:
+            f.write("# Sky channel number | service id (use as sky:ID=Name in sources.txt) | name\n")
+            for c, sid, t in rows:
+                f.write(f"{c} | {sid} | {t}\n")
+    except Exception as e:
+        print(f"   !! could not write sky_services.txt: {e}", flush=True)
+
 def main():
     settings = read_settings()
     sources = read_list("sources.txt")
@@ -718,6 +757,7 @@ def main():
     listed = set()          # channel IDs that got at least one listing
     total_prog = 0
     ok_sources = 0
+    avail = {}              # every channel ID seen in any guide -> (name, source number)
 
     for i, src in enumerate(sources):
         print(f"[{i+1}/{len(sources)}] {src}", flush=True)
@@ -732,6 +772,9 @@ def main():
             for _, el in ET.iterparse(path, events=("end",)):
                 if el.tag == "channel":
                     cid = el.get("id")
+                    if cid and cid not in avail:
+                        dn0 = el.find("display-name")
+                        avail[cid] = (((dn0.text or "") if dn0 is not None else "").strip(), i + 1)
                     if cid and cid not in channels_done and (not wanted or cid in wanted):
                         names = set()
                         for dn in list(el.findall("display-name")):
@@ -781,6 +824,7 @@ def main():
         out.write("</tv>\n")
     os.replace(out_path + ".tmp", out_path)
     shutil.rmtree(tmpdir, ignore_errors=True)
+    write_channel_lists(avail)
     build_playlist(listed)
     try:
         import refresh_links
