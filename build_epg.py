@@ -148,25 +148,38 @@ def _sky_category(name):
     return "Entertainment" if n else ""
 
 def grab_sky(services, days, out_path):
-    """Listings from Sky's TV guide, by Sky service number (e.g. 1005 = Times Radio)."""
+    """Listings from Sky's TV guide, by Sky service number (e.g. 1005 = Times Radio).
+    An entry can be "4061=Sky One" to give the channel a proper name. Sky only publishes about a week ahead."""
+    from concurrent.futures import ThreadPoolExecutor
     tv = ET.Element("tv")
     total = 0
+    days = min(int(days), 9)
     today = datetime.datetime.now(datetime.timezone.utc).date()
-    for entry in services:
-        sid, _, label = entry.partition("=")   # "4061=Sky One" gives the channel a proper name
+    entries = [e.partition("=")[::2] for e in services]          # (sid, label)
+    jobs = [(sid, d) for sid, _ in entries for d in range(days)]
+
+    def one_day(job):
+        sid, d = job
+        date = (today + datetime.timedelta(days=d)).strftime("%Y%m%d")
+        for attempt in range(2):
+            try:
+                j = _get_json(f"https://awk.epgsky.com/hawk/linear/schedule/{date}/{sid}")
+                return (j.get("schedule") or [{}])[0].get("events") or []
+            except Exception as e:
+                err = e
+        if d == 0:
+            print(f"   !! sky {sid}: {err}", flush=True)
+        return []
+
+    with ThreadPoolExecutor(8) as ex:
+        results = dict(zip(jobs, ex.map(one_day, jobs)))
+
+    for sid, label in entries:
         ch = ET.SubElement(tv, "channel", id=f"sky-{sid}")
         ET.SubElement(ch, "display-name").text = label or sid
         category = _sky_category(label)
-        for d in range(int(days)):
-            date = (today + datetime.timedelta(days=d)).strftime("%Y%m%d")
-            try:
-                j = _get_json(f"https://awk.epgsky.com/hawk/linear/schedule/{date}/{sid}")
-                events = (j.get("schedule") or [{}])[0].get("events") or []
-            except Exception as e:
-                if d == 0:
-                    print(f"   !! sky {sid}: {e}", flush=True)
-                continue
-            for ev in events:
+        for d in range(days):
+            for ev in results[(sid, d)]:
                 try:
                     start = datetime.datetime.fromtimestamp(int(ev["st"]), datetime.timezone.utc)
                     stop = start + datetime.timedelta(seconds=int(ev["d"]))
