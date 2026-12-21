@@ -2248,6 +2248,8 @@ http://127.0.0.1/dummy-sky-4645
 http://127.0.0.1/dummy-sky-1140
 #EXTINF:-1 tvg-id="sky-1090" tvg-chno="790" tvg-name="Colors Gujarati" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1090.png" group-title="Sky TV",Colors Gujarati
 http://127.0.0.1/dummy-sky-1090
+#EXTINF:-1 tvg-id="sky-4002" tvg-chno="858" tvg-name="Sky Sports Main Event UHD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4002.png" group-title="Sky TV",Sky Sports Main Event UHD
+http://127.0.0.1/dummy-sky-4002-uhd
 #EXTINF:-1 tvg-id="BBCOneNorthEastCumbria.uk" tvg-chno="952" tvg-name="BBC One North East & Cumbria" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-one-uk.png" group-title="Sky TV",BBC One North East & Cumbria
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_east/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="BBCOneNorthWest.uk" tvg-chno="953" tvg-name="BBC One North West" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-one-uk.png" group-title="Sky TV",BBC One North West
