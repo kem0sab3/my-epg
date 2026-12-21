@@ -2108,12 +2108,6 @@ http://127.0.0.1/dummy-sky-4340
 http://127.0.0.1/dummy-sky-1183
 #EXTINF:-1 tvg-id="sky-3645" tvg-chno="623" tvg-name="Baby TV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3645.png" group-title="Sky TV",Baby TV
 http://127.0.0.1/dummy-sky-3645
-#EXTINF:-1 tvg-id="sky-5601" tvg-chno="640" tvg-name="Cartoon Network" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb5601.png" group-title="Sky TV",Cartoon Network
-http://127.0.0.1/dummy-sky-5601
-#EXTINF:-1 tvg-id="sky-1846" tvg-chno="642" tvg-name="Nickelodeon" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1846.png" group-title="Sky TV",Nickelodeon
-http://127.0.0.1/dummy-sky-1846
-#EXTINF:-1 tvg-id="sky-1857" tvg-chno="645" tvg-name="Nick Jr" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1857.png" group-title="Sky TV",Nick Jr
-http://127.0.0.1/dummy-sky-1857
 #EXTINF:-1 tvg-id="QVCUK.uk" tvg-chno="660" tvg-name="QVC" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/qvc-uk.png" group-title="Sky TV",QVC
 https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/master.m3u8
 #EXTINF:-1 tvg-id="sky-1089" tvg-chno="661" tvg-name="Must Have Ideas" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1089.png" group-title="Sky TV",Must Have Ideas
@@ -2254,72 +2248,6 @@ http://127.0.0.1/dummy-sky-4645
 http://127.0.0.1/dummy-sky-1140
 #EXTINF:-1 tvg-id="sky-1090" tvg-chno="790" tvg-name="Colors Gujarati" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1090.png" group-title="Sky TV",Colors Gujarati
 http://127.0.0.1/dummy-sky-1090
-#EXTINF:-1 tvg-id="sky-1402" tvg-chno="806" tvg-name="Sky One" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1402.png" group-title="Sky TV",Sky One
-http://127.0.0.1/dummy-sky-1402
-#EXTINF:-1 tvg-id="sky-2201" tvg-chno="807" tvg-name="Sky Witness" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2201.png" group-title="Sky TV",Sky Witness
-http://127.0.0.1/dummy-sky-2201
-#EXTINF:-1 tvg-id="sky-1412" tvg-chno="808" tvg-name="Sky Atlantic" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1412.png" group-title="Sky TV",Sky Atlantic
-http://127.0.0.1/dummy-sky-1412
-#EXTINF:-1 tvg-id="sky-2303" tvg-chno="809" tvg-name="U&Alibi" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2303.png" group-title="Sky TV",U&Alibi
-http://127.0.0.1/dummy-sky-2303
-#EXTINF:-1 tvg-id="sky-2304" tvg-chno="810" tvg-name="U&Gold" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2304.png" group-title="Sky TV",U&Gold
-http://127.0.0.1/dummy-sky-2304
-#EXTINF:-1 tvg-id="sky-2306" tvg-chno="811" tvg-name="U&Dave" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2306.png" group-title="Sky TV",U&Dave
-http://127.0.0.1/dummy-sky-2306
-#EXTINF:-1 tvg-id="sky-2510" tvg-chno="812" tvg-name="Comedy Central" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2510.png" group-title="Sky TV",Comedy Central
-http://127.0.0.1/dummy-sky-2510
-#EXTINF:-1 tvg-id="sky-1177" tvg-chno="813" tvg-name="Sky Comedy" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1177.png" group-title="Sky TV",Sky Comedy
-http://127.0.0.1/dummy-sky-1177
-#EXTINF:-1 tvg-id="sky-1127" tvg-chno="814" tvg-name="Sky Documentaries" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1127.png" group-title="Sky TV",Sky Documentaries
-http://127.0.0.1/dummy-sky-1127
-#EXTINF:-1 tvg-id="sky-2207" tvg-chno="819" tvg-name="Sky Crime" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2207.png" group-title="Sky TV",Sky Crime
-http://127.0.0.1/dummy-sky-2207
-#EXTINF:-1 tvg-id="GB60000197" tvg-chno="820" tvg-name="Sky Arts" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB60000197_20260421T123840SQUARE.png" group-title="Sky TV",Sky Arts
-https://jmp2.uk/stvp-GB60000197
-#EXTINF:-1 tvg-id="sky-1875" tvg-chno="821" tvg-name="Sky History" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1875.png" group-title="Sky TV",Sky History
-http://127.0.0.1/dummy-sky-1875
-#EXTINF:-1 tvg-id="sky-1194" tvg-chno="822" tvg-name="Sky Nature" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1194.png" group-title="Sky TV",Sky Nature
-http://127.0.0.1/dummy-sky-1194
-#EXTINF:-1 tvg-id="sky-2401" tvg-chno="823" tvg-name="Discovery" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2401.png" group-title="Sky TV",Discovery
-http://127.0.0.1/dummy-sky-2401
-#EXTINF:-1 tvg-id="sky-2501" tvg-chno="824" tvg-name="MTV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2501.png" group-title="Sky TV",MTV
-http://127.0.0.1/dummy-sky-2501
-#EXTINF:-1 tvg-id="sky-1806" tvg-chno="825" tvg-name="National Geographic" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1806.png" group-title="Sky TV",National Geographic
-http://127.0.0.1/dummy-sky-1806
-#EXTINF:-1 tvg-id="sky-3812" tvg-chno="828" tvg-name="TLC" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3812.png" group-title="Sky TV",TLC
-http://127.0.0.1/dummy-sky-3812
-#EXTINF:-1 tvg-id="sky-1628" tvg-chno="830" tvg-name="E4" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1628.png" group-title="Sky TV",E4
-http://127.0.0.1/dummy-sky-1628
-#EXTINF:-1 tvg-id="sky-3340" tvg-chno="831" tvg-name="More4" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3340.png" group-title="Sky TV",More4
-http://127.0.0.1/dummy-sky-3340
-#EXTINF:-1 tvg-id="sky-2505" tvg-chno="836" tvg-name="Sky Sci-Fi" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2505.png" group-title="Sky TV",Sky Sci-Fi
-http://127.0.0.1/dummy-sky-2505
-#EXTINF:-1 tvg-id="sky-1448" tvg-chno="837" tvg-name="Crime + Investigation" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1448.png" group-title="Sky TV",Crime + Investigation
-http://127.0.0.1/dummy-sky-1448
-#EXTINF:-1 tvg-id="sky-1847" tvg-chno="841" tvg-name="National Geographic Wild" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1847.png" group-title="Sky TV",National Geographic Wild
-http://127.0.0.1/dummy-sky-1847
-#EXTINF:-1 tvg-id="sky-1627" tvg-chno="855" tvg-name="Film4" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1627.png" group-title="Sky TV",Film4
-http://127.0.0.1/dummy-sky-1627
-#EXTINF:-1 tvg-id="sky-1314" tvg-chno="867" tvg-name="Sky Sports News" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1314.png" group-title="Sky TV",Sky Sports News
-http://127.0.0.1/dummy-sky-1314
-#EXTINF:-1 tvg-id="sky-4091" tvg-chno="873" tvg-name="Sky Sports Mix" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb4091.png" group-title="Sky TV",Sky Sports Mix
-http://127.0.0.1/dummy-sky-4091
-#EXTINF:-1 tvg-id="GB3300002NF" tvg-chno="881" tvg-name="Sky News" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GB3300002NF_20260707T052102SQUARE.png" group-title="Sky TV",Sky News
-https://jmp2.uk/stvp-GB3300002NF
-#EXTINF:-1 tvg-id="TRTWorld.tr" tvg-chno="886" tvg-name="TRT World" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-world-tr.png" group-title="Sky TV",TRT World
-https://tv-trtworld.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="sky-2601" tvg-chno="892" tvg-name="Sony TV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2601.png" group-title="Sky TV",Sony TV
-http://127.0.0.1/dummy-sky-2601
-#EXTINF:-1 tvg-id="sky-1771" tvg-chno="893" tvg-name="Star Plus" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb1771.png" group-title="Sky TV",Star Plus
-http://127.0.0.1/dummy-sky-1771
-#EXTINF:-1 tvg-id="sky-3714" tvg-chno="894" tvg-name="Colors" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3714.png" group-title="Sky TV",Colors
-http://127.0.0.1/dummy-sky-3714
-#EXTINF:-1 tvg-id="sky-2603" tvg-chno="895" tvg-name="Sony Max" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2603.png" group-title="Sky TV",Sony Max
-http://127.0.0.1/dummy-sky-2603
-#EXTINF:-1 tvg-id="sky-3613" tvg-chno="896" tvg-name="Star Gold" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb3613.png" group-title="Sky TV",Star Gold
-http://127.0.0.1/dummy-sky-3613
-#EXTINF:-1 tvg-id="sky-2607" tvg-chno="898" tvg-name="Zee TV" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/320/320/skychb2607.png" group-title="Sky TV",Zee TV
-http://127.0.0.1/dummy-sky-2607
 #EXTINF:-1 tvg-id="BBCOneNorthEastCumbria.uk" tvg-chno="952" tvg-name="BBC One North East & Cumbria" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-one-uk.png" group-title="Sky TV",BBC One North East & Cumbria
 https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_north_east/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="BBCOneNorthWest.uk" tvg-chno="953" tvg-name="BBC One North West" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-one-uk.png" group-title="Sky TV",BBC One North West

@@ -753,6 +753,26 @@ def write_channel_lists(avail):
     except Exception as e:
         print(f"   !! could not write sky_services.txt: {e}", flush=True)
 
+def write_sky_bouquets():
+    """sky_bouquets.txt = every channel in Sky's other regional/HD/UHD channel lists (reference only)."""
+    from concurrent.futures import ThreadPoolExecutor
+    jobs = [(b, sub) for b in range(4090, 4130) for sub in range(1, 5)]
+    def one(job):
+        try:
+            return job, _get_json(f"https://awk.epgsky.com/hawk/linear/services/{job[0]}/{job[1]}").get("services") or []
+        except Exception:
+            return job, []
+    try:
+        with ThreadPoolExecutor(8) as ex:
+            res = list(ex.map(one, jobs))
+        with open(os.path.join(HERE, "sky_bouquets.txt"), "w", encoding="utf-8") as f:
+            f.write("# bouquet/sub | Sky channel number | service id | name\n")
+            for (b, sub), svcs in res:
+                for x in svcs:
+                    f.write(f"{b}/{sub} | {x.get('c') or ''} | {x.get('sid')} | {(x.get('t') or '').strip()}\n")
+    except Exception as e:
+        print(f"   !! could not write sky_bouquets.txt: {e}", flush=True)
+
 def main():
     settings = read_settings()
     sources = read_list("sources.txt")
@@ -838,6 +858,7 @@ def main():
     os.replace(out_path + ".tmp", out_path)
     shutil.rmtree(tmpdir, ignore_errors=True)
     write_channel_lists(avail)
+    write_sky_bouquets()
     build_playlist(listed)
     try:
         import refresh_links
