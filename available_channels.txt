@@ -17738,7 +17738,6 @@
 19 | sky-4100 | Best Direct
 19 | sky-5609 | Boomerang
 19 | sky-5603 | Boomerang +1
-19 | sky-5601 | Cartoon Network
 19 | sky-5610 | Cartoon Network +1
 19 | sky-1371 | Cartoonito
 19 | sky-1670 | Channel 4 +1
@@ -17748,19 +17747,15 @@
 19 | sky-4421 | Christmas 24+
 19 | sky-3815 | CHSTV
 19 | sky-1372 | Colors
-19 | sky-3714 | Colors
 19 | sky-1105 | Colors Cineplex
 19 | sky-1090 | Colors Gujarati
 19 | sky-3916 | Colors Rishtey
-19 | sky-2510 | Comedy Central
 19 | sky-4056 | Comedy Central
 19 | sky-1813 | ComedyXtra
-19 | sky-1448 | Crime + Investigation
 19 | sky-4088 | Crime + Investigation
 19 | sky-1018 | Cruise1st.tv
 19 | sky-5541 | Daystar
 19 | sky-1235 | Deen TV
-19 | sky-2401 | Discovery
 19 | sky-2404 | Discovery +1
 19 | sky-2407 | Discovery History
 19 | sky-3760 | Discovery History +1
@@ -17772,14 +17767,12 @@
 19 | sky-1189 | DM News English
 19 | sky-3618 | DMAX
 19 | sky-1865 | DMAX +1
-19 | sky-1628 | E4
 19 | sky-3300 | E4 +1
 19 | sky-1758 | E4 Extra
 19 | sky-3109 | Eman Channel
 19 | sky-3111 | Eman Channel
 19 | sky-3117 | EWTN Catholic
 19 | sky-4404 | Faith World TV
-19 | sky-1627 | Film4
 19 | sky-1629 | Film4 +1
 19 | sky-3590 | Food Network
 19 | sky-3592 | Food Network +1
@@ -17817,20 +17810,14 @@
 19 | sky-4502 | Legend Xtra +1
 19 | sky-1228 | LoveWorld
 19 | sky-4460 | Madani Channel
-19 | sky-3340 | More4
 19 | sky-3310 | More4 +1
 19 | sky-3202 | MTA1 World
-19 | sky-2501 | MTV
 19 | sky-1089 | Must Have Ideas
 19 | sky-1879 | MysteryX
-19 | sky-1806 | National Geographic
 19 | sky-4031 | National Geographic
-19 | sky-1847 | National Geographic Wild
 19 | sky-4025 | National Geographic Wild
 19 | sky-1821 | NDTV World
-19 | sky-1857 | Nick Jr
 19 | sky-4340 | Nick Jr Too
-19 | sky-1846 | Nickelodeon
 19 | sky-1849 | Nicktoons
 19 | sky-3715 | Noor TV
 19 | sky-4505 | NOW Christmas
@@ -17853,33 +17840,17 @@
 19 | sky-3355 | Sangat
 19 | sky-1100 | Sanskar
 19 | sky-3650 | Sikh Channel
-19 | sky-1412 | Sky Atlantic
 19 | sky-4015 | Sky Cinema Favourites
-19 | sky-1177 | Sky Comedy
-19 | sky-2207 | Sky Crime
-19 | sky-1127 | Sky Documentaries
-19 | sky-1875 | Sky History
-19 | sky-1194 | Sky Nature
-19 | sky-1402 | Sky One
-19 | sky-2505 | Sky Sci-Fi
-19 | sky-4091 | Sky Sports Mix
-19 | sky-1314 | Sky Sports News
-19 | sky-2201 | Sky Witness
 19 | sky-3392 | SonLife
-19 | sky-2603 | Sony Max
 19 | sky-4046 | Sony Max
 19 | sky-5431 | Sony Max 2
 19 | sky-3631 | Sony SAB
-19 | sky-2601 | Sony TV
 19 | sky-4045 | Sony TV
 19 | sky-3608 | Star Bharat
-19 | sky-3613 | Star Gold
 19 | sky-4047 | Star Gold
-19 | sky-1771 | Star Plus
 19 | sky-5300 | Star Plus
 19 | sky-4408 | Takbeer TV
 19 | sky-5252 | Talking Pictures TV
-19 | sky-3812 | TLC
 19 | sky-5450 | TLC
 19 | sky-5451 | TLC +1
 19 | sky-1210 | TNT Sports Box Office
@@ -17892,17 +17863,14 @@
 19 | sky-5426 | TV One
 19 | sky-3632 | TV Warehouse
 19 | sky-5882 | TVC News
-19 | sky-2303 | U&Alibi
 19 | sky-3825 | U&Alibi
 19 | sky-2630 | U&Alibi +1
-19 | sky-2306 | U&Dave
 19 | sky-3809 | U&Dave
 19 | sky-2320 | U&Dave Ja Vu
 19 | sky-2612 | U&Drama
 19 | sky-1081 | U&Drama +1
 19 | sky-2302 | U&Eden
 19 | sky-2307 | U&Eden +1
-19 | sky-2304 | U&Gold
 19 | sky-6513 | U&Gold
 19 | sky-2703 | U&Gold +1
 19 | sky-2617 | U&W
@@ -17912,4 +17880,3 @@
 19 | sky-2608 | Zee Cinema
 19 | sky-1188 | Zee Punjabi
 19 | sky-1016 | Zee TV
-19 | sky-2607 | Zee TV
