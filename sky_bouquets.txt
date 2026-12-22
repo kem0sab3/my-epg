@@ -244,6 +244,7 @@
 4096/1 | 747 | 3111 | Eman Channel
 4096/1 | 748 | 4265 | ARY Digital
 4096/1 | 751 | 1009 | QTV Religious
+4096/1 | 760 | 5715 | PTC PUNJABI
 4096/1 | 761 | 1041 | Panjab TV
 4096/1 | 762 | 3650 | Sikh Channel
 4096/1 | 763 | 3355 | Sangat
@@ -606,6 +607,7 @@
 4096/2 | 747 | 3111 | Eman Channel
 4096/2 | 748 | 4265 | ARY Digital
 4096/2 | 751 | 1009 | QTV Religious
+4096/2 | 760 | 5715 | PTC PUNJABI
 4096/2 | 761 | 1041 | Panjab TV
 4096/2 | 762 | 3650 | Sikh Channel
 4096/2 | 763 | 3355 | Sangat
@@ -968,6 +970,7 @@
 4096/3 | 747 | 3111 | Eman Channel
 4096/3 | 748 | 4265 | ARY Digital
 4096/3 | 751 | 1009 | QTV Religious
+4096/3 | 760 | 5715 | PTC PUNJABI
 4096/3 | 761 | 1041 | Panjab TV
 4096/3 | 762 | 3650 | Sikh Channel
 4096/3 | 763 | 3355 | Sangat
@@ -1330,6 +1333,7 @@
 4096/4 | 747 | 3111 | Eman Channel
 4096/4 | 748 | 4265 | ARY Digital
 4096/4 | 751 | 1009 | QTV Religious
+4096/4 | 760 | 5715 | PTC PUNJABI
 4096/4 | 761 | 1041 | Panjab TV
 4096/4 | 762 | 3650 | Sikh Channel
 4096/4 | 763 | 3355 | Sangat
@@ -1694,6 +1698,7 @@
 4097/1 | 747 | 3111 | Eman Channel
 4097/1 | 748 | 4265 | ARY Digital
 4097/1 | 751 | 1009 | QTV Religious
+4097/1 | 760 | 5715 | PTC PUNJABI
 4097/1 | 761 | 1041 | Panjab TV
 4097/1 | 762 | 3650 | Sikh Channel
 4097/1 | 763 | 3355 | Sangat
@@ -2061,6 +2066,7 @@
 4097/2 | 747 | 3111 | Eman Channel
 4097/2 | 748 | 4265 | ARY Digital
 4097/2 | 751 | 1009 | QTV Religious
+4097/2 | 760 | 5715 | PTC PUNJABI
 4097/2 | 761 | 1041 | Panjab TV
 4097/2 | 762 | 3650 | Sikh Channel
 4097/2 | 763 | 3355 | Sangat
@@ -2428,6 +2434,7 @@
 4097/3 | 747 | 3111 | Eman Channel
 4097/3 | 748 | 4265 | ARY Digital
 4097/3 | 751 | 1009 | QTV Religious
+4097/3 | 760 | 5715 | PTC PUNJABI
 4097/3 | 761 | 1041 | Panjab TV
 4097/3 | 762 | 3650 | Sikh Channel
 4097/3 | 763 | 3355 | Sangat
@@ -2795,6 +2802,7 @@
 4097/4 | 747 | 3111 | Eman Channel
 4097/4 | 748 | 4265 | ARY Digital
 4097/4 | 751 | 1009 | QTV Religious
+4097/4 | 760 | 5715 | PTC PUNJABI
 4097/4 | 761 | 1041 | Panjab TV
 4097/4 | 762 | 3650 | Sikh Channel
 4097/4 | 763 | 3355 | Sangat
@@ -3162,6 +3170,7 @@
 4101/1 | 747 | 3111 | Eman Channel
 4101/1 | 748 | 4265 | ARY Digital
 4101/1 | 751 | 1009 | QTV Religious
+4101/1 | 760 | 5715 | PTC PUNJABI
 4101/1 | 761 | 1041 | Panjab TV
 4101/1 | 762 | 3650 | Sikh Channel
 4101/1 | 763 | 3355 | Sangat
@@ -3529,6 +3538,7 @@
 4101/2 | 747 | 3111 | Eman Channel
 4101/2 | 748 | 4265 | ARY Digital
 4101/2 | 751 | 1009 | QTV Religious
+4101/2 | 760 | 5715 | PTC PUNJABI
 4101/2 | 761 | 1041 | Panjab TV
 4101/2 | 762 | 3650 | Sikh Channel
 4101/2 | 763 | 3355 | Sangat
@@ -3896,6 +3906,7 @@
 4101/3 | 747 | 3111 | Eman Channel
 4101/3 | 748 | 4265 | ARY Digital
 4101/3 | 751 | 1009 | QTV Religious
+4101/3 | 760 | 5715 | PTC PUNJABI
 4101/3 | 761 | 1041 | Panjab TV
 4101/3 | 762 | 3650 | Sikh Channel
 4101/3 | 763 | 3355 | Sangat
@@ -4263,6 +4274,7 @@
 4101/4 | 747 | 3111 | Eman Channel
 4101/4 | 748 | 4265 | ARY Digital
 4101/4 | 751 | 1009 | QTV Religious
+4101/4 | 760 | 5715 | PTC PUNJABI
 4101/4 | 761 | 1041 | Panjab TV
 4101/4 | 762 | 3650 | Sikh Channel
 4101/4 | 763 | 3355 | Sangat
@@ -4629,6 +4641,7 @@
 4105/1 | 747 | 3111 | Eman Channel
 4105/1 | 748 | 4265 | ARY Digital
 4105/1 | 751 | 1009 | QTV Religious
+4105/1 | 760 | 5715 | PTC PUNJABI
 4105/1 | 761 | 1041 | Panjab TV
 4105/1 | 762 | 3650 | Sikh Channel
 4105/1 | 763 | 3355 | Sangat
@@ -4993,6 +5006,7 @@
 4105/2 | 747 | 3111 | Eman Channel
 4105/2 | 748 | 4265 | ARY Digital
 4105/2 | 751 | 1009 | QTV Religious
+4105/2 | 760 | 5715 | PTC PUNJABI
 4105/2 | 761 | 1041 | Panjab TV
 4105/2 | 762 | 3650 | Sikh Channel
 4105/2 | 763 | 3355 | Sangat
@@ -5357,6 +5371,7 @@
 4105/3 | 747 | 3111 | Eman Channel
 4105/3 | 748 | 4265 | ARY Digital
 4105/3 | 751 | 1009 | QTV Religious
+4105/3 | 760 | 5715 | PTC PUNJABI
 4105/3 | 761 | 1041 | Panjab TV
 4105/3 | 762 | 3650 | Sikh Channel
 4105/3 | 763 | 3355 | Sangat
@@ -5721,6 +5736,7 @@
 4105/4 | 747 | 3111 | Eman Channel
 4105/4 | 748 | 4265 | ARY Digital
 4105/4 | 751 | 1009 | QTV Religious
+4105/4 | 760 | 5715 | PTC PUNJABI
 4105/4 | 761 | 1041 | Panjab TV
 4105/4 | 762 | 3650 | Sikh Channel
 4105/4 | 763 | 3355 | Sangat
@@ -6088,6 +6104,7 @@
 4109/1 | 747 | 3111 | Eman Channel
 4109/1 | 748 | 4265 | ARY Digital
 4109/1 | 751 | 1009 | QTV Religious
+4109/1 | 760 | 5715 | PTC PUNJABI
 4109/1 | 761 | 1041 | Panjab TV
 4109/1 | 762 | 3650 | Sikh Channel
 4109/1 | 763 | 3355 | Sangat
@@ -6631,6 +6648,7 @@
 4109/2 | 747 | 3111 | Eman Channel
 4109/2 | 748 | 4265 | ARY Digital
 4109/2 | 751 | 1009 | QTV Religious
+4109/2 | 760 | 5715 | PTC PUNJABI
 4109/2 | 761 | 1041 | Panjab TV
 4109/2 | 762 | 3650 | Sikh Channel
 4109/2 | 763 | 3355 | Sangat
@@ -7170,6 +7188,7 @@
 4109/3 | 747 | 3111 | Eman Channel
 4109/3 | 748 | 4265 | ARY Digital
 4109/3 | 751 | 1009 | QTV Religious
+4109/3 | 760 | 5715 | PTC PUNJABI
 4109/3 | 761 | 1041 | Panjab TV
 4109/3 | 762 | 3650 | Sikh Channel
 4109/3 | 763 | 3355 | Sangat
@@ -7561,6 +7580,7 @@
 4109/4 | 747 | 3111 | Eman Channel
 4109/4 | 748 | 4265 | ARY Digital
 4109/4 | 751 | 1009 | QTV Religious
+4109/4 | 760 | 5715 | PTC PUNJABI
 4109/4 | 761 | 1041 | Panjab TV
 4109/4 | 762 | 3650 | Sikh Channel
 4109/4 | 763 | 3355 | Sangat
@@ -8065,6 +8085,7 @@
 4110/1 | 747 | 3111 | Eman Channel
 4110/1 | 748 | 4265 | ARY Digital
 4110/1 | 751 | 1009 | QTV Religious
+4110/1 | 760 | 5715 | PTC PUNJABI
 4110/1 | 761 | 1041 | Panjab TV
 4110/1 | 762 | 3650 | Sikh Channel
 4110/1 | 763 | 3355 | Sangat
@@ -8418,6 +8439,7 @@
 4110/2 | 747 | 3111 | Eman Channel
 4110/2 | 748 | 4265 | ARY Digital
 4110/2 | 751 | 1009 | QTV Religious
+4110/2 | 760 | 5715 | PTC PUNJABI
 4110/2 | 761 | 1041 | Panjab TV
 4110/2 | 762 | 3650 | Sikh Channel
 4110/2 | 763 | 3355 | Sangat
@@ -8795,6 +8817,7 @@
 4110/3 | 747 | 3111 | Eman Channel
 4110/3 | 748 | 4265 | ARY Digital
 4110/3 | 751 | 1009 | QTV Religious
+4110/3 | 760 | 5715 | PTC PUNJABI
 4110/3 | 761 | 1041 | Panjab TV
 4110/3 | 762 | 3650 | Sikh Channel
 4110/3 | 763 | 3355 | Sangat

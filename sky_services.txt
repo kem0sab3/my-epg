@@ -288,6 +288,7 @@
 747 | 3111 | Eman Channel
 748 | 4265 | ARY Digital
 751 | 1009 | QTV Religious
+760 | 5715 | PTC PUNJABI
 761 | 1041 | Panjab TV
 762 | 3650 | Sikh Channel
 763 | 3355 | Sangat
