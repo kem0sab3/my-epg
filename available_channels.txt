@@ -4128,25 +4128,6 @@
 13 | dummy-3067203 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 19
 13 | dummy-3067204 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NBA PASS PPV 20
 13 | dummy-2090796 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 100
-13 | dummy-2090730 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 34
-13 | dummy-2090731 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 35
-13 | dummy-2090732 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 36
-13 | dummy-2090733 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 37
-13 | dummy-2090734 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 38
-13 | dummy-2090735 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 39
-13 | dummy-2090736 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 40
-13 | dummy-2090737 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 41
-13 | dummy-2090738 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 42
-13 | dummy-2090739 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 43
-13 | dummy-2090740 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 44
-13 | dummy-2090741 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 45
-13 | dummy-2090742 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 46
-13 | dummy-2090743 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 47
-13 | dummy-2090744 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 48
-13 | dummy-2090745 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 49
-13 | dummy-2090746 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 50
-13 | dummy-2090747 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 51
-13 | dummy-2090748 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 52
 13 | dummy-2090749 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 53
 13 | dummy-2090750 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 54
 13 | dummy-2090751 | - NO EVENT STREAMING - | 8K EXCLUSIVE | US: NFHS PPV 55
@@ -5364,6 +5345,7 @@
 13 | altitudesport.us | Altitude Sport
 13 | altitudesports.us | Altitude Sports
 13 | altitudesports2.us | Altitude Sports 2
+13 | AltitudeSports.us | Altitude Sports.us
 13 | dummy-1714986 | Alvin
 13 | dummy-1133097 | Always Christmas
 13 | AlwaysFunny.us | Always Funny
@@ -5565,7 +5547,6 @@
 13 | Astro.Sports.Plus.my | Astro Sports Plus
 13 | 397396 | Astro Sports Preimer League
 13 | dummy-1714161 | At Home With Family Handyman
-13 | AtHomewithFamilyHandyman.us | At Home with Family Handyman US
 13 | dummy-1714162 | At The Movies
 13 | dummy-2751947 | ATG Live
 13 | dummy-2751948 | ATG Live
@@ -5805,7 +5786,6 @@
 13 | axs.us | AXS
 13 | axstv.us | AXS TV
 13 | axstvnow.us | AXS TV NOW
-13 | AXSTV.us | AXS TV US
 13 | dummy-1714165 | Azteca Deportes
 13 | dummy-1714166 | Azteca Internacional
 13 | dummy-712604 | Azusa Pacific vs Linfield @ Dec 16 9:00 PM :Flo College  42
@@ -5883,7 +5863,7 @@
 13 | BBCAmerica.us | BBC America US
 13 | bbcasiannetwork.uk | BBC Asian Network
 13 | dummy-1133134 | Bbc Comedy
-13 | 400000063 | Bbc Earth
+13 | 400000063 | BBC Earth
 13 | bbcearth.us | BBC Earth
 13 | dummy-1242695 | Bbc Earth
 13 | dummy-1714173 | Bbc Earth
@@ -6047,6 +6027,7 @@
 13 | beinsports6.us | beIN SPORTS 6
 13 | beinsports7.us | beIN SPORTS 7
 13 | beinsports8.us | beIN SPORTS 8
+13 | beINSports.us | Bein Sports Connect 8
 13 | dummy-1714176 | Bein Sports Xtra
 13 | 613759 | beIN Sports XTRA En Español
 13 | dummy-1714177 | Bein Sports Xtra En Español
@@ -6099,10 +6080,10 @@
 13 | dummy-1708167 | Bet
 13 | betgospel.us | BET GOSPEL
 13 | bether.us | BET Her
+13 | BETHer.us | BET Her.us
 13 | betjams.us | BET Jams
 13 | dummy-1714180 | Bet Pluto Tv
 13 | betsoul.us | BET Soul
-13 | BET.us | BET US
 13 | betxtylerperrycomedy.us | BET x Tyler Perry Comedy
 13 | dummy-1714181 | Bet X Tyler Perry Comedy
 13 | betxtylerperrydrama.us | BET x Tyler Perry Drama
@@ -6155,6 +6136,7 @@
 13 | dummy-6625083 | Big Money in the Morning @ Nov 19 06:00 :FOX ONE  06
 13 | dummy-1745168 | Big Papi Needs A Job
 13 | bigtennetwork.us | Big Ten Network
+13 | BigTen.us | Big Ten Network Overflow 4
 13 | dummy-1745334 | Big Time Rush
 13 | dummy-1745335 | Bill Burr Presents: The Ringers
 13 | dummy-1745336 | Bill Nye Saves The World
@@ -6262,7 +6244,7 @@
 13 | dummy-1745342 | Boston Legal
 13 | BostonRedSox.mlb | Boston Red Sox
 13 | bouncetv.us | Bounce TV
-13 | BounceTV.us | Bounce TV US
+13 | BounceTV.us | Bounce TV.us
 13 | 684164 | Bounce XL
 13 | bouncexl.us | Bounce XL
 13 | dummy-1714191 | Bounce Xl
@@ -6301,7 +6283,6 @@
 13 | bravesvision.us | BravesVision
 13 | bravo.ca | Bravo
 13 | bravo.us | Bravo
-13 | Bravo.us | Bravo US
 13 | bravovault.us | Bravo Vault
 13 | dummy-1714192 | Bravo Vault
 13 | bravowest.us | Bravo West
@@ -6360,7 +6341,6 @@
 13 | dummy-1714195 | Buzzr
 13 | byutv.us | BYUtv
 13 | dummy-1714196 | C4 En Alerta
-13 | SportsnetOne.ca | CA - SPORTSNET 1
 13 | SportsnetOne(SN1).ca | CA - SPORTSNET ONE HD ◉
 13 | TCM.ca | CA - TCM CANADA
 13 | dummy-889408 | CA | CFL 00ⓧ: Montreal Alouettes vs Hamilton Tiger-Cats | Sat 8th Nov 3:00 PM ET
@@ -6882,6 +6862,7 @@
 13 | 555126 | Cheddar
 13 | cheddarbusiness.us | Cheddar Business
 13 | cheddarnews.us | Cheddar News
+13 | Cheddar.us | Cheddar.us
 13 | dummy-1713901 | Cheers
 13 | dummy-1745056 | Cheers
 13 | dummy-1714228 | Cheers + Frasier
@@ -7020,10 +7001,9 @@
 13 | cinemaxaction.us | Cinemax Action
 13 | CinemaxAction.us | Cinemax Action US
 13 | cinemaxclassics.us | Cinemax Classics
-13 | CinemaxClassics.us | Cinemax Classics US
+13 | CinemaxClassics.us | Cinemax Classics.us
 13 | dummy-1714233 | Cinemax East
 13 | cinemaxhits.us | Cinemax Hits
-13 | CinemaxHits.us | Cinemax Hits US
 13 | cinemaxwest.us | Cinemax West
 13 | dummy-1714234 | Cinemax West
 13 | dummy-6332235 | Cinemáx
@@ -7032,7 +7012,6 @@
 13 | cinevault.us | Cinevault
 13 | dummy-1714235 | Cinevault
 13 | cinevaultclassics.us | CINEVAULT Classics
-13 | Cinevault.us | Cinevault US
 13 | cinevaultwestern.us | CINEVAULT Westerns
 13 | cinevaultwesterns.us | CINEVAULT Westerns
 13 | 673500 | CINEVAULT: Classics
@@ -7070,7 +7049,6 @@
 13 | plex.tv.Classic.Car.Auctions.plex | Classic Car Auctions
 13 | dummy-1714771 | Classic Car Auctions By History
 13 | dummy-3407968 | CLASSIC CHRISTMAS
-13 | ClassicCinema.us | Classic Cinema US
 13 | dummy-3407890 | CLASSIC COUNTRY
 13 | dummy-3407993 | CLASSIC DANCE
 13 | classicdoctorwho.us | Classic Doctor Who
@@ -7087,7 +7065,6 @@
 13 | dummy-3453695 | Clean Slate
 13 | dummy-1744935 | Cleaners
 13 | cleotv.us | Cleo TV
-13 | CleoTV.us | Cleo TV US
 13 | dummy-1714241 | Cleveland 19 News Plus
 13 | teamarr-event-401910174 | Cleveland Cavaliers @ Washington Wizards
 13 | ClevelandGuardians.mlb | Cleveland Guardians
@@ -7217,7 +7194,7 @@
 13 | comedytv.us | ComedyTV
 13 | ComedyTV.us | ComedyTV US
 13 | comet.us | Comet
-13 | Comet.us | Comet US
+13 | Comet.us | Comet.us
 13 | dummy-1745178 | Comic Book Men
 13 | dummy-1745366 | Comicstaan
 13 | dummy-1745367 | Community
@@ -7283,6 +7260,7 @@
 13 | dummy-6565727 | Court 7-NCAA Division I Singles & Doubles Championships (Round of 16) @ Nov 19 8:00 AM :Disney+ USA  08
 13 | dummy-6565735 | Court 8-NCAA Division I Singles & Doubles Championships (Round of 16) @ Nov 19 8:00 AM :Disney+ USA  16
 13 | dummy-6565732 | Court 9-NCAA Division I Singles & Doubles Championships (Round of 16) @ Nov 19 8:00 AM :Disney+ USA  13
+13 | CourtTV.us | Court TV
 13 | courttv.uk | Court TV
 13 | courttv.us | Court TV
 13 | dummy-1714252 | Court Tv
@@ -7292,7 +7270,6 @@
 13 | dummy-6054429 | Coventry City
 13 | dummy-1721352 | Cow & Chicken
 13 | cowboychannel.us | Cowboy Channel
-13 | TheCowboyChannel.us | Cowboy Channel US
 13 | plex.tv.Cowboy+.Sports.plex | Cowboy+ Sports
 13 | coxlasvegastbs.us | Cox Las Vegas TBS
 13 | cozitv.us | COZI TV
@@ -7516,6 +7493,7 @@
 13 | dummy-2396 | Dazn Rise
 13 | dummy-1915553 | DAZN UNBEATEN ᴿᴬᵂ
 13 | dummy-2393 | Dazn Womans Football
+13 | ZONADAZN.it | DAZN ZONA IT ᴿᴬᵂ
 13 | dummy-1915682 | DAZNT F1 ᴴᴰ
 13 | dummy-1721355 | Dc Super Hero Girls
 13 | dummy-1745747 | Dci Banks
@@ -7637,15 +7615,16 @@
 13 | discoverychannel.uk | Discovery Channel
 13 | discoverychannel.us | Discovery Channel
 13 | DiscoveryChannel.us | Discovery Channel US
+13 | DiscoveryEnEspanol.us | Discovery en Espanol.us
 13 | discoveryfamily.us | Discovery Family
 13 | discoveryhistory.uk | Discovery History
 13 | discoveryhistory.uk.plus1 | Discovery History.plus1
 13 | discoverylife.us | Discovery Life
+13 | DiscoveryLifeChannel.us | Discovery Life Channel.us
 13 | discoveryscience.ca | Discovery Science
 13 | discoveryscience.uk | Discovery Science
 13 | discoveryscience.us | Discovery Science
 13 | discoveryturbo.uk | Discovery Turbo
-13 | DiscoveryTurbo.us | Discovery Turbo US
 13 | discoveryturbo.uk.plus1 | Discovery Turbo.plus1
 13 | discoverywest.us | DISCOVERY West
 13 | dummy-1715071 | Discovery+ Doc 1
@@ -7665,7 +7644,6 @@
 13 | disneyjunior.ca | Disney Junior
 13 | disneyjunior.us | Disney Junior
 13 | dummy-891104 | Disney Junior
-13 | DisneyJunior.us | Disney Junior US
 13 | disneyjuniorwest.us | Disney Junior West
 13 | dummy-3407998 | DISNEY PIANO
 13 | dummy-1713813 | Disney Plus 1
@@ -7703,6 +7681,7 @@
 13 | dummy-1745392 | Divorce
 13 | divorcecourt.us | Divorce Court
 13 | dummy-1714272 | Divorce Court
+13 | 100631 | DK: V Sport (C)
 13 | dmax.uk | DMAX
 13 | dmax.uk.plus1 | DMAX.plus1
 13 | dummy-1242715 | Dmi Tv
@@ -7793,8 +7772,8 @@
 13 | dummy-1133272 | E! Keeping Up
 13 | dummy-1714279 | E! Keeping Up
 13 | e4.uk | E4
+13 | E4+1.uk | E4 +1
 13 | e4extra.uk | E4 Extra
-13 | E4+1.uk | E4+1
 13 | dummy-1745402 | Early Doors
 13 | dummy-6330592 | Earth Day 365
 13 | dummy-1133273 | Earthday 365
@@ -7806,7 +7785,6 @@
 13 | dummy-6332282 | Ebony Tv
 13 | 400000056 | Ebony TV by Lionsgate
 13 | dummy-1613471 | Ebony Tv By Lionsgate
-13 | EbonyTVbyLionsgate.us | Ebony TV by Lionsgate US
 13 | dummy-1714857 | Eddy Murphy
 13 | dummy-1715173 | Eddy Murphy
 13 | eden.nz | eden
@@ -7950,12 +7928,17 @@
 13 | dummy-1613403 | EN: ONEPLAY Vlad-Challenge
 13 | dummy-4211915 | End | Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder | all | 23-12-2026 | 09:15 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 1
 13 | dummy-4206180 | End | Big Bash League 2026-27 - 10th Match - Adelaide Strikers vs Sydney Thunder | all | 23-12-2026 | 09:15 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 1
+13 | dummy-4206188 | End | Chris Vernon Show | all | 23-12-2026 | 18:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 9
 13 | dummy-4206181 | End | Dec 23 - PTT Loughborough | all | 23-12-2026 | 10:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 2
+13 | dummy-4206186 | End | Dubai Basketball vs. Panathinaikos Aktor | all | 23-12-2026 | 17:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 7
+13 | dummy-4206194 | End | Final: Al Ahli vs. Al Nassr | all | 23-12-2026 | 16:45 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 15
+13 | dummy-4206185 | End | Gary Parrish Show | all | 23-12-2026 | 16:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 6
 13 | dummy-4211916 | End | Jake Paul vs. Doumbe: Weigh-In | all | 23-12-2026 | 14:57 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 2
 13 | dummy-4206184 | End | Jake Paul vs. Doumbe: Weigh-In | all | 23-12-2026 | 14:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 5
 13 | dummy-4206196 | End | Jessica Benson Show | all | 23-12-2026 | 00:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 17
-13 | dummy-4211919 | End | Marquette vs. Butler | all | 23-12-2026 | 23:57 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 5
-13 | dummy-4211918 | End | UTSA vs. Air Force | all | 23-12-2026 | 23:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 4
+13 | dummy-4206187 | End | M Slalom: Trentino Run 1 | all | 23-12-2026 | 17:45 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 8
+13 | dummy-4206197 | End | Madonna di Campiglio - Men's Slalom, Run 1 | all | 23-12-2026 | 17:35 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 18
+13 | dummy-4206189 | End | UConn vs. Villanova | all | 23-12-2026 | 19:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 10
 13 | dummy-4206182 | End | X2O Badkamers Trofee | Loenhout | all | 23-12-2026 | 13:42 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 3
 13 | dummy-4206183 | End | X2O Badkamers Trofee | Loenhout | all | 23-12-2026 | 14:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 4
 13 | dummy-1745754 | Endeavour
@@ -7971,28 +7954,45 @@
 13 | dummy-2090702 | ENDED | AWAY VS. CHRISTIAN CO. | Wed 23 Dec 09:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 6
 13 | dummy-2090701 | ENDED | AWAY VS. COMSTOCK | Wed 23 Dec 09:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 5
 13 | dummy-2090704 | ENDED | AWAY VS. E. GUILFORD | Wed 23 Dec 09:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 8
+13 | dummy-2090729 | ENDED | AWAY VS. GLENBARD SOUTH | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 33
 13 | dummy-2090705 | ENDED | AWAY VS. GRANDVILLE | Wed 23 Dec 09:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 9
 13 | dummy-2090700 | ENDED | AWAY VS. MASON COUNTY | Wed 23 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 4
+13 | dummy-2090724 | ENDED | AWAY VS. NORTH MASON | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 28
 13 | dummy-2090697 | ENDED | AYCOCK, C. B. | Wed 23 Dec 07:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 1
+13 | dummy-2090725 | ENDED | BATTLE ON THE HILL CHRISTMAS CLASSIC 2026 - DAY 3 PART 1 | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 29
 13 | dummy-678724 | ENDED | BNEY SAKHNIN VS. BEITAR TUBRUK | Sun 06 Dec 07:45 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 14
 13 | dummy-678715 | ENDED | BOYS | DAY 3 | Sun 06 Dec 05:55 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 5
 13 | dummy-2090713 | ENDED | BROOKLYN COLL. VS. WEST NASSAU | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 17
 13 | dummy-678736 | ENDED | BUFFLES FC V HODIO FC | Sun 06 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 26
+13 | dummy-2090747 | ENDED | BUNNELL VS. STAPLES | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 51
+13 | dummy-4160007 | ENDED | CALHOUN STREET: EPISODE 8 | Wed 23 Dec 15:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 11
+13 | dummy-2090722 | ENDED | CAMPBELL COUNTY VS. BISHOP BROSSART | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 26
+13 | dummy-2090733 | ENDED | CHANCELLOR VS. FREEDOM | Wed 23 Dec 13:45 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 37
 13 | dummy-678733 | ENDED | CHITIPA UNITED VS. RED LIONS | Sun 06 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 23
+13 | dummy-2090746 | ENDED | CLAREMONT VS. COLONY | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 50
 13 | dummy-2090710 | ENDED | COFFMAN | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 14
+13 | dummy-4160003 | ENDED | COLORADO STATE VS. LOYOLA CHICAGO | Wed 23 Dec 13:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 7
 13 | dummy-678740 | ENDED | DAMISSA FC VS. ESPOIR FC | Sun 06 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 30
 13 | dummy-678726 | ENDED | DEDZA DYNAMOS FC VS. MAFCO FC | Sun 06 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 16
 13 | dummy-2090706 | ENDED | DUNDEE-CROWN VS. WTHS | Wed 23 Dec 09:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 10
+13 | dummy-2090727 | ENDED | EAST ISLIP VS. HAUPPAUGE | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 31
 13 | dummy-2090699 | ENDED | EASTSIDE | Wed 23 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 3
 13 | dummy-678727 | ENDED | EKHAYA FC VS. MIGHTY WANDERERS | Sun 06 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 17
 13 | dummy-678714 | ENDED | ESPERANCA VS. ATLETIC ESCALDES | Sun 06 Dec 05:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 4
 13 | dummy-678751 | ENDED | FC KALLON VS. BO RANGERS | Sun 06 Dec 11:15 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 41
+13 | dummy-2090739 | ENDED | FCHS VS. SANDWICH | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 43
 13 | dummy-678744 | ENDED | FINAL - BOYS AND GIRLS | Sun 06 Dec 05:55 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 34
 13 | dummy-678756 | ENDED | FINAL: 2ND LEG | BARQUISIMETO SC VS. DEPORTIVO LARA | Sun 06 Dec 17:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 46
+13 | dummy-4160004 | ENDED | FLAMES CENTRAL | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 8
 13 | dummy-678738 | ENDED | FLAMURTARI FC VS. KS KASTRIOTI | Sun 06 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 28
 13 | dummy-678734 | ENDED | FOLGORE VS. COSMOS | Sun 06 Dec 09:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 24
+13 | dummy-2090731 | ENDED | FORAN VS. SHEEHAN | Wed 23 Dec 13:45 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 35
 13 | dummy-678713 | ENDED | FOREVER GIRLS VS. KAMONYI WFC | Sun 06 Dec 05:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 3
+13 | dummy-2090721 | ENDED | FORT PAYNE | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 25
+13 | dummy-2090715 | ENDED | FUQUAY-VARINA VS. NORTHWOOD | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 19
 13 | dummy-678712 | ENDED | GIRLS | DAY 3 | Sun 06 Dec 03:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 2
+13 | dummy-2090728 | ENDED | HERMON-DEKALB VS. SACKETS HARBOR | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 32
+13 | dummy-2090738 | ENDED | HIGHLAND PARK VS. EAST BRUNSWICK | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 42
 13 | dummy-678716 | ENDED | IAA SC VS. STAND UNITED FC | Sun 06 Dec 06:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 6
 13 | dummy-678750 | ENDED | KAMBOI EAGLES VS. BHANTAL FC | Sun 06 Dec 11:15 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 40
 13 | dummy-2090709 | ENDED | KENNEBUNK VS. WINDHAM | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 13
@@ -8002,34 +8002,54 @@
 13 | dummy-678721 | ENDED | KF SOPOTI VS. KS BURRELI | Sun 06 Dec 07:30 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 11
 13 | dummy-678735 | ENDED | KF TIRANA VS. FK PARTIZANI | Sun 06 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 25
 13 | dummy-678720 | ENDED | KS POGRADECI VS. FK KUKËSI | Sun 06 Dec 07:30 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 10
+13 | dummy-2090737 | ENDED | LAWRENCE VS. TYNGSBOROUGH | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 41
 13 | dummy-678725 | ENDED | LE MESSAGER VS. RUKINZO | Sun 06 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 15
 13 | dummy-678754 | ENDED | LEO VICTOR VS. INTER MOENGOTAPOE | Sun 06 Dec 14:30 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 44
+13 | dummy-2090716 | ENDED | LEWIS COUNTY VS. PHELPS | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 20
+13 | dummy-2090723 | ENDED | MARINA VS. SICKLES | Wed 23 Dec 10:45 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 27
 13 | dummy-678745 | ENDED | MOZAMBIQUE U17 VS. ZIMBABWE U17 | Sun 06 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 35
 13 | dummy-678732 | ENDED | MUSONGATI VS. AIGLE NOIR | Sun 06 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 22
 13 | dummy-678731 | ENDED | NEVER GIVE UP VS. BUMAMURU | Sun 06 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 21
+13 | dummy-2090741 | ENDED | NEW BRITAIN VS. MALONEY | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 45
 13 | dummy-2820 | ENDED | NHL NHL ON THE FLY | Wed 23 Dec 06:00 EST (US) | 8K EXCLUSIVE | US: VIAPLAY PPV 1
+13 | dummy-4160002 | ENDED | NORFOLK STATE VS. HIGH POINT | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 6
+13 | dummy-2090743 | ENDED | NORTH STAR VS. SHADE | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 47
+13 | dummy-2090742 | ENDED | O'FALLON VS. TRIAD | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 46
 13 | dummy-678730 | ENDED | OLYMPIC STAR VS. KAYANZA UNITED | Sun 06 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 20
 13 | dummy-678753 | ENDED | PAGET LIONS VS. PHC ZEBRAS | Sun 06 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 43
 13 | dummy-678723 | ENDED | PALM CITY VS. DIBBA AL FUJAIRAH | Sun 06 Dec 07:40 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 13
 13 | dummy-2090719 | ENDED | PARKVIEW CHR. VS. ST. BEDE | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 23
 13 | dummy-2090698 | ENDED | PATRICK HENRY VS. ATLEE | Wed 23 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 2
+13 | dummy-2090720 | ENDED | PHELPS VS. LEWIS COUNTY | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 24
+13 | dummy-2090732 | ENDED | PIGEON FORGE VS. SCOTT COUNTY | Wed 23 Dec 13:45 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 36
 13 | dummy-678717 | ENDED | POLICE WFC VS. RAYON SPORTS WFC | Sun 06 Dec 07:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 7
 13 | dummy-678749 | ENDED | PORTS AUTHORITY FC VS. WESTERN UNITED FC | Sun 06 Dec 11:15 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 39
+13 | dummy-4160000 | ENDED | PROVIDENCE VS. GEORGETOWN | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 4
 13 | dummy-678755 | ENDED | ROBINHOOD VS. TRANSVAAL | Sun 06 Dec 17:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 45
 13 | dummy-2090707 | ENDED | SCHAUMBURG VS. WAUBONSIE VLY. | Wed 23 Dec 09:55 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 11
+13 | dummy-2090745 | ENDED | SCVT VS. PERTH AMBOY | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 49
 13 | dummy-678729 | ENDED | SILVER STRIKERS VS. CIVIL SERVICE UNITED | Sun 06 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 19
 13 | dummy-678711 | ENDED | SOUTH AFRICA U17 VS. BOTSWANA U17 | Sun 06 Dec 02:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 1
 13 | dummy-678752 | ENDED | ST. GEORGE'S COLTS VS. SOMERSET TROJANS | Sun 06 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 42
 13 | dummy-678748 | ENDED | STAR SPORT ACADEMY VS. WATERLOO FC | Sun 06 Dec 11:15 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 38
+13 | dummy-2090726 | ENDED | STUARTS DRAFT VS. LURAY | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 30
 13 | dummy-2090714 | ENDED | TEAMS TBD | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 18
+13 | dummy-2090744 | ENDED | TECH TITANS VS. ST. HELENA | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 48
 13 | dummy-2090718 | ENDED | TEST EVENT | Wed 23 Dec 09:11 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 22
 13 | dummy-4159998 | ENDED | THE GOLICS | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 2
 13 | dummy-678743 | ENDED | THIRD-PLACE PLAYOFF: BOYS AND GIRLS | Sun 06 Dec 03:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 33
 13 | dummy-2090717 | ENDED | TJHS VS. DEEP RUN | Wed 23 Dec 09:05 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 21
 13 | dummy-2090703 | ENDED | TJHS VS. HENRICO | Wed 23 Dec 09:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 7
 13 | dummy-2090712 | ENDED | UHS VS. REETHS-PUFFER | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 16
+13 | dummy-2090730 | ENDED | VARSITY BOYS AND GIRLS BASKETBALL | Wed 23 Dec 13:40 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 34
+13 | dummy-2090735 | ENDED | VARSITY BOYS WRESTLING | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 39
+13 | dummy-2090734 | ENDED | VARSITY COED WRESTLING | Wed 23 Dec 13:55 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 38
 13 | dummy-2090708 | ENDED | VARSITY GIRLS BASKETBALL CENTRAL INDIANA HOLIDAY CLASSIC | Wed 23 Dec 10:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 12
+13 | dummy-2090736 | ENDED | WARREN VS. BIRMINGHAM | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 40
+13 | dummy-2090740 | ENDED | WILLIAM MONROE VS. FLUVANNA COUNTY | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 44
+13 | dummy-2090748 | ENDED | WILSON VS. TURNER ASHBY | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 52
 13 | dummy-3966891 | ENDED | X2O BADKAMERS TROFEE | LOENHOUT  | Wed 23 Dec 13:56 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 1
+13 | dummy-4160001 | ENDED | XAVIER VS. SETON HALL | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 5
 13 | dummy-678728 | ENDED | ZAMBIA U17 VS. ESWATINI U17 | Sun 06 Dec 08:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 18
 13 | dummy-1744952 | Endlings
 13 | englishpremiereleaguesoccer.us | English Premiere League Soccer
@@ -8038,16 +8058,8 @@
 13 | dummy-1745406 | Episodes
 13 | dummy-1715044 | Epix
 13 | dummy-890615 | EPIX 4K
-13 | AFCBournemouth.epl | EPL - AFC Bournemouth
-13 | Arsenal.epl | EPL - Arsenal
-13 | AstonVilla.epl | EPL - Aston Villa
 13 | BrentfordFC.epl | EPL - Brentford FC
 13 | BrightonAndHoveAlbionFC.epl | EPL - Brighton &amp; Hove Albion FC
-13 | Chelsea.epl | EPL - Chelsea
-13 | CrystalPalace.epl | EPL - Crystal Palace
-13 | Liverpool.epl | EPL - Liverpool
-13 | ManchesterCity.epl | EPL - Manchester City
-13 | Sunderland.epl | EPL - Sunderland
 13 | WestHamUnited.epl | EPL - West Ham United
 13 | WolverhamptonWanderers.epl | EPL - Wolverhampton Wanderers
 13 | dummy-891926 | EPL 01: 12:30 Aston Villa vs Leeds United 26/12
@@ -8123,6 +8135,7 @@
 13 | ESPN4.nl | ESPN 4
 13 | dummy-1915656 | ESPN 4 ᴿᴬᵂ
 13 | espndeportes.us | ESPN Deportes
+13 | ESPNDeportes.us | ESPN Deportes.us
 13 | espnnews.us | ESPN News
 13 | dummy-1133282 | Espn Ocho
 13 | ESPN.us | ESPN US
@@ -8297,7 +8310,6 @@
 13 | dummy-1713951 | Family Matters
 13 | dummy-1714968 | Family Matters
 13 | dummy-1745068 | Family Matters
-13 | FMC.us | Family Movie Classics US
 13 | dummy-1714871 | Family Movies
 13 | dummy-1715186 | Family Movies
 13 | dummy-1713952 | Family Ties
@@ -8339,6 +8351,7 @@
 13 | dummy-6565733 | Featured Matches-NCAA Division I Singles & Doubles Championships (Round of 16) @ Nov 19 8:00 AM :Disney+ USA  14
 13 | dummy-3407880 | FEEL-GOOD FAVORITES
 13 | fetv.us | FeTV
+13 | FETV.us | FETV.us
 13 | dummy-1133302 | Fgteev
 13 | dummy-1714299 | Fgteev
 13 | Vsportultra.fi | FI: V Sport Ultra HD
@@ -8364,7 +8377,6 @@
 13 | dummy-1714302 | Filmex Clásico
 13 | dummy-1714303 | Filmrise Action
 13 | filmriseaction.us | FilmRise Action
-13 | FilmRiseAction.us | FilmRise Action TV US
 13 | dummy-1714304 | Filmrise Autopista Al Cielo
 13 | 692087 | FilmRise Black TV
 13 | dummy-1714305 | Filmrise Black Tv
@@ -8378,9 +8390,7 @@
 13 | dummy-1714310 | Filmrise Forensic Files
 13 | dummy-1714311 | Filmrise Free Movies
 13 | filmrisefreemovies.us | FilmRise Free Movies
-13 | FilmRiseFreeMovies.us | FilmRise Free Movies US
 13 | dummy-1714312 | Filmrise Horror
-13 | FilmRiseHorror.us | FilmRise Horror US
 13 | dummy-1714313 | Filmrise Mysteries
 13 | dummy-1714314 | Filmrise Películas Gratis
 13 | dummy-1714315 | Filmrise Sci-fi
@@ -8388,10 +8398,8 @@
 13 | 692086 | FilmRise True Crime
 13 | dummy-1714317 | Filmrise True Crime
 13 | filmrisetruecrime.us | FilmRise True Crime
-13 | FilmRiseTrueCrime.us | FilmRise True Crime US
 13 | dummy-1714318 | Filmrise Western
 13 | filmrisewesterntv.us | FilmRise Western TV
-13 | FilmRiseWestern.us | FilmRise Western TV US
 13 | dummy-1745863 | Final Space
 13 | dummy-1745864 | Fire Force
 13 | dummy-1713959 | Firefly
@@ -8710,7 +8718,6 @@
 13 | foxwttgwashingtondc.us | FOX WTTG Washington DC
 13 | wztv.us | FOX WZTV
 13 | Eurosport360_4.fr | FR - Eurosport 360 4
-13 | beINSports.us | FR: BEIN SPORTS MAX 10 ᴿᴬᵂ
 13 | dummy-1713962 | Fraggle Rock
 13 | dsx-listing-93e99434c54aa1e605ef5dff | France 24
 13 | dummy-1242723 | France 24
@@ -8755,6 +8762,7 @@
 13 | fubosportsnetwork.us | Fubo Sports Network
 13 | fuboSportsNetwork2.us | Fubo Sports Network 29: NO EVENT
 13 | dummy-1745427 | Fucking Adelaide
+13 | FuelTV.us | Fuel TV.us
 13 | dummy-1714349 | Fuerza Informativa Azteca
 13 | dummy-1713965 | Ful House
 13 | teamarr-event-401878734 | Fulham vs Brighton & Hove Albion
@@ -8940,6 +8948,7 @@
 13 | dummy-1745197 | Gold Rush: White Water
 13 | dummy-1714780 | Golden Buzzer
 13 | dummy-1721371 | Golden Pouch
+13 | GoldenStateWarriors.nba | Golden State Valkyries
 13 | dummy-4305825 | Golden State Valkyries
 13 | teamarr-event-401910186 | Golden State Warriors @ LA Clippers
 13 | dummy-1139879 | Golf 11 :
@@ -9036,11 +9045,11 @@
 13 | dummy-6332097 | Greenwood-greenville, Ms Wxvt Cbs 15 A3 Hd Tampa ᶜᶦᵗʸ
 13 | dummy-713302 | Griekspoor, Tallon vs Blockx, Alexander @ Dec 13 13:30 PM - Ultimate Tennis Showdown (UTS) :Tennis  01
 13 | grit.us | Grit
-13 | Grit.us | Grit US
 13 | 684170 | Grit Xtra
 13 | GritXtra.us | Grit Xtra
 13 | dummy-1714362 | Grit Xtra
 13 | gritxtra.us | Grit Xtra
+13 | Grit.us | Grit.us
 13 | plex.tv.Grjngo.-.Western.Movies.plex | Grjngo - Western Movies
 13 | dummy-1745455 | Grounded For Life
 13 | dummy-1713983 | Growing Pains
@@ -9072,7 +9081,7 @@
 13 | hallmarkdrama.us | Hallmark Drama
 13 | dummy-1714365 | Hallmark En Español
 13 | hallmarkfamily.us | Hallmark Family
-13 | HallmarkFamily.us | Hallmark Family US
+13 | HallmarkFamily.us | Hallmark Family.us
 13 | dummy-1714366 | Hallmark Movies & More
 13 | hallmarkmovies&more.us | Hallmark Movies & More
 13 | hallmarkmoviesmysteries.us | Hallmark Movies Mysteries
@@ -9104,7 +9113,6 @@
 13 | dummy-1745461 | Haters Back Off
 13 | dummy-1714367 | Haunt Tv
 13 | 700406 | HauntTV
-13 | HauntTV.us | HauntTV US
 13 | dummy-1745081 | Have Gun Will Travel
 13 | dummy-1745462 | Have I Got News For You
 13 | dummy-1713988 | Hawaii Five-o
@@ -9121,7 +9129,6 @@
 13 | hbodrama.us | HBO Drama
 13 | dummy-1714370 | Hbo East 2
 13 | hbohits.us | HBO Hits
-13 | HBOHits.us | HBO Hits US
 13 | hbolatino.us | HBO Latino
 13 | hbomax.us | HBO MAX
 13 | dummy-1714824 | HBO Max 1
@@ -9149,14 +9156,13 @@
 13 | dummy-679452 | HBO MAX ORIGINAL 8
 13 | dummy-679453 | HBO MAX ORIGINAL 9
 13 | dummy-679444 | HBO MAX ORIGINAL INFO
-13 | HBOMovies.us | HBO Movies US
 13 | HBO.us | HBO US
 13 | dummy-1714371 | Hbo West
 13 | hbowest.us | HBO West
 13 | hbozone.us | HBO Zone
 13 | hbo2.ca | HBO2
 13 | hdnetmovies.us | HDNet Movies
-13 | HDNetMovies.us | HDNet Movies US
+13 | HDNetMovies.us | HDNet Movies.us
 13 | dummy-1148168 | HE-MAN & MASTERS OF THE UNIVERSE
 13 | dummy-1713990 | He-man & The Masters Of The Universe
 13 | dummy-1713989 | He-man & The Masters Of The Universe 2002
@@ -9220,6 +9226,7 @@
 13 | historychannel.us | History Channel
 13 | dummy-1148173 | HISTORY HUNTERS
 13 | dummy-1133388 | History Untold
+13 | History.us | History.us
 13 | historyhit.sling | HistoryHit
 13 | dummy-1133389 | Hit Sitcoms
 13 | dummy-1714377 | Hit Sitcoms
@@ -9238,6 +9245,7 @@
 13 | NowSports7.hk | HK - Now Sports 7
 13 | NowSportsPremierLeagueTV.hk | HK - Now Sports Premier League TV
 13 | hln.us | HLN
+13 | HLN.us | HLN.us
 13 | dummy-1148174 | HOARDERS
 13 | hobbymaker.uk | HobbyMaker
 13 | dummy-1745082 | Hogans Heroes
@@ -9324,18 +9332,14 @@
 13 | SportKlub.hr | HR: SPORT KLUB 1 ⱽᴵᴾ ᴿᴬᵂ
 13 | dummy-1714384 | Hsn
 13 | hsn.us | HSN
+13 | HSN.us | HSN.us
 13 | hubpremier1.sg | Hub Premier 1
-13 | HubPremier1.sg | Hub Premier 1.sg
 13 | dummy-892126 | Hub Premier 10
 13 | dummy-892127 | Hub Premier 11
 13 | hubpremier2.sg | Hub Premier 2
-13 | HubPremier3.sg | Hub Premier 3
 13 | hubpremier3.sg | Hub Premier 3
-13 | HubPremier4.sg | Hub Premier 4
 13 | hubpremier4.sg | Hub Premier 4
-13 | HubPremier5.sg | Hub Premier 5
 13 | hubpremier5.sg | Hub Premier 5
-13 | HubPremier6.sg | Hub Premier 6
 13 | hubpremier6.sg | Hub Premier 6
 13 | dummy-2193524 | Hub Premier 7
 13 | HubPremier8.sg | Hub Premier 8
@@ -9437,8 +9441,6 @@
 13 | dummy-1745480 | Idiotsitter
 13 | dummy-1744794 | Idris Elba
 13 | dummy-1242734 | Idx
-13 | PremierSports1.ie | IE - Premier Sports 1
-13 | PremierSports2.ie | IE - Premier Sports 2
 13 | ifc.us | IFC
 13 | dummy-1714387 | Ifc Films Picks
 13 | ifcfilmspicks.us | IFC Films Picks
@@ -9513,7 +9515,6 @@
 13 | dummy-1708199 | Inside Job
 13 | dummy-1714993 | Insidious
 13 | insp.us | INSP
-13 | INSP.us | INSP US
 13 | dummy-1745485 | Instant Mom
 13 | dummy-1744964 | Intelligence
 13 | dummy-1148182 | Intervention
@@ -9533,7 +9534,6 @@
 13 | 684167 | ION Mystery
 13 | dummy-1714408 | Ion Mystery
 13 | ionmystery.us | ION Mystery
-13 | IonMystery.us | Ion Mystery US
 13 | 684165 | ION Plus
 13 | dummy-1714409 | Ion Plus
 13 | ionplus.us | ION Plus IONPLUS
@@ -9555,9 +9555,9 @@
 13 | SkySport251.it | IT - Sky Sport 251
 13 | SkySport252.it | IT - Sky Sport 252
 13 | SkySport253.it | IT - Sky Sport 253
+13 | SkySport254.it | IT - Sky Sport 254
 13 | SkySportGolf.it | IT - Sky Sport Golf
 13 | SkySportLegend.it | IT - Sky Sport Legend
-13 | ZONADAZN.it | IT - ZONA DAZN
 13 | SkySport24.it | IT : SKY SPORTS 24
 13 | SkySport255.it | IT : SKY SPORTS 255
 13 | SkySport256.it | IT : SKY SPORTS 256
@@ -9576,7 +9576,6 @@
 13 | dummy-1613116 | IT: Sky Primafila 7
 13 | dummy-1613117 | IT: Sky Primafila 8
 13 | dummy-1613118 | IT: Sky Primafila 9
-13 | SkySport254.it | IT: SKY SPORT 254 FHD
 13 | SkySportCalcio.it | IT: SKY SPORT CALCIO ᴿᴬᵂ
 13 | dummy-3407962 | ITALIAN FAVORITES
 13 | dummy-1745089 | Its Always Sunny In Philadelphia
@@ -9849,7 +9848,6 @@
 13 | dummy-1714424 | Laff More
 13 | laffmore.us | Laff More
 13 | lafftv.us | Laff TV
-13 | Laff.us | Laff US
 13 | dummy-6332110 | Lake Charles, La Kswl Cbs 17 A3 Hd Marietta ᶜᶦᵗʸ
 13 | dummy-1744826 | Lakeith Stanfield
 13 | dummy-1745776 | Lalbazaar
@@ -9951,7 +9949,7 @@
 13 | dummy-6565734 | Lewis & Clark Community College vs Salt Lake Community College (Semifinal) @ Nov 19 8:00 AM :Disney+ USA  15
 13 | lfctv.uk | LFCTV
 13 | dummy-1715080 | Liam Nesson
-13 | teamarr-event-401874414 | Liberty Flames @ New Mexico Lobos
+13 | teamarr-event-401874414 | Liberty Flames @ No. 25 New Mexico Lobos
 13 | dummy-6565768 | Liberty vs UNC Wilmington (First Round) @ Nov 19 3:00 PM :Disney+ USA  49
 13 | dummy-1133444 | Lidia's Kitchen
 13 | dummy-1715160 | Lie To Me
@@ -10124,32 +10122,21 @@
 13 | dummy-1653795 | Live Football 33:
 13 | dummy-1653796 | Live Football 34:
 13 | dummy-1133450 | Live Pd Presents
-13 | dummy-2090729 | LIVE | AWAY VS. GLENBARD SOUTH | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 33
-13 | dummy-2090724 | LIVE | AWAY VS. NORTH MASON | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 28
+13 | dummy-4160008 | LIVE | 2026/27 WORLD DARTS CHAMPIONSHIP (SECOND ROUND) | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 12
+13 | dummy-4206191 | Live | Armani Olimpia Milano vs. Paris | all | 8K EXCLUSIVE | US: SOCCER PPV 12
 13 | dummy-678760 | LIVE | BAHA JR FC VS. SKILZ | Sun 06 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 50
-13 | dummy-2090725 | LIVE | BATTLE ON THE HILL CHRISTMAS CLASSIC 2026 - DAY 3 PART 1 | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 29
-13 | dummy-2090722 | LIVE | CAMPBELL COUNTY VS. BISHOP BROSSART | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 26
 13 | dummy-678758 | LIVE | DEVONSHIRE COUGARS VS. DANDY TOWN HORNETS | Sun 06 Dec 17:30 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 48
 13 | dummy-678759 | LIVE | DIRIANGÉN FC VS. REAL ESTELÍ FC | Sun 06 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 49
-13 | dummy-4206186 | Live | Dubai Basketball vs. Panathinaikos Aktor | all | 8K EXCLUSIVE | US: SOCCER PPV 7
-13 | dummy-2090727 | LIVE | EAST ISLIP VS. HAUPPAUGE | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 31
-13 | dummy-4206194 | Live | Final: Al Ahli vs. Al Nassr | all | 8K EXCLUSIVE | US: SOCCER PPV 15
-13 | dummy-2090721 | LIVE | FORT PAYNE | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 25
-13 | dummy-2090715 | LIVE | FUQUAY-VARINA VS. NORTHWOOD | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 19
-13 | dummy-4206185 | Live | Gary Parrish Show | all | 8K EXCLUSIVE | US: SOCCER PPV 6
-13 | dummy-2090728 | LIVE | HERMON-DEKALB VS. SACKETS HARBOR | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 32
-13 | dummy-2090716 | LIVE | LEWIS COUNTY VS. PHELPS | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 20
-13 | dummy-4206187 | Live | M Slalom: Trentino Run 1 | all | 8K EXCLUSIVE | US: SOCCER PPV 8
-13 | dummy-4206197 | Live | Madonna di Campiglio - Men's Slalom, Run 1 | all | 8K EXCLUSIVE | US: SOCCER PPV 18
-13 | dummy-3966892 | LIVE | MADONNA DI CAMPIGLIO | MEN'S SLALOM  | Wed 23 Dec 16:30 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 2
-13 | dummy-2090723 | LIVE | MARINA VS. SICKLES | Wed 23 Dec 10:45 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 27
-13 | dummy-4160002 | LIVE | NORFOLK STATE VS. HIGH POINT | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 6
+13 | dummy-4206192 | Live | Georgetown vs. #21 UConn | all | 8K EXCLUSIVE | US: SOCCER PPV 13
+13 | dummy-4206190 | Live | Iserlohn Roosters vs. Eisbären Berlin | all | 8K EXCLUSIVE | US: SOCCER PPV 11
+13 | dummy-4211917 | Live | Louisiana vs. Jacksonville State | all | 8K EXCLUSIVE | CA: SOCCER PPV 3
+13 | dummy-4206193 | Live | M Slalom: Trentino Run 2 | all | 8K EXCLUSIVE | US: SOCCER PPV 14
+13 | dummy-4206195 | Live | Madonna di Campiglio - Men's Slalom, Run 2 | all | 8K EXCLUSIVE | US: SOCCER PPV 16
+13 | dummy-3966892 | LIVE | MADONNA DI CAMPIGLIO | MEN'S SLALOM  | Wed 23 Dec 19:29 UTC (UK) | 8K EXCLUSIVE | UK: MAX PPV 2
+13 | dummy-4160005 | LIVE | OHIO VS. ROBERT MORRIS | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 9
 13 | dummy-678757 | LIVE | ONE LOVE FC VS. WOLUES FC | Sun 06 Dec 17:30 EST (US) | 8K EXCLUSIVE | US: FIFA+ PPV 47
-13 | dummy-2090720 | LIVE | PHELPS VS. LEWIS COUNTY | Wed 23 Dec 10:30 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 24
-13 | dummy-4160000 | LIVE | PROVIDENCE VS. GEORGETOWN | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 4
-13 | dummy-2090726 | LIVE | STUARTS DRAFT VS. LURAY | Wed 23 Dec 11:00 EST (US) | 8K EXCLUSIVE | US: NFHS PPV 30
 13 | dummy-4159999 | LIVE | THE PAT MCAFEE SHOW | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 3
-13 | dummy-4160001 | LIVE | XAVIER VS. SETON HALL | Wed 23 Dec 12:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 5
+13 | dummy-4160006 | LIVE | WED, 12/23 - ESPN FC | Wed 23 Dec 14:30 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 10
 13 | 555127 | LiveNOW from FOX
 13 | dummy-1714433 | Livenow From Fox
 13 | livenowfromfox.us | LiveNOW from FOX
@@ -10199,7 +10186,6 @@
 13 | dummy-3458406 | Loki
 13 | dummy-1714446 | Lol Network
 13 | lolnetwork.us | LOL Network
-13 | LOLNetwork.us | LOL Network US
 13 | dummy-1745223 | Lone Star Law
 13 | dummy-6565854 | Long Beach State vs San Francisco @ Nov 19 6:00 PM :Disney+ USA  135
 13 | dummy-1745224 | Long Island Medium
@@ -10287,7 +10273,6 @@
 13 | dummy-1915676 | M.LALIGA DE CAMPEONES 7 ᴴᴰ
 13 | dummy-1915677 | M.LALIGA DE CAMPEONES 8 ᴴᴰ
 13 | dummy-1915669 | M.LALIGA ᴴᴰ
-13 | M6.fr | M6
 13 | dummy-1715142 | Macgyver
 13 | dummy-6332122 | Macon, Gawgxa-d2 Abc 25 A3 Hd Silver Spring ᶜᶦᵗʸ
 13 | dummy-712594 | MACU vs Hampton @ Dec 16 7:00 PM :Flo College  32
@@ -10303,8 +10288,8 @@
 13 | dummy-1242831 | Magna Tv
 13 | magnolianetwork.ca | Magnolia Network
 13 | magnolianetwork.us | Magnolia Network
-13 | MagnoliaNetwork.us | Magnolia Network US
 13 | magnolianetworkwest.us | Magnolia Network West
+13 | MagnoliaNetwork.us | Magnolia Network.us
 13 | dummy-1714033 | Magnum
 13 | dummy-1744832 | Mahershala Ali
 13 | dummy-1745786 | Maigret
@@ -10445,6 +10430,7 @@
 13 | dummy-712577 | McMurry vs Schreiner @ Dec 16 4:30 PM :Flo College  15
 13 | dummy-1242746 | Mdtv
 13 | dummy-1242833 | Mdtv
+13 | MeTV.us | Me TV.us
 13 | dummy-1133467 | Meateater
 13 | dummy-1133468 | Medical Incredible
 13 | dummy-1745523 | Medical Police
@@ -10471,8 +10457,6 @@
 13 | metv.us | MeTV
 13 | MeTV.Toons.us2 | MeTV Toons
 13 | metvtoons.us | MeTV Toons
-13 | MeTvToons.us | MeTv Toons US
-13 | MeTV.us | MeTV US
 13 | metvplus.us | MeTV+
 13 | dummy-3407926 | MEXICANA
 13 | dummy-6565844 | Mexico City Capitanes vs Oklahoma City Blue @ Nov 19 5:00 PM :Disney+ USA  125
@@ -10524,6 +10508,7 @@
 13 | dummy-6565772 | Milwaukee vs IU Indianapolis (First Round) @ Nov 19 3:00 PM :Disney+ USA  53
 13 | dummy-1708216 | Mindhunter
 13 | teamarr-event-401922064 | Minnesota Golden Gophers @ Maryland Terrapins
+13 | MinnesotaWild.nhl | Minnesota Lynx
 13 | dummy-4305817 | Minnesota Lynx
 13 | teamarr-event-401910181 | Minnesota Timberwolves @ Milwaukee Bucks
 13 | MinnesotaTwins.mlb | Minnesota Twins
@@ -10531,7 +10516,6 @@
 13 | dummy-6565836 | Minnesota Wild vs Calgary Flames @ Nov 19 4:30 PM :Disney+ USA  117
 13 | dummy-1745526 | Miracle Workers
 13 | miramaxmoviechannel.us | Miramax Movie Channel
-13 | MiramaxMovieChannel.us | Miramax Movie Channel US
 13 | dummy-1714462 | Miramax Movies
 13 | dummy-1745527 | Miranda
 13 | dummy-6330833 | Mirror Now
@@ -10679,7 +10663,7 @@
 13 | dummy-1714760 | Movie Hub Action
 13 | dummy-3407974 | MOVIE SCORES
 13 | movieplex.us | MoviePlex
-13 | MoviePlex.us | MoviePlex US
+13 | MoviePlex.us | MoviePlex.us
 13 | movies.us | Movies
 13 | dummy-6666461 | Movies 1
 13 | dummy-6666470 | Movies 10
@@ -10735,7 +10719,6 @@
 13 | mtv.uk | MTV
 13 | mtv.us | MTV
 13 | mtv2.us | MTV 2
-13 | MTV2.us | MTV 2 US
 13 | dummy-6330847 | Mtv Biggest Pop Pluto Tv
 13 | mtvclassic.us | MTV Classic
 13 | dummy-1714475 | Mtv Dating
@@ -10747,6 +10730,7 @@
 13 | dummy-1915630 | MTV URHEILU 2 ᴿᴬᵂ
 13 | MTV.us | MTV US
 13 | mtv2west.us | MTV2 West
+13 | MTV2.us | MTV2.us
 13 | dummy-1715048 | Mubi
 13 | dummy-890619 | MUBI 4K
 13 | muchmusic.ca | Much Music
@@ -10848,7 +10832,6 @@
 13 | nationalgeographic.uk.plus1 | National Geographic.plus1
 13 | dummy-1133514 | National Lampoon
 13 | dummy-1714486 | National Lampoon Channel
-13 | NationalLampoon.us | National Lampoon US
 13 | dummy-5926832 | National League 1 | FC Halifax Town vs Solihull Moors // UK Sun 20 Dec 12:00pm // ET Sun 20 Dec 7:00am
 13 | dummy-5926841 | National League 10 | Hereford vs Buxton // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
 13 | dummy-5926842 | National League 11 | Horsham vs Torquay // UK Tue 8 Dec 7:45pm // ET Tue 8 Dec 2:45pm
@@ -10917,7 +10900,6 @@
 13 | DallasMavericks.nba | NBA - Dallas Mavericks
 13 | DenverNuggets.nba | NBA - Denver Nuggets
 13 | DetroitPistons.nba | NBA - Detroit Pistons
-13 | GoldenStateWarriors.nba | NBA - GOLDEN STATE WARRIORS
 13 | HoustonRockets.nba | NBA - HOUSTON ROCKETS
 13 | IndianaPacers.nba | NBA - Indiana Pacers
 13 | LosAngelesLakers.nba | NBA - Los Angeles Lakers
@@ -10936,7 +10918,6 @@
 13 | SanAntonioSpurs.nba | NBA - SAN ANTONIO SPURS
 13 | TorontoRaptors.nba | NBA - Toronto Raptors
 13 | UtahJazz.nba | NBA - Utah Jazz
-13 | WashingtonWizards.nba | NBA - WASHINGTON WIZARDS
 13 | dummy-2711961 | NBA 02: No Game Today
 13 | dummy-2711972 | NBA 13 :
 13 | dummy-2711973 | NBA 14 :
@@ -11183,7 +11164,9 @@
 13 | dummy-1613488 | Nbc South Florida News
 13 | nbcsportsbayarea.us | NBC Sports Bay Area
 13 | nbcsportsbayareaplus.us | NBC Sports Bay Area Plus
+13 | NBCSportsBayArea.us | NBC Sports Bay Area.us
 13 | nbcsportsboston.us | NBC Sports Boston
+13 | NBCSportsBoston.us | NBC Sports Boston.us
 13 | nbcsportscalifornia.us | NBC Sports California
 13 | NBCSportsCaliforniaPlus.us | Nbc Sports California Plus
 13 | nbcsportscaliforniaplus.us | NBC Sports California Plus
@@ -11419,39 +11402,27 @@
 13 | dummy-1745548 | Newzoids
 13 | dummy-3994328 | Next Race: EDIT THIS TEXT
 13 | dsx-dummy-f1 | Next Race: Schedule pending
-13 | dummy-4160008 | NEXT | 2026/27 WORLD DARTS CHAMPIONSHIP (SECOND ROUND) | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 12
 13 | dummy-1941604 | NEXT | 27TH - 30TH DEC ULTIMATE POOL TAOM PRO CUP 2026 | Sun 27 Dec 11:00 UTC (UK) | 8K EXCLUSIVE | UK: ULTIMATE POOL PPV 1
 13 | dsx-listing-44071bd2197a7b7e5e8e24fd | NEXT | ANSE RÉUNION FC VS. LIGHT STARS FC | Sat 31 Oct 06:45 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 131
-13 | dummy-4206191 | Next | Armani Olimpia Milano vs. Paris | all | 23-12-2026 | 20:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 12
 13 | dummy-3067186 | NEXT | ATL - HAWKS VS DET - PISTONS | Wed 23 Dec 18:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 2
 13 | dsx-listing-9c66b169b908bf2627160adb | NEXT | AUCKLAND UNITED VS. EASTERN SUBURBS | Sat 31 Oct 00:00 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 130
 13 | dummy-3067189 | NEXT | BKN - NETS VS SAS - SPURS | Wed 23 Dec 18:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 5
 13 | dummy-3067188 | NEXT | BOS - CELTICS VS POR - TRAIL BLAZERS | Wed 23 Dec 18:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 4
 13 | dsx-listing-1b028870814d53c1a5aa7e47 | NEXT | CAILUNGO VS. JUVENES/DOGANA | Fri 30 Oct 16:15 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 122
-13 | dummy-4160007 | NEXT | CALHOUN STREET: EPISODE 8 | Wed 23 Dec 15:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 11
 13 | dsx-listing-1532be6acdd457c1bffdec88 | NEXT | CANTERBURY UNITED PRIDE VS. CF WELLINGTON UNITED | Fri 30 Oct 21:00 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 128
 13 | dsx-listing-e1026699c141e9bf7a631892 | NEXT | CENTRAL CASTRIES VS. VIEUX FORT SOUTH | Fri 30 Oct 21:00 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 127
 13 | dsx-listing-61fb76bd7fe383a5c0198000 | NEXT | CHEMAL FC VS. ASC GENDRIM | Mon 26 Oct 15:50 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 143
-13 | dummy-4206188 | Next | Chris Vernon Show | all | 23-12-2026 | 18:57 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 9
-13 | dummy-4018066 | Next | Chris Vernon Show | NBA | 2026-12-23 | 18:00 (GMT) | 8K EXCLUSIVE | US: DAZN PPV 17
-13 | dummy-4160003 | NEXT | COLORADO STATE VS. LOYOLA CHICAGO | Wed 23 Dec 13:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 7
 13 | dsx-listing-a47ae1865bc87ca9479a79ce | NEXT | DISTRICT-17 FC VS. DISCOVERIES FC | Wed 28 Oct 08:30 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 148
 13 | dsx-listing-207063eadf0fb462f0a34e56 | NEXT | ESTRELLA VS. LA FAMA | Fri 30 Oct 20:30 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 126
 13 | dsx-listing-72794058f9ba7b7fc3cbd80b | NEXT | FC BALZERS II VS. FC RUGGELL | Tue 27 Oct 15:00 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 145
 13 | dsx-listing-aec4583c8e5b2ac5744f728c | NEXT | FC TEVRAGH-ZEINA VS. AS ARMÉE | Mon 26 Oct 13:00 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 142
 13 | dsx-listing-5d40e9a682d66c5b2a5bb10e | NEXT | FK MINIJA VS. FK ATMOSFERA | Sat 31 Oct 08:00 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 133
-13 | dummy-4160004 | NEXT | FLAMES CENTRAL | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 8
 13 | dsx-listing-cd51e373998f73729a5a3c88 | NEXT | GARDNERSVILLE FC VS. WOLOGISI FC | Wed 28 Oct 08:30 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 149
-13 | dummy-4206192 | Next | Georgetown vs. #21 UConn | all | 23-12-2026 | 21:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 13
-13 | dummy-4206190 | Next | Iserlohn Roosters vs. Eisbären Berlin | all | 23-12-2026 | 19:30 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 11
 13 | dsx-listing-94e75561cbfd81e4d1204a34 | NEXT | KS POGRADECI VS. KF ORIKU | Wed 28 Oct 08:30 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 150
 13 | dummy-3067199 | NEXT | LAC - CLIPPERS VS GSW - WARRIORS | Wed 23 Dec 21:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 15
 13 | dummy-3067197 | NEXT | LAL - LAKERS VS DEN - NUGGETS | Wed 23 Dec 21:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 13
-13 | dummy-4211917 | Next | Louisiana vs. Jacksonville State | all | 23-12-2026 | 20:00 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 3
-13 | dummy-4206193 | Next | M Slalom: Trentino Run 2 | all | 23-12-2026 | 21:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 14
-13 | dummy-4206195 | Next | Madonna di Campiglio - Men's Slalom, Run 2 | all | 23-12-2026 | 20:50 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 16
-13 | dummy-4034428 | Next | Manchester Basketball vs. Valmiera Glass VIA | FIBA Europe Cup | 2026-12-23 | 19:00 (GMT) | 8K EXCLUSIVE | GB: DAZN PPV 15
 13 | dummy-4126403 | Next | Marquette @ Butler | NCAA Men's Basketball | 2026-12-23 | 23:00 (GMT) | 8K EXCLUSIVE | CA: DAZN PPV 15
+13 | dummy-4211919 | Next | Marquette vs. Butler | all | 23-12-2026 | 23:57 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 5
 13 | dummy-3067193 | NEXT | MEM - GRIZZLIES VS TOR - RAPTORS | Wed 23 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 9
 13 | dummy-3067190 | NEXT | MIA - HEAT VS CHI - BULLS | Wed 23 Dec 18:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 6
 13 | dummy-3067194 | NEXT | MIL - BUCKS VS MIN - TIMBERWOLVES | Wed 23 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 10
@@ -11462,7 +11433,6 @@
 13 | dummy-3067195 | NEXT | NOP - PELICANS VS OKC - THUNDER | Wed 23 Dec 19:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 11
 13 | dsx-listing-99870340baa36e1f7ebcb871 | NEXT | NORTH VILLAGE RAMS VS. SOMERSET TROJANS | Fri 30 Oct 19:00 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 123
 13 | dummy-3067191 | NEXT | NYK - KNICKS VS UTA - JAZZ | Wed 23 Dec 18:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 7
-13 | dummy-4160005 | NEXT | OHIO VS. ROBERT MORRIS | Wed 23 Dec 14:00 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 9
 13 | dummy-3067185 | NEXT | ORL - MAGIC VS CHA - HORNETS | Wed 23 Dec 18:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 1
 13 | dummy-3067192 | NEXT | PHI - 76ERS VS HOU - ROCKETS | Wed 23 Dec 18:30 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 8
 13 | dummy-3067196 | NEXT | PHX - SUNS VS IND - PACERS | Wed 23 Dec 20:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 12
@@ -11476,10 +11446,9 @@
 13 | dsx-listing-5a8f0776fbbf9fd77a40d34b | NEXT | RUGGELL II VS. ESCHEN/MAUREN | Tue 27 Oct 15:00 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 146
 13 | dummy-3067198 | NEXT | SAC - KINGS VS DAL - MAVERICKS | Wed 23 Dec 21:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 14
 13 | dsx-listing-7ce6ce97bc55ebfbcaeb9ceb | NEXT | STEAL NOUVEL VS. MRANGO CLUB | Sat 31 Oct 08:00 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 134
-13 | dummy-4206189 | Next | UConn vs. Villanova | all | 23-12-2026 | 19:00 (GMT) | 8K EXCLUSIVE | US: SOCCER PPV 10
+13 | dummy-4211918 | Next | UTSA vs. Air Force | all | 23-12-2026 | 23:30 (GMT) | 8K EXCLUSIVE | CA: SOCCER PPV 4
 13 | dsx-listing-472a6ee6bd3f17999134821f | NEXT | VORA FK VS. KF VLLAZNIA | Wed 28 Oct 08:30 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 147
 13 | dummy-3067187 | NEXT | WAS - WIZARDS VS CLE - CAVALIERS | Wed 23 Dec 18:00 EST (US) | 8K EXCLUSIVE | US: NBA PASS PPV 3
-13 | dummy-4160006 | NEXT | WED, 12/23 - ESPN FC | Wed 23 Dec 14:30 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 10
 13 | dsx-listing-8a1f49a51d2893cd09f37f50 | NEXT | WELLINGTON PHOENIX RESERVES VS. AUCKLAND FC RESERVES | Fri 30 Oct 20:30 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 125
 13 | dsx-listing-203cc41012c1dfe0a1a76d81 | NEXT | WILBERFORCE STRIKERS FC VS. DIAMOND STARS FC | Fri 30 Oct 12:15 EDT (US) | 8K EXCLUSIVE | US: FIFA+ PPV 121
 13 | dummy-3313289 | NFL   | 4k - TNF 8:15pm Texans at Eagles
@@ -11505,7 +11474,7 @@
 13 | dummy-1778777 | NFL GameDay: Week 15 A @ Dec 23 19:30 :TSN+  44
 13 | dummy-1778764 | NFL Live @ Dec 23 16:00 :TSN+  31
 13 | nflnetwork.us | NFL Network
-13 | NFLNetwork.us | NFL Network US
+13 | NFLNetwork.us | NFL Network.us
 13 | NFLRedZone.us | NFL Red Zone US
 13 | nflredzone.us | NFL RedZone
 13 | dummy-2804 | NFL Redzone Replay 24/7
@@ -11542,7 +11511,6 @@
 13 | EdmontonOilers.nhl | NHL - EDMONTON OILERS
 13 | FloridaPanthers.nhl | NHL - Florida Panthers
 13 | LosAngelesKings.nhl | NHL - Los Angeles Kings
-13 | MinnesotaWild.nhl | NHL - MINNESOTA WILD
 13 | MontrealCanadiens.nhl | NHL - Montréal Canadiens
 13 | NashvillePredators.nhl | NHL - Nashville Predators
 13 | NewJerseyDevils.nhl | NHL - New Jersey Devils
@@ -11605,17 +11573,17 @@
 13 | nickjr.us | Nick Jr
 13 | nickjrtoo.uk | Nick Jr Too
 13 | nickjr.too.uk | Nick Jr. Too
-13 | NickJr.us | Nick Jr. US
+13 | NickJr.us | Nick Jr.us
 13 | dummy-891111.plus1 | Nick Junior +1
 13 | nickplutotv.us | Nick Pluto TV
 13 | nickelodeon.ca | Nickelodeon
 13 | nickelodeon.uk | Nickelodeon
 13 | nickelodeon.us | Nickelodeon
-13 | Nickelodeon.us | Nickelodeon US
 13 | nickelodeonwest.us | Nickelodeon West
+13 | Nickelodeon.us | Nickelodeon.us
 13 | nicktoons.uk | Nicktoons
 13 | nicktoons.us | Nicktoons
-13 | Nicktoons.us | Nicktoons US
+13 | Nicktoons.us | Nicktoons.us
 13 | dummy-1744858 | Nicolas Cage
 13 | dummy-2723960 | NIFL 1 | Glentoran vs Carrick | Sat 10 3PM
 13 | dummy-2723961 | NIFL 2 | Cliftonville vs Coleraine | Sat 10n 3PM
@@ -11638,6 +11606,7 @@
 13 | dummy-1745110 | Ninja Turtles The Next Mutation
 13 | dummy-1148198 | Ninja Warrior
 13 | dummy-1133548 | Nip / Tuck
+13 | ViaplayTV.nl | NL - Viaplay TV
 13 | ESPN.nl | NL | ESPN 1 HD
 13 | dummy-1745550 | No Activity
 13 | dummy-4126389 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: DAZN PPV 1
@@ -11939,6 +11908,7 @@
 13 | dummy-4034425 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 12
 13 | dummy-4034426 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 13
 13 | dummy-4034427 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 14
+13 | dummy-4034428 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 15
 13 | dummy-4034429 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 16
 13 | dummy-4034430 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 17
 13 | dummy-4034431 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | GB: DAZN PPV 18
@@ -12039,6 +12009,7 @@
 13 | dummy-4018063 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 14
 13 | dummy-4018064 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 15
 13 | dummy-4018065 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 16
+13 | dummy-4018066 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 17
 13 | dummy-4018067 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 18
 13 | dummy-4018068 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 19
 13 | dummy-4018051 | NO EVENT STREAMING NOW - | 8K EXCLUSIVE | US: DAZN PPV 2
@@ -12401,7 +12372,6 @@
 13 | dummy-890270 | Oireachtas TV
 13 | dummy-1745893 | Oishinbo
 13 | teamarr-event-401910182 | Oklahoma City Thunder @ New Orleans Pelicans
-13 | teamarr-event-401896717 | Olympiacos vs AEK Athens
 13 | dummy-844691 | Olympic Channel
 13 | dummy-6565832 | Omaha vs #5 Creighton (First Round) @ Nov 19 4:30 PM :Disney+ USA  113
 13 | omni.ca | OMNI
@@ -12566,7 +12536,6 @@
 13 | dummy-1242759 | Outdoor Channel
 13 | outdoorchannel.us | Outdoor Channel
 13 | I531.46737.schedulesdirect.org | Outdoor Channel HD
-13 | OutdoorChannel.us | Outdoor Channel US
 13 | dummy-1708224 | Outer Banks
 13 | dummy-3453730 | Outer Range
 13 | outermax.us | OUTERMAX
@@ -12574,6 +12543,7 @@
 13 | dummy-1714520 | Outersphere
 13 | dummy-1708225 | Outlast
 13 | outlaw.us | Outlaw
+13 | Outlaw.us | Outlaw.us
 13 | plex.tv.Outside.plex | Outside
 13 | dummy-1714521 | Outside Tv
 13 | outsidetv.us | OutsideTV
@@ -12628,7 +12598,6 @@
 13 | dummy-2276621 | Paramount Network
 13 | paramountnetwork.us | Paramount Network
 13 | ParamountNetwork.us | Paramount Network US
-13 | CrimeAndJustice.paramount+ | PARAMOUNT+ - Crime & Justice
 13 | dummy-3000222 | Paramount+ 20 :
 13 | dummy-3000227 | Paramount+ 25 :
 13 | dummy-3000233 | Paramount+ 31 :
@@ -12824,7 +12793,6 @@
 13 | dummy-1715201 | Planet Of The Apes
 13 | dummy-1745568 | Playing House
 13 | dummy-1745569 | Plebs
-13 | StingrayEasyListening.us | Plex: Easy Listening
 13 | dummy-1744990 | Plunderer
 13 | dummy-1714535 | Pluto Tv Cars
 13 | dummy-1714536 | Pluto Tv Fantastic
@@ -12838,7 +12806,7 @@
 13 | dummy-1714900 | Police Academy
 13 | dummy-1715199 | Police Academy
 13 | dummy-1714538 | Polly Pocket
-13 | Polsat.Sport.Extra.pl | POLSAT Sports 2 ᴿᴬᵂ
+13 | Polsat.Sport.Extra.pl | Polsat Sport Extra
 13 | dummy-1915581 | POLSAT Sports 3 ᴿᴬᵂ
 13 | dummy-1915586 | POLSAT Sports EXTRA 3 ᴿᴬᵂ
 13 | dummy-1915587 | POLSAT Sports EXTRA 4 ᴿᴬᵂ
@@ -13013,26 +12981,45 @@
 13 | dummy-3608058 | PPV EVENT 70
 13 | dummy-3795836 | PPV: UFC MAIN EVENT
 13 | dummy-3795837 | PPV: WWE MAIN EVENT
-13 | WAPA.pr | PR - WAPA
 13 | dummy-1714899 | Predator/alien Movies
 13 | dummy-1715200 | Predator/alien Movies
 13 | dummy-2751939 | Premier Greyhound Racing
+13 | AFCBournemouth.epl | Premier League - AFC Bournemouth
+13 | Arsenal.epl | Premier League - Arsenal
+13 | AstonVilla.epl | Premier League - Aston Villa
+13 | Chelsea.epl | Premier League - Chelsea
+13 | CrystalPalace.epl | Premier League - Crystal Palace
 13 | Everton.epl | Premier League - Everton
 13 | Fulham.epl | Premier League - Fulham
+13 | Liverpool.epl | Premier League - Liverpool
+13 | ManchesterCity.epl | Premier League - Manchester City
 13 | ManchesterUnited.epl | Premier League - Manchester United
 13 | NewcastleUnited.epl | Premier League - Newcastle United
 13 | NottinghamForest.epl | Premier League - Nottingham Forest
+13 | Sunderland.epl | Premier League - Sunderland
 13 | TottenhamHotspur.epl | Premier League - Tottenham Hotspur
 13 | dummy-1242840 | Premier League Tv
 13 | dummy-1613494 | Premier League Tv
+13 | EPL01.v | Premier League+ 1
+13 | EPL10.v | Premier League+ 10
+13 | EPL02.v | Premier League+ 2
+13 | EPL03.v | Premier League+ 3
+13 | EPL04.v | Premier League+ 4
+13 | EPL05.v | Premier League+ 5
+13 | EPL06.v | Premier League+ 6
+13 | EPL07.v | Premier League+ 7
+13 | EPL08.v | Premier League+ 8
+13 | EPL09.v | Premier League+ 9
 13 | PremierSports1(PRSPSKY).ie | Premier Sports 1
 13 | dummy-1148204 | Premier Sports 1
 13 | premiersports1.ie | Premier Sports 1
 13 | premiersports1.uk | Premier Sports 1
+13 | PremierSports1.ie | Premier Sports 1.ie
 13 | 109163 | Premier Sports 2
 13 | dummy-1148205 | Premier Sports 2
 13 | premiersports2.ie | Premier Sports 2
 13 | premiersports2.uk | Premier Sports 2
+13 | PremierSports2.ie | Premier Sports 2.ie
 13 | premiersportsrugby.uk | Premier Sports Rugby
 13 | dummy-1133593 | Preschool Corner
 13 | dummy-3860447 | Press TV (Iran News)
@@ -13056,7 +13043,6 @@
 13 | dummy-1149115 | PRIME VIDEO SERIE 8 ᴿᴬᵂ
 13 | dummy-1149116 | PRIME VIDEO SERIE 9 ᴿᴬᵂ
 13 | dummy-1149107 | PRIME VIDEO SERIE INFO ᴿᴬᵂ
-13 | Tastemade.us | PRIME: TASTEMADE ᴿᴬᵂ
 13 | dummy-1133594 | Primetime Soaps
 13 | dummy-1714543 | Primetime Soaps
 13 | dummy-6332443 | Primetime Soaps
@@ -13084,7 +13070,7 @@
 13 | dummy-6330946 | Pure Pink Tv
 13 | pureflixtv.us | Pureflix TV
 13 | pursuitchannel.us | Pursuit Channel
-13 | PursuitChannel.us | Pursuit Channel US
+13 | PursuitChannel.us | Pursuit Channel.us
 13 | dummy-6332446 | Pursuit Up
 13 | plex.tv.PursuitUP.plex | PursuitUP
 13 | dummy-1745575 | Pushing Daisies
@@ -13209,6 +13195,7 @@
 13 | RecipeTV.us | Recipe TV US
 13 | dummy-6330958 | Record News
 13 | dummy-1708228 | Record Of Ragnarok
+13 | RedbullTV.us | Red Bull Tv
 13 | dummy-1148208 | Red Bull Tv
 13 | redbulltv.au | Red Bull TV
 13 | redbulltv.us | Red Bull TV
@@ -13279,14 +13266,12 @@
 13 | dummy-6330963 | Rev And Roll
 13 | dummy-1745587 | Review
 13 | revolt.us | Revolt
-13 | Revolt.us | Revolt US
 13 | dummy-1715136 | Revolution
 13 | dummy-1714559 | Revry
 13 | dummy-1715050 | Revry
 13 | revry.us | Revry
 13 | dummy-890621 | REVRY 4K
 13 | rfdtv.us | RFD TV
-13 | RFDTV.us | RFD TV US
 13 | dummy-6565839 | Rice vs Temple @ Nov 19 4:30 PM :Disney+ USA  120
 13 | dummy-6565812 | Richmond vs Delaware @ Nov 19 4:00 PM :Disney+ USA  93
 13 | dummy-1714057 | Rick & Morty
@@ -13385,6 +13370,7 @@
 13 | dummy-1715220 | Roseanne
 13 | dummy-1745117 | Roseanne
 13 | dummy-1745588 | Rosehaven
+13 | RossCounty.spfl | Ross County FC
 13 | rotanamusic.us | Rotana Music
 13 | dummy-1745589 | Rovers
 13 | dummy-1133620 | Rovr Pets
@@ -13397,6 +13383,7 @@
 13 | rtejr.ie | RTE jr
 13 | rteone.ie | RTE ONE
 13 | rtetwo.ie | RTE TWO
+13 | M6.fr | RTL6
 13 | dummy-1242767 | Rtv
 13 | dummy-1242844 | Rtv
 13 | rténews.ie | RTÉ News
@@ -13598,6 +13585,7 @@
 13 | 578086 | Scripps News
 13 | dummy-1714575 | Scripps News
 13 | scrippsnews.us | Scripps News
+13 | ScrippsNews.us | Scripps News.us
 13 | dummy-1714066 | Scrubs
 13 | dummy-1715133 | Scrubs
 13 | dummy-1745601 | Scrubs
@@ -13612,6 +13600,7 @@
 13 | dummy-6330991 | Seattle Storm
 13 | dummy-6565840 | Seattle U vs Denver @ Nov 19 5:00 PM :Disney+ USA  121
 13 | secnetwork.us | SEC Network
+13 | SECNetwork.us | SEC Network.us
 13 | dummy-1745604 | Second Jen
 13 | dummy-3458417 | Secret Invasion
 13 | dummy-3453737 | Secret Level
@@ -13675,7 +13664,8 @@
 13 | dummy-1714068 | Sex & The City
 13 | dummy-1745608 | Sex & The City
 13 | dummy-1745609 | Sex Education
-13 | HubPremier2.sg | SG: HUB PREMIER 2 UHD 4K
+13 | HubPremier5.sg | SG - HUB PREMIER 5
+13 | HubPremier6.sg | SG - HUB PREMIER 6
 13 | HubSports8.sg | SG: HUB SPORTS 8 ᴿᴬᵂ
 13 | dummy-1714577 | Shades Of Black
 13 | shadesofblack.us | Shades of Black
@@ -13696,13 +13686,12 @@
 13 | dummy-1714069 | Sherlock
 13 | dummy-1714070 | Sherlock Holmes
 13 | dummy-1745611 | Shes Gotta Have It
-13 | SHINE.nz | SHINE
+13 | SHINE.nz | Shine Tv
 13 | shoxbetwest.us | SHO x BET West
 13 | dummy-6330997 | Shockwave
 13 | dummy-1745810 | Shoot The Messenger
 13 | shoplc.us | Shop LC
 13 | shopnowtv.us | Shop Now TV
-13 | ShortsTV.us | Shorts TV US
 13 | shoutmovies.us | Shout Movies
 13 | dummy-1745811 | Show Me A Hero
 13 | showcase.ca | Showcase
@@ -13729,7 +13718,7 @@
 13 | ShowtimeShowcase.us | Showtime Showcase US
 13 | dummy-1714579 | Showtime West
 13 | showtimewomen.us | Showtime Women
-13 | ShowtimeWomen.us | Showtime Women US
+13 | ShowtimeWomen.us | Showtime Women.us
 13 | dummy-1745612 | Shrill
 13 | dummy-1745613 | Shut Eye
 13 | dummy-1745614 | Siblings
@@ -13769,7 +13758,7 @@
 13 | skycinemaselect.uk | Sky Cinema Select
 13 | skycinemathriller.uk | Sky Cinema Thriller
 13 | skycomedy.uk | Sky Comedy
-13 | SkyComedy.uk | Sky Comedy UK
+13 | SkyComedy.uk | Sky Comedy.uk
 13 | skycrime.uk | Sky Crime
 13 | skycrime.uk.plus1 | Sky Crime.plus1
 13 | skydocumentaries.uk | Sky Documentaries
@@ -14035,7 +14024,6 @@
 13 | dummy-892051 | SPFL 10:
 13 | dummy-892052 | SPFL 11:
 13 | dummy-892053 | SPFL 12: Motherwell v Queen's Park |   17:15pm
-13 | RossCounty.spfl | SPFL : FALKIRK
 13 | dummy-1149256 | SPFL REPLAY 1 ᴿᴬᵂ
 13 | dummy-1149257 | SPFL REPLAY 2 ᴿᴬᵂ
 13 | dummy-1149258 | SPFL REPLAY 3 ᴿᴬᵂ
@@ -14126,6 +14114,7 @@
 13 | sportsgrid.us | SportsGrid
 13 | sportsman.ca | SPORTSMAN
 13 | sportsmanchannel.us | Sportsman Channel
+13 | SportsmanChannel.us | Sportsman Channel.us
 13 | dummy-3986380 | Sportsmax
 13 | dummy-3986381 | Sportsmax 2
 13 | dummy-3986382 | Sportsmax Cricket
@@ -14137,6 +14126,7 @@
 13 | sportsnetladodgers.us | Sportsnet LA Dodgers
 13 | ESportsNetwork.us | Sportsnet New York
 13 | sportsnetnewyork.us | SportsNet New York
+13 | SportsnetOne.ca | Sportsnet One
 13 | sportsnetone.ca | Sportsnet One
 13 | sportsnetontario.ca | Sportsnet Ontario
 13 | sportsnetpacific.ca | Sportsnet Pacific
@@ -14193,7 +14183,7 @@
 13 | dummy-6331022 | Starlink Info
 13 | dummy-1745122 | Starsky & Hutch
 13 | starttv.us | Start TV
-13 | StartTV.us | Start TV US
+13 | StartTV.us | Start TV.us
 13 | dummy-1133656 | Startalk
 13 | dummy-1714596 | Starz
 13 | starz.us | Starz
@@ -14210,8 +14200,9 @@
 13 | starzencoreaction.us | Starz Encore Action
 13 | StarzEncoreAction.us | Starz Encore Action US
 13 | starzencoreblack.us | Starz Encore Black
-13 | StarzEncoreBlack.us | Starz Encore Black US
+13 | StarzEncoreBlack.us | Starz Encore Black.us
 13 | starzencoreclassic.us | Starz Encore Classic
+13 | StarzEncoreClassic.us | Starz Encore Classic.us
 13 | starzencoreclassics.us | Starz Encore Classics
 13 | starzencorefamily.us | Starz Encore Family
 13 | StarzEncoreFamily.us | Starz Encore Family US
@@ -14219,12 +14210,12 @@
 13 | StarzEncore.us | Starz Encore US
 13 | starzencorewest.us | Starz Encore West
 13 | starzencorewesterns.us | Starz Encore Westerns
-13 | StarzEncoreWesterns.us | Starz Encore Westerns US
+13 | StarzEncoreWesterns.us | Starz Encore Westerns.us
 13 | starzinblack.us | Starz in Black
-13 | StarzInBlack.us | Starz In Black US
+13 | StarzInBlack.us | Starz in Black.us
 13 | starzkids&family.us | Starz Kids & Family
-13 | Starz.us | Starz US
 13 | starzwest.us | Starz West
+13 | Starz.us | Starz.us
 13 | dummy-3986372 | Starzplay / Crlife 1
 13 | dummy-3986373 | Starzplay / Crlife 1
 13 | dummy-3986371 | Starzplay / Crlife 2
@@ -14248,6 +14239,7 @@
 13 | dummy-1745630 | Still Open All Hours
 13 | dummy-1745631 | Still The King
 13 | stingrayclassica.ca | Stingray Classica
+13 | StingrayEasyListening.us | Stingray Easy Listening
 13 | stingrayhits.ca | Stingray Hits
 13 | stingrayholidayscapes.us | Stingray Holidayscapes
 13 | dummy-6565872 | Stockton Kings vs Coachella Valley Lakers @ Nov 19 7:00 PM :Disney+ USA  153
@@ -14256,7 +14248,7 @@
 13 | dummy-1745266 | Storage Wars
 13 | dummy-1714773 | Storage Wars By A&e
 13 | dummy-1714598 | Stories By Amc
-13 | StoriesbyAMC.us | Stories by AMC US
+13 | StoryTelevision.us | Story Television.us
 13 | dummy-1745814 | Straight Forward
 13 | dummy-1745267 | Strange Evidence
 13 | 715942 | Strangely Addicting
@@ -14393,13 +14385,13 @@
 13 | dummy-6565756 | Tarleton State vs Central Arkansas (First Round) @ Nov 19 1:00 PM :Disney+ USA  37
 13 | dummy-6565795 | Tarleton State vs Louisiana @ Nov 19 4:00 PM :Disney+ USA  76
 13 | dummy-3407963 | TASTE OF ITALY
+13 | Tastemade.us | Tastemade
 13 | dummy-1714610 | Tastemade
 13 | tastemade.us | Tastemade
 13 | dummy-1714768 | Tastemade Home
 13 | tastemadehome.us | Tastemade Home
 13 | dummy-1714767 | Tastemade Travel
 13 | tastemadetravel.us | Tastemade Travel
-13 | TastemadeTravel.us | Tastemade Travel US
 13 | dummy-1744907 | Tatiana Maslany
 13 | dummy-1745641 | Taxi
 13 | dummy-1714611 | Tayo+
@@ -14408,9 +14400,11 @@
 13 | dummy-1133679 | Tbn's Women Of Faith
 13 | dummy-6332511 | Tbs
 13 | tbs.us | TBS
+13 | TBSPacific.us | TBS - Pacific.us
 13 | tbswest.us | TBS West
 13 | dummy-905225 | Tcm
 13 | tcm.ca | TCM
+13 | TCM.us | TCM.us
 13 | dummy-1745642 | Teachers
 13 | dummy-1714612 | Team Usa Tv
 13 | teamtv.us | TeamTV
@@ -14425,7 +14419,6 @@
 13 | dummy-1714076 | Teenage Mutant Ninja Turtles
 13 | dummy-1714614 | Teenage Mutant Ninja Turtles
 13 | dummy-1714075 | Teenage Mutant Ninja Turtles 2003
-13 | TeenNick.us | TeenNick US
 13 | tele.ca | Tele
 13 | dummy-1714615 | Telediario Now
 13 | telelatinonetwork.ca | Telelatino Network
@@ -14479,6 +14472,7 @@
 13 | dummy-1714623 | Teletubbies
 13 | dummy-6565883 | Tennessee Invitational @ Nov 20 2:30 PM :Disney+ USA  164
 13 | tennischannel.us | Tennis Channel
+13 | TennisChannel.us | Tennis Channel.us
 13 | dummy-3986367 | TENS SPORTS
 13 | dummy-1715022 | Terminator
 13 | dummy-1148215 | Terra Mater Wild
@@ -14676,7 +14670,7 @@
 13 | dummy-1745672 | The Great Indoors
 13 | thegreenchannel(hawaii).us | The Green Channel (Hawaii)
 13 | dummy-1745673 | The Grinder
-13 | TheGrio.us | The Grio US
+13 | TheGrio.us | The Grio.us
 13 | dummy-1745674 | The Guest Book
 13 | dummy-1745675 | The Half Hour
 13 | dummy-1715017 | The Hangover
@@ -14762,9 +14756,11 @@
 13 | dummy-1745692 | The Mindy Project
 13 | themiraclechannel.ca | The Miracle Channel
 13 | dummy-1745693 | The Misery Index
+13 | TheMLBChannel.us | The MLB Channel.us
 13 | dummy-1745694 | The Moaning Of Life
 13 | dummy-1714089 | The Mod Squad
 13 | themoviechannel.us | The Movie Channel
+13 | TheMovieChannel.us | The Movie Channel.us
 13 | themovienetworkondemand.ca | The Movie Network On Demand
 13 | dummy-1714090 | The Munsters
 13 | dummy-1745139 | The Munsters
@@ -14903,6 +14899,7 @@
 13 | dummy-1714104 | The Waltons
 13 | dummy-1708266 | The Watcher
 13 | theweatherchannel.us | The Weather Channel
+13 | TheWeatherChannel.us | The Weather Channel.us
 13 | theweathernetwork.ca | The Weather Network
 13 | dummy-3453771 | The Wheel Of Time
 13 | plex.tv.The.Wicked.Tuna.Channel.plex | The Wicked Tuna Channel
@@ -15138,6 +15135,7 @@
 13 | 656574 | Tubi | The Carol Burnett Show
 13 | 400000093 | Tubi | World's Most Evil Killers
 13 | tudn.us | TUDN
+13 | TUDN.us | TUDN.us
 13 | tudnxtra10.us | TUDNxtra 10
 13 | tudnxtra2.us | TUDNxtra 2
 13 | tudnxtra3.us | TUDNxtra 3
@@ -15163,7 +15161,8 @@
 13 | tvone.uk | TV One
 13 | tvone.us | TV ONE
 13 | 400000011 | TV One Crime & Justice
-13 | TVOne.us | TV One US
+13 | CrimeAndJustice.paramount+ | Tv One Crime & Justice
+13 | TVOne.us | TV One.us
 13 | tvrogers(ottawa).ca | TV Rogers (Ottawa)
 13 | tvwarehouse.uk | TV Warehouse
 13 | dummy-1915649 | TV3 LIFE ᴿᴬᵂ
@@ -15341,7 +15340,7 @@
 13 | dummy-892563 | UFC event 02 : ZFN 05: INSU VS PEREIRA (ENGLISH DUBBING) start:2026-12-19 10:55:00 stop:2026-12-19 16:00:00
 13 | dummy-2491 | UFC event 03 : PANCRASE 369 start:2026-12-20 05:25:00 stop:2026-12-20 10:30:00
 13 | dummy-892564 | UFC event 03 : PANCRASE 369 start:2026-12-20 05:25:00 stop:2026-12-20 10:30:00
-13 | UFC24_7.us | UFC TV (Events2)
+13 | UFC24_7.us | UFC Network 24/7
 13 | UHD1.de | UHD1.de
 13 | dummy-6565793 | UIC vs Bradley (Quarterfinal) @ Nov 19 4:00 PM :Disney+ USA  74
 13 | FashionTV.uk | UK - Fashion TV
@@ -15800,6 +15799,10 @@
 13 | dummy-892552 | UK: WILLOW 03
 13 | dummy-892553 | UK: WILLOW 04
 13 | dummy-892554 | UK: WILLOW 05
+13 | HubPremier1.sg | UK| HUB PREMIER 1 FHD
+13 | HubPremier2.sg | UK| HUB PREMIER 2 FHD
+13 | HubPremier3.sg | UK| HUB PREMIER 3 FHD
+13 | HubPremier4.sg | UK| HUB PREMIER 4 FHD
 13 | teamarr-event-401918654 | UL Monroe Warhawks @ Arkansas Razorbacks
 13 | dummy-2723915 | ULSTER GAA 01 |
 13 | dummy-2723916 | ULSTER GAA 03 |
@@ -15832,6 +15835,7 @@
 13 | dummy-1745716 | Unhappily Ever After
 13 | dummy-1721418 | Unikitty
 13 | unimasphiladelphia.us | Unimas Philadelphia
+13 | UniMas.us | UniMas.us
 13 | dummy-1242788 | Uniques
 13 | dummy-2751937 | Uniresat
 13 | unistv.ca | Unis Tv
@@ -16738,7 +16742,6 @@
 13 | AllRealityWEtv.us | US - All Reality WE tv
 13 | AllWeddingsbyWEtv.us | US - All Weddings by WEtv
 13 | ALLBLKGems.us | US - ALLBLK Gems
-13 | AltitudeSports.us | US - Altitude Sports
 13 | AlwaysChristmas.us | US - Always Christmas
 13 | AngelsBroadcastTelevision.us | US - Angels Broadcast Television
 13 | AngerManagement.us | US - Anger Management
@@ -16746,9 +16749,11 @@
 13 | AntiquesRoadshowUK.us | US - Antiques Roadshow UK
 13 | AreWeThereYet?.us | US - Are We There Yet?
 13 | ASPiRE.us | US - ASPiRE
+13 | AtHomewithFamilyHandyman.us | US - At Home with Family Handyman
 13 | AtTheMovies.us | US - At the Movies
 13 | AWEPlus.us | US - AWE Plus
 13 | AxMen.us | US - Ax Men
+13 | AXSTV.us | US - AXS TV
 13 | B4UMusic.us | US - B4U Music
 13 | BabyFirst.us | US - BABY FIRST
 13 | BabyTV.us | US - BABY TV
@@ -16761,7 +16766,7 @@
 13 | beINSportsEnEspanol.us | US - beIN SPORTS ESP US
 13 | beINSportsXtra.us | US - beIN Sports Xtra
 13 | beINSportsXtraEspanol.us | US - beIN Sports Xtra Espanol
-13 | BETHer.us | US - BET HER
+13 | BET.us | US - BET
 13 | BETPacific.us | US - BET WEST
 13 | BETxTylerPerryComedy.us | US - BET x Tyler Perry Comedy
 13 | BETxTylerPerryDrama.us | US - BET x Tyler Perry Drama
@@ -16774,6 +16779,7 @@
 13 | BounceXL.us | US - Bounce XL
 13 | BowlingTV.us | US - Bowling TV
 13 | BravesVision.us | US - BravesVision
+13 | Bravo.us | US - BRAVO
 13 | BravoVault.us | US - Bravo Vault
 13 | BUZZR.us | US - BUZZR
 13 | CanalOnce.us | US - Canal Once
@@ -16784,22 +16790,26 @@
 13 | CentroamericaTV.us | US - Centroamérica TV
 13 | CGTN9.us | US - CGTN9
 13 | Charge!.us | US - Charge!
-13 | Cheddar.us | US - CHEDDAR
 13 | ChicagoSportsNetwork.us | US - Chicago Sports Network
 13 | CineNostalgia.us | US - Cine Nostalgia
 13 | CineSONY.us | US - CINE SONY
 13 | CinemaDinamita.us | US - Cinema Dinamita
 13 | CineMAX.us | US - CINEMAX
+13 | CinemaxHits.us | US - Cinemax Hits
 13 | CineMAXPacific.us | US - CINEMAX WEST
+13 | Cinevault.us | US - Cinevault
 13 | CINEVAULTClassics.us | US - CINEVAULT Classics
 13 | CINEVAULTWesterns.us | US - CINEVAULT Westerns
+13 | ClassicCinema.us | US - Classic Cinema
 13 | ClassicDoctorWho.us | US - Classic Doctor Who
+13 | CleoTV.us | US - CLEO TV
 13 | CNNinternational.us | US - CNN INTERNATIONAL
 13 | ColdCaseFilesByAandE.us | US - Cold Case Files by A&E
 13 | CombatWarChannel.us | US - Combat War Channel
 13 | ComedyCentralPacific.us | US - Comedy Central West
 13 | ConfessByNosey.us | US - Confess by Nosey
 13 | CosmicFrontiers.us | US - Cosmic Frontiers
+13 | TheCowboyChannel.us | US - COWBOY CHANNEL
 13 | CrimeCultsKillersByAandE.us | US - Crime Cults Killers by A&E
 13 | Crunchyroll.us | US - Crunchyroll
 13 | CuriosityNOW.us | US - Curiosity NOW
@@ -16808,9 +16818,9 @@
 13 | DAZNRingside.us | US - DAZN Ringside
 13 | DealZone.us | US - Deal Zone
 13 | DickVanDyke.us | US - Dick Van Dyke
-13 | DiscoveryEnEspanol.us | US - DISCOVERY EN ESPANOL
 13 | DiscoveryFamiliaEnEspanol.us | US - Discovery Familia
-13 | DiscoveryLifeChannel.us | US - DISCOVERY LIFE
+13 | DiscoveryTurbo.us | US - Discovery Turbo
+13 | DisneyJunior.us | US - DISNEY JR
 13 | Documentary+.us | US - Documentary+
 13 | documentary+.us | US - Documentary+
 13 | DogWhisperer.us | US - Dog Whisperer
@@ -16823,31 +16833,35 @@
 13 | EarthTouchTV.us | US - Earth Touch TV
 13 | EarthXtra.us | US - EarthXtra
 13 | EarthxTV.us | US - EarthxTV
+13 | EbonyTVbyLionsgate.us | US - Ebony TV by Lionsgate
 13 | EcuavisaInternacional.us | US - Ecuavisa Internacional
 13 | ElReyRebel.us | US - El Rey Rebel
 13 | ElectricNow.us | US - Electric Now
 13 | ESPN3.us | US - ESPN 3
-13 | ESPNDeportes.us | US - ESPN Deportes
 13 | ESPNEWS.us | US - ESPNEWS
 13 | EstrellaTV.us | US - Estrella TV
 13 | Euronews.us | US - Euronews
 13 | FailArmy.us | US - Fail Army
+13 | FMC.us | US - Family Movie Classics (FMC)
 13 | FanDuelTV.us | US - FanDuel TV
-13 | FETV.us | US - FETV
+13 | FilmRiseAction.us | US - FilmRise Action
 13 | FilmRiseAnime.us | US - FilmRise Anime
 13 | FilmRiseBritishTV.us | US - FilmRise British TV
 13 | FilmRiseClassicTV.us | US - FilmRise Classic TV
 13 | FilmRiseComedy.us | US - FilmRise Comedy
 13 | FilmRiseDrama.us | US - FilmRise Drama
+13 | FilmRiseFreeMovies.us | US - FilmRise Free Movies
+13 | FilmRiseHorror.us | US - FilmRise Horror
 13 | FilmRiseMusic.us | US - FilmRise Music
 13 | FilmRiseMysteries.us | US - FilmRise Mysteries
 13 | FilmRiseSci-Fi.us | US - FilmRise Sci-Fi
+13 | FilmRiseTrueCrime.us | US - FilmRise True Crime
+13 | FilmRiseWestern.us | US - FilmRise Western
 13 | FoxNewsChannel.us | US - FOX NEWS
 13 | FOXSOUL.us | US - FOX SOUL
 13 | FOXWeather.us | US - FOX Weather
 13 | France24enEspanol.us | US - France 24 en Español
 13 | FreeSpeechTV.us | US - Free Speech TV
-13 | FuelTV.us | US - Fuel TV
 13 | Fuse.us | US - FUSE
 13 | Galavision.us | US - GALAVISION
 13 | GameShowNetworkPacific.us | US - Game Show Network West
@@ -16860,23 +16874,23 @@
 13 | Gusto.us | US - GUSTO
 13 | HallmarkChannel.us | US - HALLMARK CHANNEL
 13 | HallmarkMysteryPacific.us | US - Hallmark Mystery West
+13 | HauntTV.us | US - HauntTV
 13 | HBODrama.us | US - HBO Drama
+13 | HBOHits.us | US - HBO Hits
 13 | HBOHitsPacific.us | US - HBO Hits West
+13 | HBOMovies.us | US - HBO Movies
 13 | HBOPacific.us | US - HBO WEST
 13 | HeartlandTV.us | US - Heartland TV
 13 | HeroesAndIconsNetwork.us | US - HEROES & ICONS
-13 | History.us | US - HISTORY
 13 | HistoryAndWarfare.us | US - History & Warfare
 13 | HistoryenEspanol.us | US - History en Español
 13 | HistoryHit.us | US - History Hit
-13 | HLN.us | US - HLN
 13 | HomeMadeNation.us | US - Home.Made.Nation
 13 | HOMEFUL.us | US - HOMEFUL
 13 | HorrorByAlter.us | US - Horror By Alter
 13 | HorrorMachine.us | US - Horror Machine
 13 | HorrorPlus.us | US - Horror Plus
 13 | HowTo.us | US - How To
-13 | HSN.us | US - HSN
 13 | HumTV.us | US - Hum TV
 13 | IAlmostGotAwayWithIt.us | US - I (Almost) Got Away With It
 13 | i24News.us | US - i24 News
@@ -16884,12 +16898,15 @@
 13 | IFC.us | US - IFC
 13 | IFCFilmsPicks.us | US - IFC Films Picks
 13 | INFAST.us | US - INFAST
+13 | INSP.us | US - INSP
 13 | INWONDER.us | US - INWONDER
+13 | IonMystery.us | US - Ion Mystery
 13 | IONPlus.us | US - IONPlus
 13 | JewelryTelevision.us | US - Jewelry Television
 13 | JoelOsteen.us | US - Joel Osteen
 13 | JohnnyCarsonTV.us | US - Johnny Carson TV
 13 | JudgeNosey.us | US - Judge Nosey
+13 | Laff.us | US - LAFF TV
 13 | LawandCrimeRewind.us | US - Law and Crime Rewind
 13 | Lifetime.us | US - Lifetime
 13 | LifetimeMovieFavorites.us | US - Lifetime Movie Favorites
@@ -16897,12 +16914,14 @@
 13 | LionsgateCollection.us | US - Lionsgate Collection
 13 | LiveNOWfromFOX.us | US - Live NOW from FOX
 13 | LOCALNOW.us | US - LOCAL NOW
+13 | LOLNetwork.us | US - LOL Network
 13 | LoneStarClassics.us | US - Lone Star Classics
 13 | LooLooKidsTV.us | US - LooLoo Kids TV
 13 | MagellanTVWildest.us | US - MagellanTV Wildest
 13 | MASN.us | US - MASN
 13 | MaverickBlackCinema.us | US - Maverick Black Cinema
 13 | MBCDrama.us | US - MBC Drama
+13 | MeTvToons.us | US - MeTV Toons
 13 | Mexicanal.us | US - Mexicanal
 13 | MGM+DriveIn.us | US - MGM+ Drive-In
 13 | MGM+Hits.us | US - MGM+ Hits
@@ -16912,6 +16931,7 @@
 13 | MilenioTelevision.us | US - Milenio Televisión
 13 | MilitaryHeroesByHistory.us | US - Military Heroes By History
 13 | MillionDollarListingVault.us | US - Million Dollar Listing Vault
+13 | MiramaxMovieChannel.us | US - Miramax Movie Channel
 13 | MLBBigInning.us | US - MLB Big Inning
 13 | MLBNetwork-Alt.us | US - MLB Network-Alt
 13 | MLBNetwork-Alt.us.minus1 | US - MLB Network-Alt.minus1
@@ -16925,10 +16945,9 @@
 13 | NatGeoMundo.us | US - Nat Geo Mundo
 13 | NationalGeographicWild.us | US - NAT GEO WILD
 13 | NationalGeographic.us | US - National Geographic
+13 | NationalLampoon.us | US - National Lampoon
 13 | NBAtv.us | US - NBA TV
-13 | NBCSportsBayArea.us | US - NBC SPORTS BAY AREA
 13 | NBCSportsBayAreaPlus.us | US - NBC Sports Bay Area Plus
-13 | NBCSportsBoston.us | US - NBC SPORTS BOSTON
 13 | NESNplus.us | US - NESN Plus
 13 | News18.us | US - News18
 13 | NewsmaxTV.us | US - NEWSMAX
@@ -16940,8 +16959,8 @@
 13 | NuestraTeleInt.us | US - Nuestra Tele
 13 | OANPlus.us | US - OAN Plus
 13 | OneAmericaNewsNetwork.us | US - One America News Network OAN
+13 | OutdoorChannel.us | US - OUTDOOR CHANNEL
 13 | OuterSphereByLionsgate.us | US - OuterSphere by Lionsgate
-13 | Outlaw.us | US - Outlaw
 13 | OvationTV.us | US - OVATION
 13 | OxygenTrueCrime.us | US - Oxygen True Crime
 13 | Paramount+withShowtime.us | US - Paramount+ with Showtime
@@ -16967,6 +16986,8 @@
 13 | RealHousewivesVault.us | US - Real Housewives Vault
 13 | RepublicTV.us | US - Republic TV
 13 | RetroTV.us | US - RETRO TV
+13 | Revolt.us | US - Revolt
+13 | RFDTV.us | US - RFD TV
 13 | RigTV.us | US - Rig TV
 13 | RVTV.us | US - RVTV
 13 | RyanAndFriends.us | US - RYAN AND FRIENDS
@@ -16975,9 +16996,8 @@
 13 | ScienceIsAmazing.us | US - Science is Amazing
 13 | ScientologyNetwork.us | US - Scientology Network
 13 | ScreamboxTV.us | US - Screambox TV
-13 | ScrippsNews.us | US - Scripps News
-13 | SECNetwork.us | US - SEC NETWORK
 13 | ShopLC.us | US - ShopLC
+13 | ShortsTV.us | US - SHORTS TV
 13 | ShoutMovies.us | US - Shout! Movies
 13 | ShoutTV.us | US - Shout! TV
 13 | ShowtimeFamilyzonePacific.us | US - SHOWTIME FAMILY ZONE WEST
@@ -16988,10 +17008,8 @@
 13 | SomosNovelas.us | US - Somos Novelas
 13 | SPEEDVISION.us | US - SPEEDVISION
 13 | SportsGrid.us | US - SPORTSGRID
-13 | SportsmanChannel.us | US - SPORTSMAN CHANNEL
 13 | SportsNetPittsburghAlternate.us | US - SportsNet Pittsburgh Alternate
 13 | Stadium.us | US - Stadium
-13 | StarzEncoreClassic.us | US - STARZ ENCORE CLASSIC
 13 | StarzEncoreEspanol.us | US - STARZ ENCORE ESPANOL
 13 | StarzEncorePacific.us | US - STARZ ENCORE WEST
 13 | StarzKids.us | US - STARZ KIDS & FAMILY
@@ -17005,19 +17023,18 @@
 13 | StingrayRememberthe80s.us | US - Stingray Remember the 80s
 13 | StingraySmoothJazz.us | US - Stingray Smooth Jazz
 13 | StingrayTheSpa.us | US - Stingray The Spa
-13 | StoryTelevision.us | US - Story Television
+13 | StoriesbyAMC.us | US - Stories by AMC
 13 | SweetEscapes.us | US - Sweet Escapes
 13 | SwerveCombat.us | US - Swerve Combat
 13 | TastemadeHome.us | US - Tastemade Home
+13 | TastemadeTravel.us | US - Tastemade Travel
 13 | TBN.us | US - TBN
-13 | TBSPacific.us | US - TBS WEST
-13 | TCM.us | US - TCM
+13 | TeenNick.us | US - TEEN NICK
 13 | TeleFE.us | US - TeleFe
 13 | TeleFormula.us | US - TeleFórmula
 13 | TelemicroInternacional.us | US - Telemicro Internacional
 13 | TeleRitmo.us | US - TeleRitmo
 13 | Teleuniverso.us | US - Teleuniverso
-13 | TennisChannel.us | US - TENNIS CHANNEL
 13 | TennisChannel2.us | US - Tennis Channel 2
 13 | TheArchive.us | US - The Archive
 13 | TheAsylumMovieChannel.us | US - The Asylum Movie Channel
@@ -17030,8 +17047,6 @@
 13 | TheFirst.us | US - The First
 13 | TheJimRomeShow.us | US - The Jim Rome Show
 13 | TheMaskedSinger.us | US - The Masked Singer
-13 | TheMLBChannel.us | US - The MLB Channel
-13 | TheMovieChannel.us | US - THE MOVIE CHANNEL
 13 | TheMovieChannelExtra.us | US - THE MOVIE CHANNEL XTRA
 13 | ThePetCollective.us | US - The Pet Collective
 13 | TheSherlockHolmesChannel.us | US - The Sherlock Holmes Channel
@@ -17045,21 +17060,17 @@
 13 | TribecaChannel.us | US - Tribeca Channel
 13 | TrueCrimeNow.us | US - True Crime Now
 13 | TrueCRMZ.us | US - True CRMZ
-13 | TUDN.us | US - TUDN
 13 | TUDNxtra11.us | US - TUDNxtra 11
 13 | TVQuisqueya.us | US - TV Quisqueya
 13 | TVIInternacional.us | US - TVI Internacional
 13 | TYCSports.us | US - TyC Sports
-13 | UniMas.us | US - UniMas
 13 | UNIVERSO.us | US - Universo
 13 | UnsolvedMysteries.us | US - Unsolved Mysteries
 13 | UnXplainedZone.us | US - UnXplained Zone
 13 | UP.us | US - UPTV
-13 | Vice.us | US - VICE
 13 | VideoRola.us | US - Video Rola
-13 | WAPAAmerica.us | US - WAPA America
 13 | WaypointTV.us | US - Waypoint TV
-13 | TheWeatherChannel.us | US - WEATHER CHANNEL
+13 | WeTV.us | US - WE TV
 13 | WeatherNationTV.us | US - WEATHERNATION
 13 | WeatherSpy.us | US - WeatherSpy
 13 | WesternBound.us | US - Western Bound
@@ -17074,11 +17085,9 @@
 13 | WNBAonION2.us | US - WNBA on ION 2
 13 | WNBAonION3.us | US - WNBA on ION 3
 13 | Wonder.us | US - Wonder
-13 | WorldFishingNetwork.us | US - WORLD FISHING NETWORK
 13 | WorldPokerTour.us | US - World Poker Tour
 13 | WorldSurfLeague24_7.us | US - World Surf League 24/7
 13 | XtremeOutdoorByHISTORY.us | US - Xtreme Outdoor by HISTORY
-13 | YahooFinance.us | US - Yahoo Finance
 13 | OaklandAthletics.mlb | US : MLB OAKLAND ATHLETICS
 13 | catholictv.us | US The CatholicTV Network
 13 | dummy-3530 | US: B/R MAX SPORTS EVENTS 1 ᴴᴰ
@@ -17093,16 +17102,13 @@
 13 | dummy-3536 | US: B/R MAX SPORTS EVENTS 7 ᴴᴰ
 13 | dummy-3537 | US: B/R MAX SPORTS EVENTS 8 ᴴᴰ
 13 | dummy-3538 | US: B/R MAX SPORTS EVENTS 9 ᴴᴰ
-13 | BigTen.us | US: BIG TEN NETWORK HD
 13 | dummy-2440 | US: BOX OFFICE 4K
 13 | dummy-2437 | US: BOX OFFICE HD
 13 | dummy-2439 | US: BOX OFFICE HEVC
 13 | dummy-2438 | US: BOX OFFICE SD
 13 | CNBC.us | US: CNBC HD
-13 | CourtTV.us | US: COURT TV HD
 13 | NextLevelSports.us | US: ELEVEN SPORTS HD
 13 | MLBStrikeZone.us | US: MLB STRIKE ZONE HD
-13 | RedbullTV.us | US: RED BULL TV HD
 13 | dummy-2444 | US: TNT SPORTS BOX OFFICE 4K
 13 | dummy-2441 | US: TNT SPORTS BOX OFFICE HD
 13 | dummy-2443 | US: TNT SPORTS BOX OFFICE HEVC
@@ -17122,20 +17128,9 @@
 13 | teamarr-event-401874413 | UTSA Roadrunners @ Air Force Falcons
 13 | utv.ie | UTV
 13 | utv.uk | UTV
-13 | EPL01.v | V - EPL01
-13 | EPL02.v | V - EPL02
-13 | EPL03.v | V - EPL03
-13 | EPL04.v | V - EPL04
-13 | EPL05.v | V - EPL05
-13 | EPL06.v | V - EPL06
-13 | EPL07.v | V - EPL07
-13 | EPL08.v | V - EPL08
-13 | EPL09.v | V - EPL09
-13 | EPL10.v | V - EPL10
 13 | dummy-2276823 | V Montreal
 13 | dummy-2276824 | V Quebec City
 13 | dummy-2276825 | V Sherbrooke
-13 | 100631 | V Sport Ultra HD
 13 | VSportUltraHD(VSPOULT).no | V Sport Ultra HD
 13 | VSportUltra.se | V Sport Ultra.se
 13 | dummy-3 | V SPORT ᵁᴴᴰ ³⁸⁴⁰ᴾ
@@ -17189,11 +17184,11 @@
 13 | dummy-1714701 | Vh1 I Love Reality
 13 | VH1.us | VH1 US
 13 | dummy-2276822 | Vhd
-13 | ViaplayTV.nl | Viaplay TV.nl
 13 | dummy-1915636 | VIASAT Sports 1 SUOMI ᴿᴬᵂ
 13 | dummy-1915637 | VIASAT Sports 2 SUOMI ᴿᴬᵂ
 13 | vice.us | Vice
 13 | vicenews.us | Vice News
+13 | Vice.us | Vice.us
 13 | victorychannel.us | Victory Channel
 13 | dummy-3407960 | VIETNAMESE
 13 | dummy-1708275 | Vikings
@@ -17211,7 +17206,7 @@
 13 | dummy-1242795 | Vision Prime
 13 | visiontv.ca | Vision TV
 13 | dummy-1714702 | Vix Cine Club
-13 | ViX+Deportes02.us | Vix Deportes 23
+13 | ViX+Deportes02.us | Vix Deportes 22
 13 | dummy-1714703 | Vix Grandes Parejas
 13 | dummy-1714704 | Vix Jajaja
 13 | dummy-1714705 | Vix Lo Mejor De Liga Mx
@@ -17255,7 +17250,9 @@
 13 | 680705 | Wanted: Dead or Alive
 13 | dummy-1133791 | Wanted: Dead Or Alive
 13 | plex.tv.Wanted:.Dead.or.Alive.plex | Wanted: Dead or Alive
+13 | WAPAAmerica.us | WAPA America.us
 13 | dummy-1714732 | Wapa+
+13 | WAPA.pr | WAPA.pr
 13 | dummy-1715053 | War Movies 1
 13 | dummy-1715054 | War Movies 2
 13 | dummy-1715055 | War Movies 3
@@ -17266,6 +17263,7 @@
 13 | dummy-1708277 | Warrior Nun
 13 | dummy-6565752 | Warriors vs Fireballs @ Nov 19 12:00 PM :Disney+ USA  33
 13 | teamarr-event-401922063 | Washington Huskies @ Nebraska Cornhuskers
+13 | WashingtonWizards.nba | Washington Mystics
 13 | dummy-4305823 | Washington Mystics
 13 | WashingtonNationals.mlb | Washington Nationals
 13 | dummy-2711962 | Washington Wizards vs Cleveland Cavaliers  @ Dec 23 7:00 PM :NBA  03
@@ -17278,7 +17276,6 @@
 13 | dummy-1714734 | Wbtv News 3
 13 | wcivdt2.us | WCIVDT2
 13 | wetv.us | WE tv
-13 | WeTV.us | We TV US
 13 | dummy-1714735 | Weathernation
 13 | dummy-6565871 | Weber State vs Cal State Fullerton @ Nov 19 7:00 PM :Disney+ USA  152
 13 | dummy-1708278 | Wednesday
@@ -17391,6 +17388,7 @@
 13 | dummy-3407985 | WORKOUT
 13 | world.us | World
 13 | worldfishingnetwork(us).us | World Fishing Network (US)
+13 | WorldFishingNetwork.us | World Fishing Network.us
 13 | dummy-1745304 | World Of Dance
 13 | worldpokertour.us | World Poker Tour
 13 | dummy-1148238 | World War Tv
@@ -17454,6 +17452,7 @@
 13 | yahoofinance.us | Yahoo Finance
 13 | dummy-6332567 | Yahoo Sports
 13 | dummy-3795820 | Yahoo Sports Network
+13 | YahooFinance.us | Yahoo! Finance
 13 | dummy-1714122 | Yellowstone
 13 | dummy-6332568 | Yes
 13 | dummy-1915663 | YES 5 GOLD ᴿᴬᵂ

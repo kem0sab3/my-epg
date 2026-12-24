@@ -100,12 +100,12 @@
 4096/1 | 301 | 4021 | SkyPremiereHD
 4096/1 | 302 | 4020 | Sky Christmas HD
 4096/1 | 303 | 4033 | SkyAnimationHD
-4096/1 | 304 | 4018 | Sky Family HD
+4096/1 | 304 | 4018 | SkyShaunHD
 4096/1 | 305 | 1190 | Disney+CineHD
-4096/1 | 306 | 4014 | Sky Action HD
+4096/1 | 306 | 4014 | IndianaJonesHD
 4096/1 | 307 | 4015 | Favourites HD
 4096/1 | 308 | 4019 | Sky Comedy HD
-4096/1 | 309 | 4062 | Sky Thriller HD
+4096/1 | 309 | 4062 | Sky M:I HD
 4096/1 | 310 | 4016 | SkyHallmark+HD
 4096/1 | 311 | 4017 | Sky ScFi/HorHD
 4096/1 | 312 | 4420 | Christmas24
@@ -463,12 +463,12 @@
 4096/2 | 301 | 4021 | SkyPremiereHD
 4096/2 | 302 | 4020 | Sky Christmas HD
 4096/2 | 303 | 4033 | SkyAnimationHD
-4096/2 | 304 | 4018 | Sky Family HD
+4096/2 | 304 | 4018 | SkyShaunHD
 4096/2 | 305 | 1190 | Disney+CineHD
-4096/2 | 306 | 4014 | Sky Action HD
+4096/2 | 306 | 4014 | IndianaJonesHD
 4096/2 | 307 | 4015 | Favourites HD
 4096/2 | 308 | 4019 | Sky Comedy HD
-4096/2 | 309 | 4062 | Sky Thriller HD
+4096/2 | 309 | 4062 | Sky M:I HD
 4096/2 | 310 | 4016 | SkyHallmark+HD
 4096/2 | 311 | 4017 | Sky ScFi/HorHD
 4096/2 | 312 | 4420 | Christmas24
@@ -826,12 +826,12 @@
 4096/3 | 301 | 4021 | SkyPremiereHD
 4096/3 | 302 | 4020 | Sky Christmas HD
 4096/3 | 303 | 4033 | SkyAnimationHD
-4096/3 | 304 | 4018 | Sky Family HD
+4096/3 | 304 | 4018 | SkyShaunHD
 4096/3 | 305 | 1190 | Disney+CineHD
-4096/3 | 306 | 4014 | Sky Action HD
+4096/3 | 306 | 4014 | IndianaJonesHD
 4096/3 | 307 | 4015 | Favourites HD
 4096/3 | 308 | 4019 | Sky Comedy HD
-4096/3 | 309 | 4062 | Sky Thriller HD
+4096/3 | 309 | 4062 | Sky M:I HD
 4096/3 | 310 | 4016 | SkyHallmark+HD
 4096/3 | 311 | 4017 | Sky ScFi/HorHD
 4096/3 | 312 | 4420 | Christmas24
@@ -1189,12 +1189,12 @@
 4096/4 | 301 | 4021 | SkyPremiereHD
 4096/4 | 302 | 4020 | Sky Christmas HD
 4096/4 | 303 | 4033 | SkyAnimationHD
-4096/4 | 304 | 4018 | Sky Family HD
+4096/4 | 304 | 4018 | SkyShaunHD
 4096/4 | 305 | 1190 | Disney+CineHD
-4096/4 | 306 | 4014 | Sky Action HD
+4096/4 | 306 | 4014 | IndianaJonesHD
 4096/4 | 307 | 4015 | Favourites HD
 4096/4 | 308 | 4019 | Sky Comedy HD
-4096/4 | 309 | 4062 | Sky Thriller HD
+4096/4 | 309 | 4062 | Sky M:I HD
 4096/4 | 310 | 4016 | SkyHallmark+HD
 4096/4 | 311 | 4017 | Sky ScFi/HorHD
 4096/4 | 312 | 4420 | Christmas24
@@ -1554,12 +1554,12 @@
 4097/1 | 301 | 4021 | SkyPremiereHD
 4097/1 | 302 | 4020 | Sky Christmas HD
 4097/1 | 303 | 4033 | SkyAnimationHD
-4097/1 | 304 | 4018 | Sky Family HD
+4097/1 | 304 | 4018 | SkyShaunHD
 4097/1 | 305 | 1190 | Disney+CineHD
-4097/1 | 306 | 4014 | Sky Action HD
+4097/1 | 306 | 4014 | IndianaJonesHD
 4097/1 | 307 | 4015 | Favourites HD
 4097/1 | 308 | 4019 | Sky Comedy HD
-4097/1 | 309 | 4062 | Sky Thriller HD
+4097/1 | 309 | 4062 | Sky M:I HD
 4097/1 | 310 | 4016 | SkyHallmark+HD
 4097/1 | 311 | 4017 | Sky ScFi/HorHD
 4097/1 | 312 | 4420 | Christmas24
@@ -1922,12 +1922,12 @@
 4097/2 | 301 | 4021 | SkyPremiereHD
 4097/2 | 302 | 4020 | Sky Christmas HD
 4097/2 | 303 | 4033 | SkyAnimationHD
-4097/2 | 304 | 4018 | Sky Family HD
+4097/2 | 304 | 4018 | SkyShaunHD
 4097/2 | 305 | 1190 | Disney+CineHD
-4097/2 | 306 | 4014 | Sky Action HD
+4097/2 | 306 | 4014 | IndianaJonesHD
 4097/2 | 307 | 4015 | Favourites HD
 4097/2 | 308 | 4019 | Sky Comedy HD
-4097/2 | 309 | 4062 | Sky Thriller HD
+4097/2 | 309 | 4062 | Sky M:I HD
 4097/2 | 310 | 4016 | SkyHallmark+HD
 4097/2 | 311 | 4017 | Sky ScFi/HorHD
 4097/2 | 312 | 4420 | Christmas24
@@ -2290,12 +2290,12 @@
 4097/3 | 301 | 4021 | SkyPremiereHD
 4097/3 | 302 | 4020 | Sky Christmas HD
 4097/3 | 303 | 4033 | SkyAnimationHD
-4097/3 | 304 | 4018 | Sky Family HD
+4097/3 | 304 | 4018 | SkyShaunHD
 4097/3 | 305 | 1190 | Disney+CineHD
-4097/3 | 306 | 4014 | Sky Action HD
+4097/3 | 306 | 4014 | IndianaJonesHD
 4097/3 | 307 | 4015 | Favourites HD
 4097/3 | 308 | 4019 | Sky Comedy HD
-4097/3 | 309 | 4062 | Sky Thriller HD
+4097/3 | 309 | 4062 | Sky M:I HD
 4097/3 | 310 | 4016 | SkyHallmark+HD
 4097/3 | 311 | 4017 | Sky ScFi/HorHD
 4097/3 | 312 | 4420 | Christmas24
@@ -2658,12 +2658,12 @@
 4097/4 | 301 | 4021 | SkyPremiereHD
 4097/4 | 302 | 4020 | Sky Christmas HD
 4097/4 | 303 | 4033 | SkyAnimationHD
-4097/4 | 304 | 4018 | Sky Family HD
+4097/4 | 304 | 4018 | SkyShaunHD
 4097/4 | 305 | 1190 | Disney+CineHD
-4097/4 | 306 | 4014 | Sky Action HD
+4097/4 | 306 | 4014 | IndianaJonesHD
 4097/4 | 307 | 4015 | Favourites HD
 4097/4 | 308 | 4019 | Sky Comedy HD
-4097/4 | 309 | 4062 | Sky Thriller HD
+4097/4 | 309 | 4062 | Sky M:I HD
 4097/4 | 310 | 4016 | SkyHallmark+HD
 4097/4 | 311 | 4017 | Sky ScFi/HorHD
 4097/4 | 312 | 4420 | Christmas24
@@ -3026,12 +3026,12 @@
 4101/1 | 301 | 4021 | SkyPremiereHD
 4101/1 | 302 | 4020 | Sky Christmas HD
 4101/1 | 303 | 4033 | SkyAnimationHD
-4101/1 | 304 | 4018 | Sky Family HD
+4101/1 | 304 | 4018 | SkyShaunHD
 4101/1 | 305 | 1190 | Disney+CineHD
-4101/1 | 306 | 4014 | Sky Action HD
+4101/1 | 306 | 4014 | IndianaJonesHD
 4101/1 | 307 | 4015 | Favourites HD
 4101/1 | 308 | 4019 | Sky Comedy HD
-4101/1 | 309 | 4062 | Sky Thriller HD
+4101/1 | 309 | 4062 | Sky M:I HD
 4101/1 | 310 | 4016 | SkyHallmark+HD
 4101/1 | 311 | 4017 | Sky ScFi/HorHD
 4101/1 | 312 | 4420 | Christmas24
@@ -3394,12 +3394,12 @@
 4101/2 | 301 | 4021 | SkyPremiereHD
 4101/2 | 302 | 4020 | Sky Christmas HD
 4101/2 | 303 | 4033 | SkyAnimationHD
-4101/2 | 304 | 4018 | Sky Family HD
+4101/2 | 304 | 4018 | SkyShaunHD
 4101/2 | 305 | 1190 | Disney+CineHD
-4101/2 | 306 | 4014 | Sky Action HD
+4101/2 | 306 | 4014 | IndianaJonesHD
 4101/2 | 307 | 4015 | Favourites HD
 4101/2 | 308 | 4019 | Sky Comedy HD
-4101/2 | 309 | 4062 | Sky Thriller HD
+4101/2 | 309 | 4062 | Sky M:I HD
 4101/2 | 310 | 4016 | SkyHallmark+HD
 4101/2 | 311 | 4017 | Sky ScFi/HorHD
 4101/2 | 312 | 4420 | Christmas24
@@ -3762,12 +3762,12 @@
 4101/3 | 301 | 4021 | SkyPremiereHD
 4101/3 | 302 | 4020 | Sky Christmas HD
 4101/3 | 303 | 4033 | SkyAnimationHD
-4101/3 | 304 | 4018 | Sky Family HD
+4101/3 | 304 | 4018 | SkyShaunHD
 4101/3 | 305 | 1190 | Disney+CineHD
-4101/3 | 306 | 4014 | Sky Action HD
+4101/3 | 306 | 4014 | IndianaJonesHD
 4101/3 | 307 | 4015 | Favourites HD
 4101/3 | 308 | 4019 | Sky Comedy HD
-4101/3 | 309 | 4062 | Sky Thriller HD
+4101/3 | 309 | 4062 | Sky M:I HD
 4101/3 | 310 | 4016 | SkyHallmark+HD
 4101/3 | 311 | 4017 | Sky ScFi/HorHD
 4101/3 | 312 | 4420 | Christmas24
@@ -4130,12 +4130,12 @@
 4101/4 | 301 | 4021 | SkyPremiereHD
 4101/4 | 302 | 4020 | Sky Christmas HD
 4101/4 | 303 | 4033 | SkyAnimationHD
-4101/4 | 304 | 4018 | Sky Family HD
+4101/4 | 304 | 4018 | SkyShaunHD
 4101/4 | 305 | 1190 | Disney+CineHD
-4101/4 | 306 | 4014 | Sky Action HD
+4101/4 | 306 | 4014 | IndianaJonesHD
 4101/4 | 307 | 4015 | Favourites HD
 4101/4 | 308 | 4019 | Sky Comedy HD
-4101/4 | 309 | 4062 | Sky Thriller HD
+4101/4 | 309 | 4062 | Sky M:I HD
 4101/4 | 310 | 4016 | SkyHallmark+HD
 4101/4 | 311 | 4017 | Sky ScFi/HorHD
 4101/4 | 312 | 4420 | Christmas24
@@ -4498,11 +4498,11 @@
 4105/1 | 301 | 4021 | SkyPremiereHD
 4105/1 | 302 | 4020 | Sky Christmas HD
 4105/1 | 303 | 4033 | SkyAnimationHD
-4105/1 | 304 | 4018 | Sky Family HD
-4105/1 | 306 | 4014 | Sky Action HD
+4105/1 | 304 | 4018 | SkyShaunHD
+4105/1 | 306 | 4014 | IndianaJonesHD
 4105/1 | 307 | 4015 | Favourites HD
 4105/1 | 308 | 4019 | Sky Comedy HD
-4105/1 | 309 | 4062 | Sky Thriller HD
+4105/1 | 309 | 4062 | Sky M:I HD
 4105/1 | 310 | 4016 | SkyHallmark+HD
 4105/1 | 311 | 4017 | Sky ScFi/HorHD
 4105/1 | 312 | 4420 | Christmas24
@@ -4863,11 +4863,11 @@
 4105/2 | 301 | 4021 | SkyPremiereHD
 4105/2 | 302 | 4020 | Sky Christmas HD
 4105/2 | 303 | 4033 | SkyAnimationHD
-4105/2 | 304 | 4018 | Sky Family HD
-4105/2 | 306 | 4014 | Sky Action HD
+4105/2 | 304 | 4018 | SkyShaunHD
+4105/2 | 306 | 4014 | IndianaJonesHD
 4105/2 | 307 | 4015 | Favourites HD
 4105/2 | 308 | 4019 | Sky Comedy HD
-4105/2 | 309 | 4062 | Sky Thriller HD
+4105/2 | 309 | 4062 | Sky M:I HD
 4105/2 | 310 | 4016 | SkyHallmark+HD
 4105/2 | 311 | 4017 | Sky ScFi/HorHD
 4105/2 | 312 | 4420 | Christmas24
@@ -5228,11 +5228,11 @@
 4105/3 | 301 | 4021 | SkyPremiereHD
 4105/3 | 302 | 4020 | Sky Christmas HD
 4105/3 | 303 | 4033 | SkyAnimationHD
-4105/3 | 304 | 4018 | Sky Family HD
-4105/3 | 306 | 4014 | Sky Action HD
+4105/3 | 304 | 4018 | SkyShaunHD
+4105/3 | 306 | 4014 | IndianaJonesHD
 4105/3 | 307 | 4015 | Favourites HD
 4105/3 | 308 | 4019 | Sky Comedy HD
-4105/3 | 309 | 4062 | Sky Thriller HD
+4105/3 | 309 | 4062 | Sky M:I HD
 4105/3 | 310 | 4016 | SkyHallmark+HD
 4105/3 | 311 | 4017 | Sky ScFi/HorHD
 4105/3 | 312 | 4420 | Christmas24
@@ -5593,11 +5593,11 @@
 4105/4 | 301 | 4021 | SkyPremiereHD
 4105/4 | 302 | 4020 | Sky Christmas HD
 4105/4 | 303 | 4033 | SkyAnimationHD
-4105/4 | 304 | 4018 | Sky Family HD
-4105/4 | 306 | 4014 | Sky Action HD
+4105/4 | 304 | 4018 | SkyShaunHD
+4105/4 | 306 | 4014 | IndianaJonesHD
 4105/4 | 307 | 4015 | Favourites HD
 4105/4 | 308 | 4019 | Sky Comedy HD
-4105/4 | 309 | 4062 | Sky Thriller HD
+4105/4 | 309 | 4062 | Sky M:I HD
 4105/4 | 310 | 4016 | SkyHallmark+HD
 4105/4 | 311 | 4017 | Sky ScFi/HorHD
 4105/4 | 312 | 4420 | Christmas24
@@ -5958,12 +5958,12 @@
 4109/1 | 301 | 4021 | SkyPremiereHD
 4109/1 | 302 | 4020 | Sky Christmas HD
 4109/1 | 303 | 4033 | SkyAnimationHD
-4109/1 | 304 | 4018 | Sky Family HD
+4109/1 | 304 | 4018 | SkyShaunHD
 4109/1 | 305 | 1190 | Disney+CineHD
-4109/1 | 306 | 4014 | Sky Action HD
+4109/1 | 306 | 4014 | IndianaJonesHD
 4109/1 | 307 | 4015 | Favourites HD
 4109/1 | 308 | 4019 | Sky Comedy HD
-4109/1 | 309 | 4062 | Sky Thriller HD
+4109/1 | 309 | 4062 | Sky M:I HD
 4109/1 | 310 | 4016 | SkyHallmark+HD
 4109/1 | 311 | 4017 | Sky ScFi/HorHD
 4109/1 | 312 | 4420 | Christmas24
@@ -6502,12 +6502,12 @@
 4109/2 | 301 | 4021 | SkyPremiereHD
 4109/2 | 302 | 4020 | Sky Christmas HD
 4109/2 | 303 | 4033 | SkyAnimationHD
-4109/2 | 304 | 4018 | Sky Family HD
+4109/2 | 304 | 4018 | SkyShaunHD
 4109/2 | 305 | 1190 | Disney+CineHD
-4109/2 | 306 | 4014 | Sky Action HD
+4109/2 | 306 | 4014 | IndianaJonesHD
 4109/2 | 307 | 4015 | Favourites HD
 4109/2 | 308 | 4019 | Sky Comedy HD
-4109/2 | 309 | 4062 | Sky Thriller HD
+4109/2 | 309 | 4062 | Sky M:I HD
 4109/2 | 310 | 4016 | SkyHallmark+HD
 4109/2 | 311 | 4017 | Sky ScFi/HorHD
 4109/2 | 312 | 4420 | Christmas24
@@ -7045,12 +7045,12 @@
 4109/3 | 301 | 4021 | SkyPremiereHD
 4109/3 | 302 | 4020 | Sky Christmas HD
 4109/3 | 303 | 4033 | SkyAnimationHD
-4109/3 | 304 | 4018 | Sky Family HD
+4109/3 | 304 | 4018 | SkyShaunHD
 4109/3 | 305 | 1190 | Disney+CineHD
-4109/3 | 306 | 4014 | Sky Action HD
+4109/3 | 306 | 4014 | IndianaJonesHD
 4109/3 | 307 | 4015 | Favourites HD
 4109/3 | 308 | 4019 | Sky Comedy HD
-4109/3 | 309 | 4062 | Sky Thriller HD
+4109/3 | 309 | 4062 | Sky M:I HD
 4109/3 | 310 | 4016 | SkyHallmark+HD
 4109/3 | 311 | 4017 | Sky ScFi/HorHD
 4109/3 | 312 | 4420 | Christmas24
@@ -7435,12 +7435,12 @@
 4109/4 | 301 | 4021 | SkyPremiereHD
 4109/4 | 302 | 4020 | Sky Christmas HD
 4109/4 | 303 | 4033 | SkyAnimationHD
-4109/4 | 304 | 4018 | Sky Family HD
+4109/4 | 304 | 4018 | SkyShaunHD
 4109/4 | 305 | 1190 | Disney+CineHD
-4109/4 | 306 | 4014 | Sky Action HD
+4109/4 | 306 | 4014 | IndianaJonesHD
 4109/4 | 307 | 4015 | Favourites HD
 4109/4 | 308 | 4019 | Sky Comedy HD
-4109/4 | 309 | 4062 | Sky Thriller HD
+4109/4 | 309 | 4062 | Sky M:I HD
 4109/4 | 310 | 4016 | SkyHallmark+HD
 4109/4 | 311 | 4017 | Sky ScFi/HorHD
 4109/4 | 312 | 4420 | Christmas24
@@ -7943,12 +7943,12 @@
 4110/1 | 301 | 4021 | SkyPremiereHD
 4110/1 | 302 | 4020 | Sky Christmas HD
 4110/1 | 303 | 4033 | SkyAnimationHD
-4110/1 | 304 | 4018 | Sky Family HD
+4110/1 | 304 | 4018 | SkyShaunHD
 4110/1 | 305 | 1190 | Disney+CineHD
-4110/1 | 306 | 4014 | Sky Action HD
+4110/1 | 306 | 4014 | IndianaJonesHD
 4110/1 | 307 | 4015 | Favourites HD
 4110/1 | 308 | 4019 | Sky Comedy HD
-4110/1 | 309 | 4062 | Sky Thriller HD
+4110/1 | 309 | 4062 | Sky M:I HD
 4110/1 | 310 | 4016 | SkyHallmark+HD
 4110/1 | 311 | 4017 | Sky ScFi/HorHD
 4110/1 | 312 | 4420 | Christmas24
@@ -8297,12 +8297,12 @@
 4110/2 | 301 | 4021 | SkyPremiereHD
 4110/2 | 302 | 4020 | Sky Christmas HD
 4110/2 | 303 | 4033 | SkyAnimationHD
-4110/2 | 304 | 4018 | Sky Family HD
+4110/2 | 304 | 4018 | SkyShaunHD
 4110/2 | 305 | 1190 | Disney+CineHD
-4110/2 | 306 | 4014 | Sky Action HD
+4110/2 | 306 | 4014 | IndianaJonesHD
 4110/2 | 307 | 4015 | Favourites HD
 4110/2 | 308 | 4019 | Sky Comedy HD
-4110/2 | 309 | 4062 | Sky Thriller HD
+4110/2 | 309 | 4062 | Sky M:I HD
 4110/2 | 310 | 4016 | SkyHallmark+HD
 4110/2 | 311 | 4017 | Sky ScFi/HorHD
 4110/2 | 312 | 4420 | Christmas24
@@ -8675,12 +8675,12 @@
 4110/3 | 301 | 4021 | SkyPremiereHD
 4110/3 | 302 | 4020 | Sky Christmas HD
 4110/3 | 303 | 4033 | SkyAnimationHD
-4110/3 | 304 | 4018 | Sky Family HD
+4110/3 | 304 | 4018 | SkyShaunHD
 4110/3 | 305 | 1190 | Disney+CineHD
-4110/3 | 306 | 4014 | Sky Action HD
+4110/3 | 306 | 4014 | IndianaJonesHD
 4110/3 | 307 | 4015 | Favourites HD
 4110/3 | 308 | 4019 | Sky Comedy HD
-4110/3 | 309 | 4062 | Sky Thriller HD
+4110/3 | 309 | 4062 | Sky M:I HD
 4110/3 | 310 | 4016 | SkyHallmark+HD
 4110/3 | 311 | 4017 | Sky ScFi/HorHD
 4110/3 | 312 | 4420 | Christmas24
