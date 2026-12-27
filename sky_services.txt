@@ -144,12 +144,12 @@
 301 | 4021 | SkyPremiereHD
 302 | 4020 | Sky Christmas HD
 303 | 4033 | SkyAnimationHD
-304 | 4018 | SkyShaunHD
+304 | 4018 | Sky Family HD
 305 | 1190 | Disney+CineHD
-306 | 4014 | IndianaJonesHD
+306 | 4014 | Sky Action HD
 307 | 4015 | Favourites HD
 308 | 4019 | Sky Comedy HD
-309 | 4062 | Sky M:I HD
+309 | 4062 | Sky Thriller HD
 310 | 4016 | SkyHallmark+HD
 311 | 4017 | Sky ScFi/HorHD
 312 | 4420 | Christmas24
@@ -165,7 +165,7 @@
 322 | 3643 | Great!Christmas
 323 | 3751 | Great! Xmas+1
 324 | 5252 | TalkingPictures
-354 | 4505 | NOW XMAS
+354 | 4505 | Clubland TV
 355 | 3403 | NOW 70s
 356 | 4541 | NOW 80s
 357 | 1103 | NOW 90s & 00s
