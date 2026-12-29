@@ -747,6 +747,7 @@
 3 | GBBD2900001VD | World Poker Tour
 3 | GBBD1100001UI | World War TV
 3 | GB500013LT | Wrestling Legends TV
+3 | GBBB3800005QO | XITE Hits
 3 | GB2000016YM | Your Sports News
 3 | GB1300002DM | Yu-Gi-Oh!
 3 | GBBD1100013BJ | Zee One
