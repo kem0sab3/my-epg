@@ -146,7 +146,7 @@
 303 | 4033 | SkyAnimationHD
 304 | 4018 | Sky Family HD
 305 | 1190 | Disney+CineHD
-306 | 4014 | Sky Action HD
+306 | 4014 | Sky Batman HD
 307 | 4015 | Favourites HD
 308 | 4019 | Sky Comedy HD
 309 | 4062 | Sky Thriller HD
@@ -224,14 +224,14 @@
 602 | 5610 | CN+1
 603 | 5609 | Boomerang
 604 | 4069 | NickelodeonHD
-605 | 1849 | Nicktoons
+605 | 1849 | NickAlvinnn!!!
 606 | 4039 | Nick Jr. HD
 607 | 2078 | CBBC HD
 608 | 2088 | CBeebies HD
 609 | 1147 | Sky Kids HD
 610 | 1371 | Cartoonito
 611 | 5603 | Boomerang+1
-612 | 4340 | Nick Jr. Too
+612 | 4340 | Nick Jr. Peppa
 613 | 1183 | Disney Jr HD
 623 | 3645 | BabyTV
 640 | 5601 | Cartoon Netwrk

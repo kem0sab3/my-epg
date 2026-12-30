@@ -102,7 +102,7 @@
 4096/1 | 303 | 4033 | SkyAnimationHD
 4096/1 | 304 | 4018 | Sky Family HD
 4096/1 | 305 | 1190 | Disney+CineHD
-4096/1 | 306 | 4014 | Sky Action HD
+4096/1 | 306 | 4014 | Sky Batman HD
 4096/1 | 307 | 4015 | Favourites HD
 4096/1 | 308 | 4019 | Sky Comedy HD
 4096/1 | 309 | 4062 | Sky Thriller HD
@@ -180,14 +180,14 @@
 4096/1 | 602 | 5610 | CN+1
 4096/1 | 603 | 5609 | Boomerang
 4096/1 | 604 | 1846 | Nickelodeon
-4096/1 | 605 | 1849 | Nicktoons
+4096/1 | 605 | 1849 | NickAlvinnn!!!
 4096/1 | 606 | 1857 | Nick Jr.
 4096/1 | 607 | 2078 | CBBC HD
 4096/1 | 608 | 2088 | CBeebies HD
 4096/1 | 609 | 1147 | Sky Kids HD
 4096/1 | 610 | 1371 | Cartoonito
 4096/1 | 611 | 5603 | Boomerang+1
-4096/1 | 612 | 4340 | Nick Jr. Too
+4096/1 | 612 | 4340 | Nick Jr. Peppa
 4096/1 | 613 | 1183 | Disney Jr HD
 4096/1 | 623 | 3645 | BabyTV
 4096/1 | 640 | 4077 | Cartoon Net HD
@@ -465,7 +465,7 @@
 4096/2 | 303 | 4033 | SkyAnimationHD
 4096/2 | 304 | 4018 | Sky Family HD
 4096/2 | 305 | 1190 | Disney+CineHD
-4096/2 | 306 | 4014 | Sky Action HD
+4096/2 | 306 | 4014 | Sky Batman HD
 4096/2 | 307 | 4015 | Favourites HD
 4096/2 | 308 | 4019 | Sky Comedy HD
 4096/2 | 309 | 4062 | Sky Thriller HD
@@ -543,14 +543,14 @@
 4096/2 | 602 | 5610 | CN+1
 4096/2 | 603 | 5609 | Boomerang
 4096/2 | 604 | 1846 | Nickelodeon
-4096/2 | 605 | 1849 | Nicktoons
+4096/2 | 605 | 1849 | NickAlvinnn!!!
 4096/2 | 606 | 1857 | Nick Jr.
 4096/2 | 607 | 2078 | CBBC HD
 4096/2 | 608 | 2088 | CBeebies HD
 4096/2 | 609 | 1147 | Sky Kids HD
 4096/2 | 610 | 1371 | Cartoonito
 4096/2 | 611 | 5603 | Boomerang+1
-4096/2 | 612 | 4340 | Nick Jr. Too
+4096/2 | 612 | 4340 | Nick Jr. Peppa
 4096/2 | 613 | 1183 | Disney Jr HD
 4096/2 | 623 | 3645 | BabyTV
 4096/2 | 640 | 4077 | Cartoon Net HD
@@ -828,7 +828,7 @@
 4096/3 | 303 | 4033 | SkyAnimationHD
 4096/3 | 304 | 4018 | Sky Family HD
 4096/3 | 305 | 1190 | Disney+CineHD
-4096/3 | 306 | 4014 | Sky Action HD
+4096/3 | 306 | 4014 | Sky Batman HD
 4096/3 | 307 | 4015 | Favourites HD
 4096/3 | 308 | 4019 | Sky Comedy HD
 4096/3 | 309 | 4062 | Sky Thriller HD
@@ -906,14 +906,14 @@
 4096/3 | 602 | 5610 | CN+1
 4096/3 | 603 | 5609 | Boomerang
 4096/3 | 604 | 1846 | Nickelodeon
-4096/3 | 605 | 1849 | Nicktoons
+4096/3 | 605 | 1849 | NickAlvinnn!!!
 4096/3 | 606 | 1857 | Nick Jr.
 4096/3 | 607 | 2078 | CBBC HD
 4096/3 | 608 | 2088 | CBeebies HD
 4096/3 | 609 | 1147 | Sky Kids HD
 4096/3 | 610 | 1371 | Cartoonito
 4096/3 | 611 | 5603 | Boomerang+1
-4096/3 | 612 | 4340 | Nick Jr. Too
+4096/3 | 612 | 4340 | Nick Jr. Peppa
 4096/3 | 613 | 1183 | Disney Jr HD
 4096/3 | 623 | 3645 | BabyTV
 4096/3 | 640 | 4077 | Cartoon Net HD
@@ -1191,7 +1191,7 @@
 4096/4 | 303 | 4033 | SkyAnimationHD
 4096/4 | 304 | 4018 | Sky Family HD
 4096/4 | 305 | 1190 | Disney+CineHD
-4096/4 | 306 | 4014 | Sky Action HD
+4096/4 | 306 | 4014 | Sky Batman HD
 4096/4 | 307 | 4015 | Favourites HD
 4096/4 | 308 | 4019 | Sky Comedy HD
 4096/4 | 309 | 4062 | Sky Thriller HD
@@ -1269,14 +1269,14 @@
 4096/4 | 602 | 5610 | CN+1
 4096/4 | 603 | 5609 | Boomerang
 4096/4 | 604 | 1846 | Nickelodeon
-4096/4 | 605 | 1849 | Nicktoons
+4096/4 | 605 | 1849 | NickAlvinnn!!!
 4096/4 | 606 | 1857 | Nick Jr.
 4096/4 | 607 | 2078 | CBBC HD
 4096/4 | 608 | 2088 | CBeebies HD
 4096/4 | 609 | 1147 | Sky Kids HD
 4096/4 | 610 | 1371 | Cartoonito
 4096/4 | 611 | 5603 | Boomerang+1
-4096/4 | 612 | 4340 | Nick Jr. Too
+4096/4 | 612 | 4340 | Nick Jr. Peppa
 4096/4 | 613 | 1183 | Disney Jr HD
 4096/4 | 623 | 3645 | BabyTV
 4096/4 | 640 | 4077 | Cartoon Net HD
@@ -1556,7 +1556,7 @@
 4097/1 | 303 | 4033 | SkyAnimationHD
 4097/1 | 304 | 4018 | Sky Family HD
 4097/1 | 305 | 1190 | Disney+CineHD
-4097/1 | 306 | 4014 | Sky Action HD
+4097/1 | 306 | 4014 | Sky Batman HD
 4097/1 | 307 | 4015 | Favourites HD
 4097/1 | 308 | 4019 | Sky Comedy HD
 4097/1 | 309 | 4062 | Sky Thriller HD
@@ -1634,14 +1634,14 @@
 4097/1 | 602 | 5610 | CN+1
 4097/1 | 603 | 5609 | Boomerang
 4097/1 | 604 | 1846 | Nickelodeon
-4097/1 | 605 | 1849 | Nicktoons
+4097/1 | 605 | 1849 | NickAlvinnn!!!
 4097/1 | 606 | 1857 | Nick Jr.
 4097/1 | 607 | 2078 | CBBC HD
 4097/1 | 608 | 2088 | CBeebies HD
 4097/1 | 609 | 1147 | Sky Kids HD
 4097/1 | 610 | 1371 | Cartoonito
 4097/1 | 611 | 5603 | Boomerang+1
-4097/1 | 612 | 4340 | Nick Jr. Too
+4097/1 | 612 | 4340 | Nick Jr. Peppa
 4097/1 | 613 | 1183 | Disney Jr HD
 4097/1 | 623 | 3645 | BabyTV
 4097/1 | 640 | 4077 | Cartoon Net HD
@@ -1924,7 +1924,7 @@
 4097/2 | 303 | 4033 | SkyAnimationHD
 4097/2 | 304 | 4018 | Sky Family HD
 4097/2 | 305 | 1190 | Disney+CineHD
-4097/2 | 306 | 4014 | Sky Action HD
+4097/2 | 306 | 4014 | Sky Batman HD
 4097/2 | 307 | 4015 | Favourites HD
 4097/2 | 308 | 4019 | Sky Comedy HD
 4097/2 | 309 | 4062 | Sky Thriller HD
@@ -2002,14 +2002,14 @@
 4097/2 | 602 | 5610 | CN+1
 4097/2 | 603 | 5609 | Boomerang
 4097/2 | 604 | 1846 | Nickelodeon
-4097/2 | 605 | 1849 | Nicktoons
+4097/2 | 605 | 1849 | NickAlvinnn!!!
 4097/2 | 606 | 1857 | Nick Jr.
 4097/2 | 607 | 2078 | CBBC HD
 4097/2 | 608 | 2088 | CBeebies HD
 4097/2 | 609 | 1147 | Sky Kids HD
 4097/2 | 610 | 1371 | Cartoonito
 4097/2 | 611 | 5603 | Boomerang+1
-4097/2 | 612 | 4340 | Nick Jr. Too
+4097/2 | 612 | 4340 | Nick Jr. Peppa
 4097/2 | 613 | 1183 | Disney Jr HD
 4097/2 | 623 | 3645 | BabyTV
 4097/2 | 640 | 4077 | Cartoon Net HD
@@ -2292,7 +2292,7 @@
 4097/3 | 303 | 4033 | SkyAnimationHD
 4097/3 | 304 | 4018 | Sky Family HD
 4097/3 | 305 | 1190 | Disney+CineHD
-4097/3 | 306 | 4014 | Sky Action HD
+4097/3 | 306 | 4014 | Sky Batman HD
 4097/3 | 307 | 4015 | Favourites HD
 4097/3 | 308 | 4019 | Sky Comedy HD
 4097/3 | 309 | 4062 | Sky Thriller HD
@@ -2370,14 +2370,14 @@
 4097/3 | 602 | 5610 | CN+1
 4097/3 | 603 | 5609 | Boomerang
 4097/3 | 604 | 1846 | Nickelodeon
-4097/3 | 605 | 1849 | Nicktoons
+4097/3 | 605 | 1849 | NickAlvinnn!!!
 4097/3 | 606 | 1857 | Nick Jr.
 4097/3 | 607 | 2078 | CBBC HD
 4097/3 | 608 | 2088 | CBeebies HD
 4097/3 | 609 | 1147 | Sky Kids HD
 4097/3 | 610 | 1371 | Cartoonito
 4097/3 | 611 | 5603 | Boomerang+1
-4097/3 | 612 | 4340 | Nick Jr. Too
+4097/3 | 612 | 4340 | Nick Jr. Peppa
 4097/3 | 613 | 1183 | Disney Jr HD
 4097/3 | 623 | 3645 | BabyTV
 4097/3 | 640 | 4077 | Cartoon Net HD
@@ -2660,7 +2660,7 @@
 4097/4 | 303 | 4033 | SkyAnimationHD
 4097/4 | 304 | 4018 | Sky Family HD
 4097/4 | 305 | 1190 | Disney+CineHD
-4097/4 | 306 | 4014 | Sky Action HD
+4097/4 | 306 | 4014 | Sky Batman HD
 4097/4 | 307 | 4015 | Favourites HD
 4097/4 | 308 | 4019 | Sky Comedy HD
 4097/4 | 309 | 4062 | Sky Thriller HD
@@ -2738,14 +2738,14 @@
 4097/4 | 602 | 5610 | CN+1
 4097/4 | 603 | 5609 | Boomerang
 4097/4 | 604 | 1846 | Nickelodeon
-4097/4 | 605 | 1849 | Nicktoons
+4097/4 | 605 | 1849 | NickAlvinnn!!!
 4097/4 | 606 | 1857 | Nick Jr.
 4097/4 | 607 | 2078 | CBBC HD
 4097/4 | 608 | 2088 | CBeebies HD
 4097/4 | 609 | 1147 | Sky Kids HD
 4097/4 | 610 | 1371 | Cartoonito
 4097/4 | 611 | 5603 | Boomerang+1
-4097/4 | 612 | 4340 | Nick Jr. Too
+4097/4 | 612 | 4340 | Nick Jr. Peppa
 4097/4 | 613 | 1183 | Disney Jr HD
 4097/4 | 623 | 3645 | BabyTV
 4097/4 | 640 | 4077 | Cartoon Net HD
@@ -3028,7 +3028,7 @@
 4101/1 | 303 | 4033 | SkyAnimationHD
 4101/1 | 304 | 4018 | Sky Family HD
 4101/1 | 305 | 1190 | Disney+CineHD
-4101/1 | 306 | 4014 | Sky Action HD
+4101/1 | 306 | 4014 | Sky Batman HD
 4101/1 | 307 | 4015 | Favourites HD
 4101/1 | 308 | 4019 | Sky Comedy HD
 4101/1 | 309 | 4062 | Sky Thriller HD
@@ -3106,14 +3106,14 @@
 4101/1 | 602 | 5610 | CN+1
 4101/1 | 603 | 5609 | Boomerang
 4101/1 | 604 | 4069 | NickelodeonHD
-4101/1 | 605 | 1849 | Nicktoons
+4101/1 | 605 | 1849 | NickAlvinnn!!!
 4101/1 | 606 | 4039 | Nick Jr. HD
 4101/1 | 607 | 2078 | CBBC HD
 4101/1 | 608 | 2088 | CBeebies HD
 4101/1 | 609 | 1147 | Sky Kids HD
 4101/1 | 610 | 1371 | Cartoonito
 4101/1 | 611 | 5603 | Boomerang+1
-4101/1 | 612 | 4340 | Nick Jr. Too
+4101/1 | 612 | 4340 | Nick Jr. Peppa
 4101/1 | 613 | 1183 | Disney Jr HD
 4101/1 | 623 | 3645 | BabyTV
 4101/1 | 640 | 5601 | Cartoon Netwrk
@@ -3396,7 +3396,7 @@
 4101/2 | 303 | 4033 | SkyAnimationHD
 4101/2 | 304 | 4018 | Sky Family HD
 4101/2 | 305 | 1190 | Disney+CineHD
-4101/2 | 306 | 4014 | Sky Action HD
+4101/2 | 306 | 4014 | Sky Batman HD
 4101/2 | 307 | 4015 | Favourites HD
 4101/2 | 308 | 4019 | Sky Comedy HD
 4101/2 | 309 | 4062 | Sky Thriller HD
@@ -3474,14 +3474,14 @@
 4101/2 | 602 | 5610 | CN+1
 4101/2 | 603 | 5609 | Boomerang
 4101/2 | 604 | 4069 | NickelodeonHD
-4101/2 | 605 | 1849 | Nicktoons
+4101/2 | 605 | 1849 | NickAlvinnn!!!
 4101/2 | 606 | 4039 | Nick Jr. HD
 4101/2 | 607 | 2078 | CBBC HD
 4101/2 | 608 | 2088 | CBeebies HD
 4101/2 | 609 | 1147 | Sky Kids HD
 4101/2 | 610 | 1371 | Cartoonito
 4101/2 | 611 | 5603 | Boomerang+1
-4101/2 | 612 | 4340 | Nick Jr. Too
+4101/2 | 612 | 4340 | Nick Jr. Peppa
 4101/2 | 613 | 1183 | Disney Jr HD
 4101/2 | 623 | 3645 | BabyTV
 4101/2 | 640 | 5601 | Cartoon Netwrk
@@ -3764,7 +3764,7 @@
 4101/3 | 303 | 4033 | SkyAnimationHD
 4101/3 | 304 | 4018 | Sky Family HD
 4101/3 | 305 | 1190 | Disney+CineHD
-4101/3 | 306 | 4014 | Sky Action HD
+4101/3 | 306 | 4014 | Sky Batman HD
 4101/3 | 307 | 4015 | Favourites HD
 4101/3 | 308 | 4019 | Sky Comedy HD
 4101/3 | 309 | 4062 | Sky Thriller HD
@@ -3842,14 +3842,14 @@
 4101/3 | 602 | 5610 | CN+1
 4101/3 | 603 | 5609 | Boomerang
 4101/3 | 604 | 4069 | NickelodeonHD
-4101/3 | 605 | 1849 | Nicktoons
+4101/3 | 605 | 1849 | NickAlvinnn!!!
 4101/3 | 606 | 4039 | Nick Jr. HD
 4101/3 | 607 | 2078 | CBBC HD
 4101/3 | 608 | 2088 | CBeebies HD
 4101/3 | 609 | 1147 | Sky Kids HD
 4101/3 | 610 | 1371 | Cartoonito
 4101/3 | 611 | 5603 | Boomerang+1
-4101/3 | 612 | 4340 | Nick Jr. Too
+4101/3 | 612 | 4340 | Nick Jr. Peppa
 4101/3 | 613 | 1183 | Disney Jr HD
 4101/3 | 623 | 3645 | BabyTV
 4101/3 | 640 | 5601 | Cartoon Netwrk
@@ -4132,7 +4132,7 @@
 4101/4 | 303 | 4033 | SkyAnimationHD
 4101/4 | 304 | 4018 | Sky Family HD
 4101/4 | 305 | 1190 | Disney+CineHD
-4101/4 | 306 | 4014 | Sky Action HD
+4101/4 | 306 | 4014 | Sky Batman HD
 4101/4 | 307 | 4015 | Favourites HD
 4101/4 | 308 | 4019 | Sky Comedy HD
 4101/4 | 309 | 4062 | Sky Thriller HD
@@ -4210,14 +4210,14 @@
 4101/4 | 602 | 5610 | CN+1
 4101/4 | 603 | 5609 | Boomerang
 4101/4 | 604 | 4069 | NickelodeonHD
-4101/4 | 605 | 1849 | Nicktoons
+4101/4 | 605 | 1849 | NickAlvinnn!!!
 4101/4 | 606 | 4039 | Nick Jr. HD
 4101/4 | 607 | 2078 | CBBC HD
 4101/4 | 608 | 2088 | CBeebies HD
 4101/4 | 609 | 1147 | Sky Kids HD
 4101/4 | 610 | 1371 | Cartoonito
 4101/4 | 611 | 5603 | Boomerang+1
-4101/4 | 612 | 4340 | Nick Jr. Too
+4101/4 | 612 | 4340 | Nick Jr. Peppa
 4101/4 | 613 | 1183 | Disney Jr HD
 4101/4 | 623 | 3645 | BabyTV
 4101/4 | 640 | 5601 | Cartoon Netwrk
@@ -4499,7 +4499,7 @@
 4105/1 | 302 | 4020 | Sky Christmas HD
 4105/1 | 303 | 4033 | SkyAnimationHD
 4105/1 | 304 | 4018 | Sky Family HD
-4105/1 | 306 | 4014 | Sky Action HD
+4105/1 | 306 | 4014 | Sky Batman HD
 4105/1 | 307 | 4015 | Favourites HD
 4105/1 | 308 | 4019 | Sky Comedy HD
 4105/1 | 309 | 4062 | Sky Thriller HD
@@ -4577,14 +4577,14 @@
 4105/1 | 602 | 5610 | CN+1
 4105/1 | 603 | 5609 | Boomerang
 4105/1 | 604 | 1846 | Nickelodeon
-4105/1 | 605 | 1849 | Nicktoons
+4105/1 | 605 | 1849 | NickAlvinnn!!!
 4105/1 | 606 | 1857 | Nick Jr.
 4105/1 | 607 | 2078 | CBBC HD
 4105/1 | 608 | 2088 | CBeebies HD
 4105/1 | 609 | 1147 | Sky Kids HD
 4105/1 | 610 | 1371 | Cartoonito
 4105/1 | 611 | 5603 | Boomerang+1
-4105/1 | 612 | 4340 | Nick Jr. Too
+4105/1 | 612 | 4340 | Nick Jr. Peppa
 4105/1 | 613 | 1183 | Disney Jr HD
 4105/1 | 623 | 3645 | BabyTV
 4105/1 | 640 | 4077 | Cartoon Net HD
@@ -4864,7 +4864,7 @@
 4105/2 | 302 | 4020 | Sky Christmas HD
 4105/2 | 303 | 4033 | SkyAnimationHD
 4105/2 | 304 | 4018 | Sky Family HD
-4105/2 | 306 | 4014 | Sky Action HD
+4105/2 | 306 | 4014 | Sky Batman HD
 4105/2 | 307 | 4015 | Favourites HD
 4105/2 | 308 | 4019 | Sky Comedy HD
 4105/2 | 309 | 4062 | Sky Thriller HD
@@ -4942,14 +4942,14 @@
 4105/2 | 602 | 5610 | CN+1
 4105/2 | 603 | 5609 | Boomerang
 4105/2 | 604 | 1846 | Nickelodeon
-4105/2 | 605 | 1849 | Nicktoons
+4105/2 | 605 | 1849 | NickAlvinnn!!!
 4105/2 | 606 | 1857 | Nick Jr.
 4105/2 | 607 | 2078 | CBBC HD
 4105/2 | 608 | 2088 | CBeebies HD
 4105/2 | 609 | 1147 | Sky Kids HD
 4105/2 | 610 | 1371 | Cartoonito
 4105/2 | 611 | 5603 | Boomerang+1
-4105/2 | 612 | 4340 | Nick Jr. Too
+4105/2 | 612 | 4340 | Nick Jr. Peppa
 4105/2 | 613 | 1183 | Disney Jr HD
 4105/2 | 623 | 3645 | BabyTV
 4105/2 | 640 | 4077 | Cartoon Net HD
@@ -5229,7 +5229,7 @@
 4105/3 | 302 | 4020 | Sky Christmas HD
 4105/3 | 303 | 4033 | SkyAnimationHD
 4105/3 | 304 | 4018 | Sky Family HD
-4105/3 | 306 | 4014 | Sky Action HD
+4105/3 | 306 | 4014 | Sky Batman HD
 4105/3 | 307 | 4015 | Favourites HD
 4105/3 | 308 | 4019 | Sky Comedy HD
 4105/3 | 309 | 4062 | Sky Thriller HD
@@ -5307,14 +5307,14 @@
 4105/3 | 602 | 5610 | CN+1
 4105/3 | 603 | 5609 | Boomerang
 4105/3 | 604 | 1846 | Nickelodeon
-4105/3 | 605 | 1849 | Nicktoons
+4105/3 | 605 | 1849 | NickAlvinnn!!!
 4105/3 | 606 | 1857 | Nick Jr.
 4105/3 | 607 | 2078 | CBBC HD
 4105/3 | 608 | 2088 | CBeebies HD
 4105/3 | 609 | 1147 | Sky Kids HD
 4105/3 | 610 | 1371 | Cartoonito
 4105/3 | 611 | 5603 | Boomerang+1
-4105/3 | 612 | 4340 | Nick Jr. Too
+4105/3 | 612 | 4340 | Nick Jr. Peppa
 4105/3 | 613 | 1183 | Disney Jr HD
 4105/3 | 623 | 3645 | BabyTV
 4105/3 | 640 | 4077 | Cartoon Net HD
@@ -5594,7 +5594,7 @@
 4105/4 | 302 | 4020 | Sky Christmas HD
 4105/4 | 303 | 4033 | SkyAnimationHD
 4105/4 | 304 | 4018 | Sky Family HD
-4105/4 | 306 | 4014 | Sky Action HD
+4105/4 | 306 | 4014 | Sky Batman HD
 4105/4 | 307 | 4015 | Favourites HD
 4105/4 | 308 | 4019 | Sky Comedy HD
 4105/4 | 309 | 4062 | Sky Thriller HD
@@ -5672,14 +5672,14 @@
 4105/4 | 602 | 5610 | CN+1
 4105/4 | 603 | 5609 | Boomerang
 4105/4 | 604 | 1846 | Nickelodeon
-4105/4 | 605 | 1849 | Nicktoons
+4105/4 | 605 | 1849 | NickAlvinnn!!!
 4105/4 | 606 | 1857 | Nick Jr.
 4105/4 | 607 | 2078 | CBBC HD
 4105/4 | 608 | 2088 | CBeebies HD
 4105/4 | 609 | 1147 | Sky Kids HD
 4105/4 | 610 | 1371 | Cartoonito
 4105/4 | 611 | 5603 | Boomerang+1
-4105/4 | 612 | 4340 | Nick Jr. Too
+4105/4 | 612 | 4340 | Nick Jr. Peppa
 4105/4 | 613 | 1183 | Disney Jr HD
 4105/4 | 623 | 3645 | BabyTV
 4105/4 | 640 | 4077 | Cartoon Net HD
@@ -5960,7 +5960,7 @@
 4109/1 | 303 | 4033 | SkyAnimationHD
 4109/1 | 304 | 4018 | Sky Family HD
 4109/1 | 305 | 1190 | Disney+CineHD
-4109/1 | 306 | 4014 | Sky Action HD
+4109/1 | 306 | 4014 | Sky Batman HD
 4109/1 | 307 | 4015 | Favourites HD
 4109/1 | 308 | 4019 | Sky Comedy HD
 4109/1 | 309 | 4062 | Sky Thriller HD
@@ -6039,14 +6039,14 @@
 4109/1 | 602 | 5610 | CN+1
 4109/1 | 603 | 5609 | Boomerang
 4109/1 | 604 | 4069 | NickelodeonHD
-4109/1 | 605 | 1849 | Nicktoons
+4109/1 | 605 | 1849 | NickAlvinnn!!!
 4109/1 | 606 | 4039 | Nick Jr. HD
 4109/1 | 607 | 2078 | CBBC HD
 4109/1 | 608 | 2088 | CBeebies HD
 4109/1 | 609 | 1147 | Sky Kids HD
 4109/1 | 610 | 1371 | Cartoonito
 4109/1 | 611 | 5603 | Boomerang+1
-4109/1 | 612 | 4340 | Nick Jr. Too
+4109/1 | 612 | 4340 | Nick Jr. Peppa
 4109/1 | 613 | 1183 | Disney Jr HD
 4109/1 | 616 | 1256 | RTÉ KIDSjr
 4109/1 | 623 | 3645 | BabyTV
@@ -6265,7 +6265,7 @@
 4109/1 | 1122 | 2418 | ID
 4109/1 | 1123 | 2324 | Really
 4109/1 | 1124 | 1861 | Cúla4 HD
-4109/1 | 1126 | 5192 | Nick Jr. Too
+4109/1 | 1126 | 5192 | Nick Jr. Peppa
 4109/1 | 1127 | 2817 | Virgin Three
 4109/1 | 1129 | 2203 | Challenge
 4109/1 | 1130 | 1025 | Virgin One+1
@@ -6504,7 +6504,7 @@
 4109/2 | 303 | 4033 | SkyAnimationHD
 4109/2 | 304 | 4018 | Sky Family HD
 4109/2 | 305 | 1190 | Disney+CineHD
-4109/2 | 306 | 4014 | Sky Action HD
+4109/2 | 306 | 4014 | Sky Batman HD
 4109/2 | 307 | 4015 | Favourites HD
 4109/2 | 308 | 4019 | Sky Comedy HD
 4109/2 | 309 | 4062 | Sky Thriller HD
@@ -6583,14 +6583,14 @@
 4109/2 | 602 | 5610 | CN+1
 4109/2 | 603 | 5609 | Boomerang
 4109/2 | 604 | 4069 | NickelodeonHD
-4109/2 | 605 | 1849 | Nicktoons
+4109/2 | 605 | 1849 | NickAlvinnn!!!
 4109/2 | 606 | 4039 | Nick Jr. HD
 4109/2 | 607 | 2078 | CBBC HD
 4109/2 | 608 | 2088 | CBeebies HD
 4109/2 | 609 | 1147 | Sky Kids HD
 4109/2 | 610 | 1371 | Cartoonito
 4109/2 | 611 | 5603 | Boomerang+1
-4109/2 | 612 | 4340 | Nick Jr. Too
+4109/2 | 612 | 4340 | Nick Jr. Peppa
 4109/2 | 613 | 1183 | Disney Jr HD
 4109/2 | 616 | 1256 | RTÉ KIDSjr
 4109/2 | 623 | 3645 | BabyTV
@@ -6807,7 +6807,7 @@
 4109/2 | 1122 | 2418 | ID
 4109/2 | 1123 | 2324 | Really
 4109/2 | 1124 | 1861 | Cúla4 HD
-4109/2 | 1126 | 5192 | Nick Jr. Too
+4109/2 | 1126 | 5192 | Nick Jr. Peppa
 4109/2 | 1127 | 2817 | Virgin Three
 4109/2 | 1129 | 2203 | Challenge
 4109/2 | 1130 | 1025 | Virgin One+1
@@ -7047,7 +7047,7 @@
 4109/3 | 303 | 4033 | SkyAnimationHD
 4109/3 | 304 | 4018 | Sky Family HD
 4109/3 | 305 | 1190 | Disney+CineHD
-4109/3 | 306 | 4014 | Sky Action HD
+4109/3 | 306 | 4014 | Sky Batman HD
 4109/3 | 307 | 4015 | Favourites HD
 4109/3 | 308 | 4019 | Sky Comedy HD
 4109/3 | 309 | 4062 | Sky Thriller HD
@@ -7125,14 +7125,14 @@
 4109/3 | 602 | 5610 | CN+1
 4109/3 | 603 | 5609 | Boomerang
 4109/3 | 604 | 4069 | NickelodeonHD
-4109/3 | 605 | 1849 | Nicktoons
+4109/3 | 605 | 1849 | NickAlvinnn!!!
 4109/3 | 606 | 4039 | Nick Jr. HD
 4109/3 | 607 | 2078 | CBBC HD
 4109/3 | 608 | 2088 | CBeebies HD
 4109/3 | 609 | 1147 | Sky Kids HD
 4109/3 | 610 | 1371 | Cartoonito
 4109/3 | 611 | 5603 | Boomerang+1
-4109/3 | 612 | 4340 | Nick Jr. Too
+4109/3 | 612 | 4340 | Nick Jr. Peppa
 4109/3 | 613 | 1183 | Disney Jr HD
 4109/3 | 623 | 3645 | BabyTV
 4109/3 | 640 | 5601 | Cartoon Netwrk
@@ -7437,7 +7437,7 @@
 4109/4 | 303 | 4033 | SkyAnimationHD
 4109/4 | 304 | 4018 | Sky Family HD
 4109/4 | 305 | 1190 | Disney+CineHD
-4109/4 | 306 | 4014 | Sky Action HD
+4109/4 | 306 | 4014 | Sky Batman HD
 4109/4 | 307 | 4015 | Favourites HD
 4109/4 | 308 | 4019 | Sky Comedy HD
 4109/4 | 309 | 4062 | Sky Thriller HD
@@ -7515,14 +7515,14 @@
 4109/4 | 602 | 5610 | CN+1
 4109/4 | 603 | 5609 | Boomerang
 4109/4 | 604 | 4069 | NickelodeonHD
-4109/4 | 605 | 1849 | Nicktoons
+4109/4 | 605 | 1849 | NickAlvinnn!!!
 4109/4 | 606 | 4039 | Nick Jr. HD
 4109/4 | 607 | 2078 | CBBC HD
 4109/4 | 608 | 2088 | CBeebies HD
 4109/4 | 609 | 1147 | Sky Kids HD
 4109/4 | 610 | 1371 | Cartoonito
 4109/4 | 611 | 5603 | Boomerang+1
-4109/4 | 612 | 4340 | Nick Jr. Too
+4109/4 | 612 | 4340 | Nick Jr. Peppa
 4109/4 | 613 | 1183 | Disney Jr HD
 4109/4 | 616 | 1256 | RTÉ KIDSjr
 4109/4 | 623 | 3645 | BabyTV
@@ -7723,7 +7723,7 @@
 4109/4 | 1122 | 2418 | ID
 4109/4 | 1123 | 2324 | Really
 4109/4 | 1124 | 1861 | Cúla4 HD
-4109/4 | 1126 | 5192 | Nick Jr. Too
+4109/4 | 1126 | 5192 | Nick Jr. Peppa
 4109/4 | 1127 | 2817 | Virgin Three
 4109/4 | 1129 | 2203 | Challenge
 4109/4 | 1130 | 1025 | Virgin One+1
@@ -7945,7 +7945,7 @@
 4110/1 | 303 | 4033 | SkyAnimationHD
 4110/1 | 304 | 4018 | Sky Family HD
 4110/1 | 305 | 1190 | Disney+CineHD
-4110/1 | 306 | 4014 | Sky Action HD
+4110/1 | 306 | 4014 | Sky Batman HD
 4110/1 | 307 | 4015 | Favourites HD
 4110/1 | 308 | 4019 | Sky Comedy HD
 4110/1 | 309 | 4062 | Sky Thriller HD
@@ -8020,14 +8020,14 @@
 4110/1 | 602 | 5610 | CN+1
 4110/1 | 603 | 5609 | Boomerang
 4110/1 | 604 | 1846 | Nickelodeon
-4110/1 | 605 | 1849 | Nicktoons
+4110/1 | 605 | 1849 | NickAlvinnn!!!
 4110/1 | 606 | 1857 | Nick Jr.
 4110/1 | 607 | 2078 | CBBC HD
 4110/1 | 608 | 2088 | CBeebies HD
 4110/1 | 609 | 1147 | Sky Kids HD
 4110/1 | 610 | 1371 | Cartoonito
 4110/1 | 611 | 5603 | Boomerang+1
-4110/1 | 612 | 4340 | Nick Jr. Too
+4110/1 | 612 | 4340 | Nick Jr. Peppa
 4110/1 | 613 | 1183 | Disney Jr HD
 4110/1 | 621 | 1861 | Cúla4 HD
 4110/1 | 623 | 3645 | BabyTV
@@ -8299,7 +8299,7 @@
 4110/2 | 303 | 4033 | SkyAnimationHD
 4110/2 | 304 | 4018 | Sky Family HD
 4110/2 | 305 | 1190 | Disney+CineHD
-4110/2 | 306 | 4014 | Sky Action HD
+4110/2 | 306 | 4014 | Sky Batman HD
 4110/2 | 307 | 4015 | Favourites HD
 4110/2 | 308 | 4019 | Sky Comedy HD
 4110/2 | 309 | 4062 | Sky Thriller HD
@@ -8374,14 +8374,14 @@
 4110/2 | 602 | 5610 | CN+1
 4110/2 | 603 | 5609 | Boomerang
 4110/2 | 604 | 1846 | Nickelodeon
-4110/2 | 605 | 1849 | Nicktoons
+4110/2 | 605 | 1849 | NickAlvinnn!!!
 4110/2 | 606 | 1857 | Nick Jr.
 4110/2 | 607 | 2078 | CBBC HD
 4110/2 | 608 | 2088 | CBeebies HD
 4110/2 | 609 | 1147 | Sky Kids HD
 4110/2 | 610 | 1371 | Cartoonito
 4110/2 | 611 | 5603 | Boomerang+1
-4110/2 | 612 | 4340 | Nick Jr. Too
+4110/2 | 612 | 4340 | Nick Jr. Peppa
 4110/2 | 613 | 1183 | Disney Jr HD
 4110/2 | 621 | 1861 | Cúla4 HD
 4110/2 | 623 | 3645 | BabyTV
@@ -8677,7 +8677,7 @@
 4110/3 | 303 | 4033 | SkyAnimationHD
 4110/3 | 304 | 4018 | Sky Family HD
 4110/3 | 305 | 1190 | Disney+CineHD
-4110/3 | 306 | 4014 | Sky Action HD
+4110/3 | 306 | 4014 | Sky Batman HD
 4110/3 | 307 | 4015 | Favourites HD
 4110/3 | 308 | 4019 | Sky Comedy HD
 4110/3 | 309 | 4062 | Sky Thriller HD
@@ -8752,14 +8752,14 @@
 4110/3 | 602 | 5610 | CN+1
 4110/3 | 603 | 5609 | Boomerang
 4110/3 | 604 | 1846 | Nickelodeon
-4110/3 | 605 | 1849 | Nicktoons
+4110/3 | 605 | 1849 | NickAlvinnn!!!
 4110/3 | 606 | 1857 | Nick Jr.
 4110/3 | 607 | 2078 | CBBC HD
 4110/3 | 608 | 2088 | CBeebies HD
 4110/3 | 609 | 1147 | Sky Kids HD
 4110/3 | 610 | 1371 | Cartoonito
 4110/3 | 611 | 5603 | Boomerang+1
-4110/3 | 612 | 4340 | Nick Jr. Too
+4110/3 | 612 | 4340 | Nick Jr. Peppa
 4110/3 | 613 | 1183 | Disney Jr HD
 4110/3 | 621 | 1861 | Cúla4 HD
 4110/3 | 623 | 3645 | BabyTV
