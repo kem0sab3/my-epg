@@ -144,7 +144,7 @@
 301 | 4021 | SkyPremiereHD
 302 | 4020 | SkyNewYearHD
 303 | 4033 | SkyAnimationHD
-304 | 4018 | Sky Family HD
+304 | 4018 | The Hobbit HD
 305 | 1190 | Disney+CineHD
 306 | 4014 | Sky Action HD
 307 | 4015 | Favourites HD
